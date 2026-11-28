@@ -1,6 +1,6 @@
 # d5 funny breed compilation, Tue 2026-11-24: 6 NEW breeds (dachshund, french bulldog, labrador, pit bull, husky, pug), new merch/views, a different REAL photo bg per cut (bgmatch),
 # 0.75 s cross-dissolves between cuts (no 0.2 s wipes), each clip once. usage: vidF5.py CFG.json  (cfg: out, cuts[{clip,t0,cx,cap,chip,key,bg}], end[{key}], endhead)
-import json,sys,cv2
+import json,sys,cv2,os
 cfg=json.load(open(sys.argv[1])); sys.argv=[sys.argv[0],'x']
 from funny import *
 from lib_apparel import apparel_lib
@@ -27,7 +27,7 @@ def R(k,l):
         fr=blit(fr,PR[k],790,1250,bounce((l-7)/9),1.0,rot=-7)
         im=toim(fr);ta=min(1,max(l-int(X*0.7),0)/5) if l<P else 1-sm((l-P)/(X*0.6));ta=max(ta,0) if l<P else max(ta,0)
         if l<P and l>=0: ta=min(1,max(l-int(X*0.7),0)/5) if k>0 else min(1,l/4)
-        im=overlay(im,caps[k],540,455,ta,scale=bounce(max(l-int(X*0.7),0)/7) if k>0 else bounce(l/7));im=overlay(im,bchips[k],330,1330,ta,scale=bounce(max(l-int(X*0.7)-3,0)/7) if k>0 else bounce((l-3)/7))
+        im=overlay(im,caps[k],540,480,ta,scale=bounce(max(l-int(X*0.7),0)/7) if k>0 else bounce(l/7));im=overlay(im,bchips[k],330,1330,ta,scale=bounce(max(l-int(X*0.7)-3,0)/7) if k>0 else bounce((l-3)/7))
     else:
         fr=EBG.copy()
         for j,(cx,cy) in enumerate(((200,920),(540,880),(880,920))): fr=blit(fr,EP[j],cx,cy,bounce((l-8-7*j)/9),1.0,rot=(-5,0,5)[j])
@@ -41,6 +41,6 @@ for f in range(TOT):
     if 0<=k-1<NC and l<X:
         a=sm(l/X);prev=R(k-1,l+P)
         im=Image.blend(prev.convert('RGBA'),im.convert('RGBA'),a)
-    im=paste_c(im,V.LK,300)
+    im=paste_c(im,V.LK,int(os.environ.get('F5_LKY','1515')))   # rule 15 (2026-11-28): logo pill moved from y300 (covered feed band) to the bottom of the safe zone
     p.stdin.write(back(im).tobytes())
 p.stdin.close();p.wait();print('done')

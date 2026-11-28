@@ -491,5 +491,46 @@
   "bg_ids": [
    "pg_viale_giuseppe_garibaldi_2.jpg"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "model": "d5",
+  "breeds": [
+   "rottweiler",
+   "labrador_retriever",
+   "dachshund",
+   "american_pit_bull_terrier",
+   "bulldog",
+   "boston_terrier",
+   "doberman_pinscher",
+   "boxer",
+   "cane_corso"
+  ],
+  "merch": [
+   "tee/rottweiler/4LB_back",
+   "hoodie/labrador_retriever/5SA",
+   "wtank/dachshund/2MI",
+   "cap_foam/american_pit_bull_terrier/1FB",
+   "tank/bulldog/6HE",
+   "hoodie/boston_terrier/2BK",
+   "tee/doberman_pinscher/5CR",
+   "wtank/boxer/5TB",
+   "tank/cane_corso/2BK"
+  ],
+  "music": "mx1131",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "",
+  "name": "d5d_breed_compilation",
+  "type": "d5",
+  "bg_ids": [
+   "pg_potsdamer_platz_0.jpg",
+   "pg_aristea_wreck_3.jpg",
+   "pg_park_music_stage_2.jpg",
+   "pg_gothic_manor_02_0.jpg",
+   "pg_moonless_golf_1.jpg",
+   "pg_syferfontein_6d_clear_puresky_3.jpg",
+   "pg_cedar_bridge_1.jpg"
+  ]
  }
 ]
