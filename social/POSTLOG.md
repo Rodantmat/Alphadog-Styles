@@ -417,3 +417,5 @@
 - Past-due check: Nov 27 A beagle (due 17:00Z) and Nov 27 B English Bulldog (due 04:00Z Nov 28) are sent on all 4 apps. No failed, error or stuck items in the 100 rows per account. Nothing forced, nothing deleted.
 - Sat Nov 28 A Pomeranian (due 18:00Z) is scheduled on all 4 apps and not due yet; future items left alone.
 - Result: OK (none missed).
+
+- 2026-11-28 17:37Z-17:41Z check: listed acct1 (run 46171502613) and acct2 (run 46171504519) via buffer-run args=posts: both success. Fri Nov 27 A beagle and Fri Nov 27 B English Bulldog sent on all 4 apps. 0 failed/error/stuck; 86 sent / 14 scheduled per account. Sat Nov 28 A Pomeranian (18:00Z) scheduled on all 4, not due. Nothing forced, nothing deleted. Result: OK (none missed).
