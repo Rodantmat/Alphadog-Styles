@@ -532,5 +532,24 @@
    "pg_syferfontein_6d_clear_puresky_3.jpg",
    "pg_cedar_bridge_1.jpg"
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "model": "d6",
+  "breeds": [
+   "boxer"
+  ],
+  "merch": [
+   "hoodie/boxer/3AS_back"
+  ],
+  "music": "mx492",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "cyan art + orange text on real dark brick wall",
+  "name": "d6e_neon_boxer",
+  "type": "d6",
+  "bg_ids": [
+   "pt_brick_wall_10_1.jpg"
+  ]
  }
 ]

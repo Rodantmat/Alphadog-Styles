@@ -109,3 +109,4 @@
 - 2026-12-02 B c50: mx1188.mp3 "On Parole" - Michael Ramir C. [Funk & Disco, style postB]
 - 2026-12-03 B c51: mx65.mp3 "Downtown Rags" - Ahjay Stelino [Electronic & House, style postB]
 - 2026-12-04 A d5d_breed_compilation: mx1131.mp3 "Bopper from Memphis" - Michael Ramir C. [Pop & Party, style d5]
+- 2026-12-05 A d6e_neon_boxer: mx492.mp3 "Sense" - Diego Nava [Hip-hop & Trap, style d6]

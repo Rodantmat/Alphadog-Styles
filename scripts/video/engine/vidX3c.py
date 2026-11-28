@@ -25,7 +25,8 @@ ax0=(CW-AW)//2;ay0=40
 def text_mask(txt,size,sp):
     t=text_img(txt,size,'Bold',(255,255,255,255),sp=sp,shadow=False);m=np.array(t.getchannel('A'),np.float32)/255;return m
 tm=text_mask(NTXT,78,12)
-PINK=np.array([170,60,255],np.float32);PCORE=np.array([235,215,255],np.float32);CY_=np.array([130,255,90],np.float32);CCORE=np.array([230,255,225],np.float32)   # BGR: hot pink art, lime text
+def _bgr(k,d): return np.array([float(x) for x in os.environ.get(k,d).split(',')],np.float32)   # 2026-11-28: neon colours per video (env, BGR) so every d6 differs
+PINK=_bgr('NEON_ART','170,60,255');PCORE=_bgr('NEON_ART_CORE','235,215,255');CY_=_bgr('NEON_TXTC','130,255,90');CCORE=_bgr('NEON_TXTC_CORE','230,255,225')   # BGR: hot pink art, lime text
 def neon_group(cur,tshow,g,tip=True):
     m=np.zeros((CH,CW),np.float32)
     drawn=(arr<=cur).astype(np.float32)*a;m[ay0:ay0+AH,ax0:ax0+AW]=cv2.GaussianBlur(drawn,(0,0),0.7)
