@@ -422,3 +422,13 @@
 
 - 2026-11-28 18:39Z check: listed acct1 (run 46176783350) and acct2 (run 46176776589) via buffer-run args=posts: both success. Sat Nov 28 A Pomeranian (due 18:00Z) sent on IG, TikTok, FB, Pinterest. 0 failed/error/stuck; 24 future-scheduled (Nov 29+). Nothing forced, nothing deleted.
 - Result: OK (none missed).
+
+## 2026-11-28T20:25Z Buffer fill run (Sat Nov 28 12:25 PT, scheduled task)
+- Posts check (buffer-run posts, runs 46185308698/46185311102 = acct1 IG+TikTok / acct2 FB+Pinterest): every past-due post is `sent` on all 4 apps (Nov 27 A beagle and B English Bulldog, Nov 28 A Pomeranian and B English Bulldog). 0 failed, 0 missed, nothing forced or deleted.
+- SCHEDULED via plans (commit 9dbe4f3; runs 46185797912 acct1 ig_tt, 46185800454 acct2 fbpin; re-list runs 46186153266/46186155819): B c49 Chihuahua (Dec 1 04:00Z), B c50 American Pit Bull Terrier (Dec 2 04:00Z), B c51 French Bulldog (Dec 3 04:00Z), A laugh02_bernese (Dec 3 17:00Z). Each on IG, TikTok, FB and Pinterest (Pinterest title/text/url from out/postc/<id>/pin.json; board 1133710974888199746).
+- Channels now at 10/10 scheduled on all 4 apps. B c48 Great Dane (Dec 4 04:00Z) NOT scheduled: waits for a free slot.
+- CHECKS: variation.py check laugh02_bernese returned only self-matches (its own registry entry for Dec 3: music mx135, joke, laugh 413 each already registered once). Music mx534, mx1188, mx65, mx135, mx747 each used once in docs/music_log.md. No look-alike old white-mockup reels (b/m series) scheduled or pending.
+- FLAG (tooling): scripts/video/postb_variety.py cannot score C2 ids (KeyError on c39); C2 variety is enforced only by the builder exclusions. Manual V1 check: hoodies appear in both Dec 2 A d4d and Dec 3 B c51 (product overlap, not a colour clash; c51 also has Charcoal/Ash greys near the Dec 3 bernese heather tank). Noted, not skipped; owner ruling needed on product-type overlap between adjacent posts.
+- ALERT (lead): no built Post A for Dec 4 (built stock ends Dec 3 A; B c48 is built). Generator must build Dec 4 A within the 7-day lead.
+- Access: gh token invalid in this session; GitHub/workflow work done with the GitHub MCP tools.
+- Result: posts OK (none missed); 4 added (c49, c50, c51, laugh02_bernese); c48 held for a free slot; lead ALERT for Dec 4 A.
