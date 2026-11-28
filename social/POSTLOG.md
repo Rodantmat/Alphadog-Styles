@@ -419,3 +419,6 @@
 - Result: OK (none missed).
 
 - 2026-11-28 17:37Z-17:41Z check: listed acct1 (run 46171502613) and acct2 (run 46171504519) via buffer-run args=posts: both success. Fri Nov 27 A beagle and Fri Nov 27 B English Bulldog sent on all 4 apps. 0 failed/error/stuck; 86 sent / 14 scheduled per account. Sat Nov 28 A Pomeranian (18:00Z) scheduled on all 4, not due. Nothing forced, nothing deleted. Result: OK (none missed).
+
+- 2026-11-28 18:39Z check: listed acct1 (run 46176783350) and acct2 (run 46176776589) via buffer-run args=posts: both success. Sat Nov 28 A Pomeranian (due 18:00Z) sent on IG, TikTok, FB, Pinterest. 0 failed/error/stuck; 24 future-scheduled (Nov 29+). Nothing forced, nothing deleted.
+- Result: OK (none missed).
