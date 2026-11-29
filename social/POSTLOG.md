@@ -440,3 +440,11 @@
 - Future items: 18 scheduled per account, all due Nov 29 18:00Z or later (not touched).
 - Note (not a miss): docs/schedule.json lists Nov 28 A as d3d_scenery_tees, but Buffer carries the Pomeranian post for that slot (sent on all 4). Schedule record to be reconciled by the generator.
 - Result: OK (none missed).
+
+## 2026-11-29T17:41Z Post checker (Sun Nov 29 09:42 PT run, scheduled task)
+- Listed acct1 (IG+TikTok, run 46290525974) and acct2 (FB+Pinterest, run 46290529303) via buffer-run args=posts: both success (dispatched with the GitHub MCP, since gh token is not used here).
+- Slots checked: Sat Nov 28 A Pomeranian (due 2026-11-28 18:00Z) and Sat Nov 28 B Golden Retriever (due 2026-11-29 04:00Z). Both sent on IG, TikTok, FB and Pinterest.
+- Sun Nov 29 A Labrador (due 2026-11-29 18:00Z) is still scheduled on all 4 apps. Not yet due at check time (09:42 PT), so not touched and not counted as missed.
+- 0 failed / error / stuck; 0 missed; nothing forced, nothing deleted, no plan files created.
+- Scheduling note: this run fired at 09:34 PT, before the weekend 10:00 PT Post A slot, so it had no slot to judge. The 10:34 PT run is the one that checks Sun Nov 29 A.
+- Result: OK (none missed).
