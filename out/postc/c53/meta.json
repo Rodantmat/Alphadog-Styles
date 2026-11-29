@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Foam Trucker Hat",
+   "cam": "110280@6ae7a47e_none",
+   "raw": "110280",
+   "breed": "Siberian Husky",
+   "colour": "none",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_09_3.jpg",
+   "bgname": "Ferndale Studio 09",
+   "fam": "hdri:studio:0",
+   "ratio": 6.5
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "92547@6ae6cbe9_Natural",
+   "raw": "92547",
+   "breed": "Cane Corso",
+   "colour": "Natural",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_walnut_veneer_0.jpg",
+   "bgname": "Walnut Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 4.6
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "100682@6ae57695_Dark Chocolate",
+   "raw": "100682",
+   "breed": "Australian Shepherd",
+   "colour": "Dark Chocolate",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_table_mountain_1_puresky_3.jpg",
+   "bgname": "Table Mountain 1 (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 5.2
+  },
+  {
+   "i": 3,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a3bc_Pink",
+   "raw": "135042",
+   "breed": "Great Dane",
+   "colour": "Pink",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Concrete030.jpg",
+   "bgname": "Concrete 030",
+   "fam": "texture:x:0",
+   "ratio": 3.5
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "98429@6ae57b88_Maroon",
+   "raw": "98429",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Maroon",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_straw_rolls_field_01_2.jpg",
+   "bgname": "Straw Rolls Field 01",
+   "fam": "hdri:outdoor:1",
+   "ratio": 4.1
+  },
+  {
+   "i": 5,
+   "prod": "Polo",
+   "cam": "102236@6ae7a1fd_White",
+   "raw": "102236",
+   "breed": "Doberman Pinscher",
+   "colour": "White",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_seaworn_sandstone_brick_1.jpg",
+   "bgname": "Seaworn Sandstone Brick",
+   "fam": "texture:brick:0",
+   "ratio": 3.8
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102060@6ae6ca85_Light Blue",
+   "raw": "102060",
+   "breed": "German Shepherd",
+   "colour": "Light Blue",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_wooden_studio_15_3.jpg",
+   "bgname": "Wooden Studio 15",
+   "fam": "hdri:studio:3",
+   "ratio": 7.2
+  },
+  {
+   "i": 7,
+   "prod": "Hoodie",
+   "cam": "98424@6ae57e08_Navy",
+   "raw": "98424",
+   "breed": "Beagle",
+   "colour": "Navy",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_exterior_wall_cladding_03_0.jpg",
+   "bgname": "Exterior Wall Cladding 03",
+   "fam": "texture:outdoor:0",
+   "ratio": 6.1
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.3715192743764146,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 3
+}

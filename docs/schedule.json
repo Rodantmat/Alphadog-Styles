@@ -476,6 +476,46 @@
     "note": "built 2026-11-26 (seed 410, Great Dane lead, re-rolled from seed 404 whose opener design was too faint): same-day A Bernese + colours cream/grey/heather/sand excluded, c46-c47 breeds/people, c47 product+colour, art c36-c47; relaxed (V14): breeds of c45 reused (3 reels back); White tee + White polo/tee share colour"
    },
    "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z, 2026-11-28 fill run); B c48 NOT scheduled: channels at 10/10 scheduled (Dec 4 04:00Z, next run)"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "Fri",
+   "A": {
+    "video": "social/videos/d5d_breed_compilation.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Pop & Party",
+    "music": "mx1131",
+    "note": "d5 breed compilation: rottweiler, labrador, dachshund, pit bull, bulldog, boston terrier + end card doberman/boxer/cane corso; 7 real bgs; looped 14.2 s; caption social/videos/d5d_breed_compilation.caption.txt; vidF5 logo pill moved into feed-safe zone"
+   },
+   "B": {
+    "id": "c52",
+    "reel": "out/postc/c52/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Chill & Lo-fi",
+    "music": "mx741",
+    "note": "built 2026-11-28 (seed 201, Border Collie lead): same-day A d5 breeds + next-morning A boxer excluded, A colours (light blue, white, heathers/greys, black, cream, ash) + foam hat excluded via C2_NOCOL/C2_NOPROD, c48/c51 cams, c48 breeds/people, c48 product+colour, art c40-c51; minor: Sand Dune/Stone near A cream/sand, hoodie also in Dec 5 A (ash vs Heather Navy)"
+   },
+   "status": "built, needs scheduling (A due Dec 4 17:00Z, B due Dec 5 04:00Z)"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Sat",
+   "A": {
+    "video": "social/videos/d6e_neon_boxer.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Hip-hop & Trap",
+    "music": "mx492",
+    "note": "d6 neon, ONE new breed boxer, hoodie/boxer/3AS_back (ash), cyan art + orange text on real brick wall pt_brick_wall_10_1, looped 11.6 s, caption social/videos/d6e_neon_boxer.caption.txt"
+   },
+   "B": {
+    "id": "c53",
+    "reel": "out/postc/c53/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Funk & Disco",
+    "music": "mx1151",
+    "note": "built 2026-11-28 (seed 302, Siberian Husky lead): same-day A boxer + A greys excluded, c52 cams/breeds/people/product+colour, art c49-c52; relaxed (V14, back-person pool): cam window c52 only, hoodies allowed (ash A vs navy/maroon/chocolate hoodies); breeds of Dec 4 A (doberman, pit bull, beagle-free) reused 2 posts back; Dec 6 A not built yet so next-morning check pending"
+   },
+   "status": "built, needs scheduling (A due Dec 5 18:00Z, B due Dec 6 04:00Z)"
   }
  ]
 }
