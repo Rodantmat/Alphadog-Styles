@@ -432,3 +432,11 @@
 - ALERT (lead): no built Post A for Dec 4 (built stock ends Dec 3 A; B c48 is built). Generator must build Dec 4 A within the 7-day lead.
 - Access: gh token invalid in this session; GitHub/workflow work done with the GitHub MCP tools.
 - Result: posts OK (none missed); 4 added (c49, c50, c51, laugh02_bernese); c48 held for a free slot; lead ALERT for Dec 4 A.
+
+## 2026-11-29T04:39Z Post checker (Sat Nov 28 20:35 PT slot check, scheduled task)
+- Listed acct1 (IG+TikTok, run 46225530904) and acct2 (FB+Pinterest, run 46225532728) via buffer-run args=posts: both success.
+- Slots checked: Sat Nov 28 A Pomeranian (due 2026-11-28 18:00Z) and Sat Nov 28 B Golden Retriever (due 2026-11-29 04:00Z, 38 min past at check). Both sent on IG, TikTok, FB and Pinterest.
+- 0 failed / error / stuck; 0 missed; nothing forced, nothing deleted, no plan files created.
+- Future items: 18 scheduled per account, all due Nov 29 18:00Z or later (not touched).
+- Note (not a miss): docs/schedule.json lists Nov 28 A as d3d_scenery_tees, but Buffer carries the Pomeranian post for that slot (sent on all 4). Schedule record to be reconciled by the generator.
+- Result: OK (none missed).
