@@ -448,3 +448,14 @@
 - 0 failed / error / stuck; 0 missed; nothing forced, nothing deleted, no plan files created.
 - Scheduling note: this run fired at 09:34 PT, before the weekend 10:00 PT Post A slot, so it had no slot to judge. The 10:34 PT run is the one that checks Sun Nov 29 A.
 - Result: OK (none missed).
+
+## 2026-11-29T20:30Z Buffer fill run (Sun Nov 29 12:30 PT, scheduled task)
+- Posts check (buffer-run posts, runs 46305452436 acct1 / 46305455921 acct2, re-list 46306365592 / 46306368868): every past-due post is `sent` on all 4 apps (Nov 28 A Pomeranian and B English Bulldog, Nov 29 B Golden Retriever, Nov 29 A Labrador). 0 failed, 0 missed, nothing forced or deleted.
+- Buffer count before this run was 8 per channel (the 11-29 09:42 PT checker's "10/10" note was wrong). Filled to 10/10 on IG, TikTok, FB and Pinterest.
+- SCHEDULED via plans (commit c722d48d; runs 46305966969 acct1 ig_tt, 46305970600 acct2 fbpin; re-list confirmed): A d5d_breed_compilation (Dec 4 17:00Z) and B c52 Border Collie (Dec 5 04:00Z), each on IG, TikTok, FB and Pinterest (Pinterest pin.json title/text/url for c52).
+- CHECKS: variation.py check on d5d and d6e: only self-matches (their own music log line). No music, product, colour or design repeat between adjacent A posts (Dec 3 laugh02_bernese, Dec 4 d5d, Dec 5 d6e).
+- SKIPPED c48 (Dec 3 B, due Dec 4 04:00Z, not on any app): V1 clash with the next-morning A d5d. c48 has a Foam Trucker Hat and d5d a foam cap (same product type back-to-back). c48 was built 2026-11-26, before d5d existed, so its next-morning check was never run. Dec 4 04:00Z slot is EMPTY on all 4 apps. Generator must rebuild c48 with C2_NOPROD and colour exclusions for d5d.
+- NOT SCHEDULED (channels full): A d6e_neon_boxer (Dec 5 18:00Z) and B c53 (Dec 6 04:00Z). Both are built and pass variation/V1 checks; they go in the next free slots.
+- Look-alike white-mockup reels (b01-b14, m41-m53): none scheduled, none pending.
+- ALERT (lead, info): built stock ends at Dec 5 (A d6e, B c53). No Dec 6 A is built (7-day lead target is Dec 6). Tomorrow (Nov 30) has built A and B, so no tomorrow ALERT.
+- Result: posts OK (none missed); 2 added (d5d, c52); c48 skipped for V1 (rebuild needed); d6e and c53 waiting for slots.
