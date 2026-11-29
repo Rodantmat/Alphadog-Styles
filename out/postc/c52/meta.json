@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100618@6ae57bb9_Maroon",
+   "raw": "100618",
+   "breed": "Border Collie",
+   "colour": "Maroon",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_qwantani_morning_0.jpg",
+   "bgname": "Qwantani Morning",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.1
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98426@6ae5734f_Forest Green",
+   "raw": "98426",
+   "breed": "Golden Retriever",
+   "colour": "Forest Green",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_white_planks_clean_1.jpg",
+   "bgname": "White Planks Clean",
+   "fam": "texture:wall:0",
+   "ratio": 4.9
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "92583@6aed2f12_Red",
+   "raw": "92583",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Red",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_sabie_tent_2.jpg",
+   "bgname": "Sabie Tent",
+   "fam": "hdri:outdoor:2",
+   "ratio": 4.1
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "97993@6ae58d8c_Navy",
+   "raw": "97993",
+   "breed": "Shiba Inu",
+   "colour": "Navy",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Metal053B.jpg",
+   "bgname": "Metal 053 B",
+   "fam": "texture:x:0",
+   "ratio": 6.1
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102058@6ae6cb6f_Sand Dune",
+   "raw": "102058",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Sand Dune",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_brown_photostudio_05_2.jpg",
+   "bgname": "Brown Photostudio 05",
+   "fam": "hdri:indoor:0",
+   "ratio": 6.4
+  },
+  {
+   "i": 5,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a169_Stone",
+   "raw": "135042",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Stone",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_european_walnut_veneer_05_1.jpg",
+   "bgname": "European Walnut Veneer 05",
+   "fam": "texture:wood:0",
+   "ratio": 3.5
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "111848@6ae57a67_Heather Navy",
+   "raw": "111848",
+   "breed": "Chihuahua",
+   "colour": "Heather Navy",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kloppenheim_06_puresky_0.jpg",
+   "bgname": "Kloppenheim 06 (Pure Sky)",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.1
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "92547@6ae6c9e4_Soft Pink",
+   "raw": "92547",
+   "breed": "French Bulldog",
+   "colour": "Soft Pink",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_roof_slates_03_0.jpg",
+   "bgname": "Roof Slates 03",
+   "fam": "texture:outdoor:0",
+   "ratio": 4.4
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.4643990929705182,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 2
+}

@@ -126,6 +126,8 @@ def build(vid,seed,music,variant="v5"):
     pool=[p for p in pool if (p.get("breed"),p.get("style"),p.get("design")) not in exa]
     nocol=set(x for x in os.environ.get("C2_NOCOL","").split(",") if x)               # colours worn in the same-day / neighbouring Post A (owner V1)
     pool=[p for p in pool if p.get("colour") not in nocol]
+    nopr=set(x for x in os.environ.get("C2_NOPROD","").split(",") if x)             # product types worn in the same-day / neighbouring Post A (V1), e.g. 'Foam Trucker Hat' (added 2026-11-28; caps have colour 'none', so C2_NOCOL could only drop all caps)
+    pool=[p for p in pool if p["prod"] not in nopr]
     pf=[p for p in pool if p["kind"]=="person" and p["side"]=="front"]; pb=[p for p in pool if p["kind"]=="person" and p["side"]=="back"]
     ub=set(); uc=set(); ur=set()
     def take(cands):                                                                   # distinct breed, colour and person inside the reel
