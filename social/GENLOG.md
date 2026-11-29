@@ -202,3 +202,4 @@
 2026-11-29T17:36Z checker run started (Sun Nov 29 slot check; add_repo tool absent; repo at /home/claude/alphadog-styles at origin/main 9cfd258)
 2026-11-29T17:41Z checker OK (Sun Nov 29 09:42 PT run, no slot due yet): Sat Nov 28 A Pomeranian and Sat Nov 28 B Golden Retriever sent on IG, TikTok, FB, Pinterest. Sun Nov 29 A Labrador (due 18:00Z) scheduled on all 4, not due until 10:00 PT; checked again at the 10:34 PT run. Buffer runs 46290525974 (acct1) and 46290529303 (acct2) success: 0 failed/error/stuck. Nothing forced, nothing deleted.
 2026-11-29T18:36Z checker run started
+2026-11-29T22:49Z generator run started (add_repo tool absent; using existing clone)
