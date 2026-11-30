@@ -470,3 +470,17 @@
 - Nothing forced, nothing deleted. Future scheduled items left alone (Dec 1-5, IG and TikTok and FB/Pinterest).
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
 - add_repo tool not present in this run; the existing clone was used. Local main was diverged from origin; reset denied, not retried.
+
+## 2026-11-30T20:30Z Buffer fill run (Mon Nov 30 12:15 PT, scheduled task)
+- Posts check (buffer-run posts, acct1 run 46504065535, acct2 run 46504069895, both success): 84 sent, 0 failed, 0 error, 0 stuck. Nothing missed, nothing forced, nothing deleted.
+- Buffer count: 8 scheduled per channel (IG 8, TikTok 8, FB 8, Pinterest 8), so 2 free slots each. Free slots in date order: Dec 4 04:00Z (B) and Dec 5 18:00Z (A).
+- NOT SCHEDULED (built items that break rules; the generator must rebuild):
+  - B c54 (for Dec 4 04:00Z): shares colours Maroon, Heather Navy, Charcoal and Ash with neighbour B posts c51 (Dec 3) and c52 (Dec 5). Owner rule 8 says zero shared colour between neighbours.
+  - A d6e_neon_boxer (for Dec 5 18:00Z): variation.py check fails: neon breed boxer already had its week; music mx492 already used.
+  - B c53 (for Dec 6 04:00Z): shares Maroon/Navy and the Dad Hat product with neighbour c52 (Dec 5).
+  - A d7d_which_one_chihuahua (for Dec 6 18:00Z): variation.py check fails: music mx559 already used.
+- Tooling gap: scripts/video/postb_variety.py only reads social/postb plan files, so it cannot check c-series builds (KeyError on c51). The Post B checks above were done by hand. Fix the script to read out/postc/*/meta.json.
+- ALERT (stock): no compliant built item exists after Dec 3. The 7-day lead target (to Dec 7) is not met. Tomorrow (Dec 1) is already scheduled on all 4 apps, so there is no tomorrow alert.
+- Look-alike white-mockup reels (b01-b14, m41-m53): none scheduled, none pending.
+- docs/schedule.json: status notes added for Dec 3, Dec 5 and Dec 6 (BLOCKED, with reasons).
+- Result: posts OK (0 missed); 0 added; 4 built items blocked; ALERT on stock. gh's GH_TOKEN is invalid in this session, but gh REST dispatch and reads worked.

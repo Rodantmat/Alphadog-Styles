@@ -475,7 +475,7 @@
     "music": "mx512",
     "note": "replaces c48 (V1: Foam Trucker Hat vs next-morning A d5d foam cap). Built 2026-11-29 with C2_NOPROD Foam+Dad Hat, same-day A (Bernese) and next-morning A (d5d) colours excluded; relaxed (V14): breed/people window c52 only. Doberman lead."
    },
-   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z); B c54 built, needs scheduling (due Dec 4 04:00Z) | replaces c48 (V1 vs d5d)"
+   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z); B c54 built, needs scheduling (due Dec 4 04:00Z) | replaces c48 (V1 vs d5d) | BLOCKED 2026-11-30 fill run: B c54 (due Dec 4 04:00Z, Dec 4 slot EMPTY on all 4 apps) NOT scheduled: shares colours Maroon, Heather Navy, Charcoal, Ash with neighbour B posts c51 (Dec 3 French Bulldog) and c52 (Dec 5 Border Collie); owner rule 8 zero shared colour between neighbours. postb_variety.py cannot evaluate c-builds (KeyError), so checked by hand. Generator must rebuild with colour exclusions."
   },
   {
    "date": "2026-12-04",
@@ -515,7 +515,7 @@
     "music": "mx1151",
     "note": "built 2026-11-28 (seed 302, Siberian Husky lead): same-day A boxer + A greys excluded, c52 cams/breeds/people/product+colour, art c49-c52; relaxed (V14, back-person pool): cam window c52 only, hoodies allowed (ash A vs navy/maroon/chocolate hoodies); breeds of Dec 4 A (doberman, pit bull, beagle-free) reused 2 posts back; Dec 6 A not built yet so next-morning check pending"
    },
-   "status": "built, needs scheduling (A due Dec 5 18:00Z, B due Dec 6 04:00Z) | 2026-11-29: NOT scheduled (channels full at 10/10); waiting for a free slot"
+   "status": "built, needs scheduling (A due Dec 5 18:00Z, B due Dec 6 04:00Z) | 2026-11-29: NOT scheduled (channels full at 10/10); waiting for a free slot | BLOCKED 2026-11-30 fill run: A d6e_neon_boxer NOT scheduled: variation.py check fails (neon breed boxer already had its week; music mx492 already used). Generator must rebuild with a new breed and new music."
   },
   {
    "date": "2026-12-06",
@@ -535,7 +535,7 @@
     "music": "mx56",
     "note": "Cavalier lead; NOPROD Dad Hat/Polo/Foam, same-day A colours excluded; relaxed: breed/people window c53 only; Heather Navy appears twice (V14)"
    },
-   "status": "built, needs scheduling (A due Dec 6 18:00Z, B due Dec 7 04:00Z)"
+   "status": "built, needs scheduling (A due Dec 6 18:00Z, B due Dec 7 04:00Z) | BLOCKED 2026-11-30 fill run: B c53 NOT scheduled: shares Maroon/Navy colours and Dad Hat product with neighbour B c52 (Dec 5). A d7d_which_one_chihuahua NOT scheduled: variation.py check fails (music mx559 already used). Generator must rebuild."
   }
  ]
 }
