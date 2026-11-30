@@ -459,3 +459,4 @@
 - Look-alike white-mockup reels (b01-b14, m41-m53): none scheduled, none pending.
 - ALERT (lead, info): built stock ends at Dec 5 (A d6e, B c53). No Dec 6 A is built (7-day lead target is Dec 6). Tomorrow (Nov 30) has built A and B, so no tomorrow ALERT.
 - Result: posts OK (none missed); 2 added (d5d, c52); c48 skipped for V1 (rebuild needed); d6e and c53 waiting for slots.
+- 2026-11-30T04:41Z checker (Sun Nov 29 20:34 PT, Post B slot): Buffer posts listed for acct 1 (IG+TikTok) and acct 2 (FB+Pinterest), runs 46354443431 and 46354436077, both success. Checked Post A Nov 29 (Labrador, 18:00Z) and Post B Nov 29 (Boston, 04:00Z): sent on IG, TikTok, FB, Pinterest. No failed, error or stuck items. Nothing missed, nothing forced, nothing deleted. Future scheduled posts (Nov 30 A Corgi through Dec 5) left untouched.
