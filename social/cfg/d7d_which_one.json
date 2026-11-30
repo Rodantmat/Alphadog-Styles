@@ -1,0 +1,12 @@
+{
+ "out": "/tmp/rs/d7d_raw.mp4",
+ "music": "mx559.mp3",
+ "ss": 6,
+ "cta": "alphadogstyles.com  ·  link in bio",
+ "scenes": [
+  {"head": "CHIHUAHUA", "item": "tee/chihuahua/1BK_back", "bg": "pa_Ground093C.jpg"},
+  {"head": "AUSSIE", "item": "cap_dad/australian_shepherd/2DR", "bg": "pg_under_bridge_0.jpg"},
+  {"head": "SCHNAUZER", "item": "wtank/miniature_schnauzer/6LO", "bg": "pt_aerial_beach_02_1.jpg"},
+  {"head": ["WHICH BREED", "IS YOURS?"], "hs": 68, "item": "polo/cavalier_king_charles_spaniel/4HE", "bg": "pt_mossy_brick_1.jpg"}
+ ]
+}

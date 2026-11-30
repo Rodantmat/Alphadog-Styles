@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "111848@6ae575b1_Charcoal",
+   "raw": "111848",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Charcoal",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_syferfontein_6d_clear_puresky_0.jpg",
+   "bgname": "Syferfontein 6d Clear (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.3
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "102046@6aed2ef0_Asphalt",
+   "raw": "102046",
+   "breed": "Boxer",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "folded",
+   "bg": "pt_polar_fleece_0.jpg",
+   "bgname": "Polar Fleece",
+   "fam": "texture:fabric:0",
+   "ratio": 3.4
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "98430@6ae57bd8_Military Green",
+   "raw": "98430",
+   "breed": "Border Collie",
+   "colour": "Military Green",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_circus_arena_0.jpg",
+   "bgname": "Circus Arena",
+   "fam": "hdri:indoor:3",
+   "ratio": 3.6
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "100615@6ae5982a_Heather Navy",
+   "raw": "100615",
+   "breed": "Miniature Schnauzer",
+   "colour": "Heather Navy",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Marble019.jpg",
+   "bgname": "Marble 019",
+   "fam": "texture:x:2",
+   "ratio": 8.0
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "92580@6ae6bd95_White",
+   "raw": "92580",
+   "breed": "Chihuahua",
+   "colour": "White",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_flower_road_3.jpg",
+   "bgname": "Flower Road",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.9
+  },
+  {
+   "i": 5,
+   "prod": "Hoodie",
+   "cam": "98432@6ae5854a_Sand",
+   "raw": "98432",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Sand",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pt_rusty_metal_05_1.jpg",
+   "bgname": "Rusty Metal 05",
+   "fam": "texture:metal:0",
+   "ratio": 7.0
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102062@6ae6cb90_Ash",
+   "raw": "102062",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Ash",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_monochrome_studio_01_0.jpg",
+   "bgname": "Monochrome Studio 01",
+   "fam": "hdri:studio:3",
+   "ratio": 7.1
+  },
+  {
+   "i": 7,
+   "prod": "Hoodie",
+   "cam": "98424@6ae57dec_Heather Navy",
+   "raw": "98424",
+   "breed": "Standard Poodle",
+   "colour": "Heather Navy",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_crepe_georgette_0.jpg",
+   "bgname": "Crepe Georgette",
+   "fam": "texture:fabric:2",
+   "ratio": 3.3
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.2554195011337881,
+ "shot_len": 1.0216780045351472,
+ "variant": "v5",
+ "hook_id": 1
+}

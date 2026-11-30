@@ -468,15 +468,14 @@
     "note": "laugh2 new joke 'Why is a Bernese the best winter coat? / 100 pounds of fluff!' (JOKES.md #16), laugh track 413, bg pg_viale_giuseppe_garibaldi_2 (night city), looped 12.0 s, caption social/videos/laugh02_bernese.caption.txt (3 tags + send-this line, rule 16c)"
    },
    "B": {
-    "id": "c48",
-    "reel": "out/postc/c48/reel.mp4",
+    "id": "c54",
+    "reel": "out/postc/c54/reel.mp4",
     "slot": "20:00 PT",
     "theme": "Feel-good",
-    "music": "mx747",
-    "note": "built 2026-11-26 (seed 410, Great Dane lead, re-rolled from seed 404 whose opener design was too faint): same-day A Bernese + colours cream/grey/heather/sand excluded, c46-c47 breeds/people, c47 product+colour, art c36-c47; relaxed (V14): breeds of c45 reused (3 reels back); White tee + White polo/tee share colour",
-    "status_2026_11_29": "B c48 NOT scheduled (2026-11-29 run): V1 clash with next-morning A d5d (c48 has a Foam Trucker Hat, d5d has a foam cap = same product type back-to-back). Skipped; needs a rebuild that excludes d5d product+colours (generator)."
+    "music": "mx512",
+    "note": "replaces c48 (V1: Foam Trucker Hat vs next-morning A d5d foam cap). Built 2026-11-29 with C2_NOPROD Foam+Dad Hat, same-day A (Bernese) and next-morning A (d5d) colours excluded; relaxed (V14): breed/people window c52 only. Doberman lead."
    },
-   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z, 2026-11-28 fill run); B c48 NOT scheduled: channels at 10/10 scheduled (Dec 4 04:00Z, next run) | 2026-11-29: B c48 NOT scheduled (V1 vs Dec 4 A d5d), needs rebuild"
+   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z); B c54 built, needs scheduling (due Dec 4 04:00Z) | replaces c48 (V1 vs d5d)"
   },
   {
    "date": "2026-12-04",
@@ -517,6 +516,26 @@
     "note": "built 2026-11-28 (seed 302, Siberian Husky lead): same-day A boxer + A greys excluded, c52 cams/breeds/people/product+colour, art c49-c52; relaxed (V14, back-person pool): cam window c52 only, hoodies allowed (ash A vs navy/maroon/chocolate hoodies); breeds of Dec 4 A (doberman, pit bull, beagle-free) reused 2 posts back; Dec 6 A not built yet so next-morning check pending"
    },
    "status": "built, needs scheduling (A due Dec 5 18:00Z, B due Dec 6 04:00Z) | 2026-11-29: NOT scheduled (channels full at 10/10); waiting for a free slot"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "Sun",
+   "A": {
+    "video": "social/videos/d7d_which_one_chihuahua.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Pop & Party",
+    "music": "mx559",
+    "note": "d7 which one is yours: chihuahua tee back, aussie dad hat, schnauzer wtank, cavalier polo; real bgs; looped 10.7 s; caption social/videos/d7d_which_one_chihuahua.caption.txt"
+   },
+   "B": {
+    "id": "c55",
+    "reel": "out/postc/c55/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx56",
+    "note": "Cavalier lead; NOPROD Dad Hat/Polo/Foam, same-day A colours excluded; relaxed: breed/people window c53 only; Heather Navy appears twice (V14)"
+   },
+   "status": "built, needs scheduling (A due Dec 6 18:00Z, B due Dec 7 04:00Z)"
   }
  ]
 }

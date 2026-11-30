@@ -112,3 +112,6 @@
 - 2026-12-05 A d6e_neon_boxer: mx492.mp3 "Sense" - Diego Nava [Hip-hop & Trap, style d6]
 - 2026-12-05 B c52: mx741.mp3 "Hip Hop 04" - Lily J [Chill & Lo-fi, style postB]
 - 2026-12-06 B c53: mx1151.mp3 "Oh My Joe" - Michael Ramir C. [Funk & Disco, style postB]
+- 2026-12-03 Post B c54: mx512.mp3 "Holiday / Seasonal 5" - Diego Nava [Feel-good, style postB]
+- 2026-12-06 Post B c55: mx56.mp3 "Couture" - Ahjay Stelino [Electronic & House, style postB]
+- 2026-12-06 Post A d7d_which_one_chihuahua: mx559.mp3 "Spring" - Eugenio Mininni [Pop & Party, style d7]

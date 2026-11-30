@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102062@6ae6ccbf_Natural",
+   "raw": "102062",
+   "breed": "Doberman Pinscher",
+   "colour": "Natural",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kloofendal_48d_partly_cloudy_puresky_3.jpg",
+   "bgname": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.3
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98432@6ae5739c_Charcoal",
+   "raw": "98432",
+   "breed": "German Shepherd",
+   "colour": "Charcoal",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pt_flour_1.jpg",
+   "bgname": "Flour",
+   "fam": "texture:x:0",
+   "ratio": 5.3
+  },
+  {
+   "i": 2,
+   "prod": "Tee A",
+   "cam": "100623@6ae57b78_Light Pink",
+   "raw": "100623",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Light Pink",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_neon_photostudio_0.jpg",
+   "bgname": "Neon Photostudio",
+   "fam": "hdri:urban:5",
+   "ratio": 7.0
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "102044@6aed2ef8_Maroon",
+   "raw": "102044",
+   "breed": "Boston Terrier",
+   "colour": "Maroon",
+   "design": "",
+   "style": "Other",
+   "kind": "flat",
+   "bg": "pt_floor_tiles_04_0.jpg",
+   "bgname": "Floor Tiles 04",
+   "fam": "texture:floor:0",
+   "ratio": 4.4
+  },
+  {
+   "i": 4,
+   "prod": "Tee A",
+   "cam": "100620@6ae5749f_Heather Navy",
+   "raw": "100620",
+   "breed": "Rottweiler",
+   "colour": "Heather Navy",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_venice_dawn_1_0.jpg",
+   "bgname": "Venice Dawn 1",
+   "fam": "hdri:outdoor:3",
+   "ratio": 5.5
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "102044@6ae6cad9_Ash",
+   "raw": "102044",
+   "breed": "Standard Poodle",
+   "colour": "Ash",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_exterior_wall_cladding_1.jpg",
+   "bgname": "Exterior Wall Cladding",
+   "fam": "texture:outdoor:0",
+   "ratio": 3.9
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "98430@6ae58039_Navy",
+   "raw": "98430",
+   "breed": "Great Dane",
+   "colour": "Navy",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_rocky_ridge_3.jpg",
+   "bgname": "Rocky Ridge",
+   "fam": "hdri:outdoor:4",
+   "ratio": 4.0
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "97993@6ae58d0d_Dark Heather",
+   "raw": "97993",
+   "breed": "Siberian Husky",
+   "colour": "Dark Heather",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_macro_flour_0.jpg",
+   "bgname": "Macro Flour",
+   "fam": "texture:x:0",
+   "ratio": 6.1
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.4643990929705182,
+ "shot_len": 0.6733786848072563,
+ "variant": "v5",
+ "hook_id": 0
+}
