@@ -131,9 +131,13 @@ def build(vid,seed,music,variant="v5"):
     pf=[p for p in pool if p["kind"]=="person" and p["side"]=="front"]; pb=[p for p in pool if p["kind"]=="person" and p["side"]=="back"]
     ub=set(); uc=set(); ur=set()
     def take(cands):                                                                   # distinct breed, colour and person inside the reel
-        c=[x for x in cands if x.get("breed") not in ub and x.get("colour") not in uc and x.get("raw",x["cam"]) not in ur] or [x for x in cands if x.get("breed") not in ub]
+        c=[x for x in cands if x.get("breed") not in ub and x.get("colour") not in uc and x.get("raw",x["cam"]) not in ur] or [x for x in cands if x.get("breed") not in ub] or list(cands)   # last resort (pool exhausted by the exclusion windows, V14): repeat a breed rather than crash
         x=rnd.choice(c); ub.add(x.get("breed")); uc.add(x.get("colour")); ur.add(x.get("raw",x["cam"])); return x
-    ppl=[take(pf),take(pb),take(pf),take(pb)]; flats=[p for p in pool if p["kind"]!="person"]; rnd.shuffle(flats); rest=[]; seen=set()
+    def take2(cands,fb):                                                               # 2026-11-30 fix at source: only 8 back-view people exist (V14); when the filters empty the back pool fall back to an unused front-view person instead of crashing (IndexError) after a 10-minute build
+        good=[x for x in cands if x.get("breed") not in ub and x.get("raw",x["cam"]) not in ur]           # never the same breed/person twice in a reel (V3)
+        if good: return take(good)
+        print("WARN back-view pool empty/used: using a front-view person"); return take([x for x in fb if x.get("breed") not in ub and x.get("raw",x["cam"]) not in ur] or [x for x in fb if x.get("raw",x["cam"]) not in ur] or fb)
+    ppl=[take(pf),take2(pb,pf),take(pf),take2(pb,pf)]; flats=[p for p in pool if p["kind"]!="person"]; rnd.shuffle(flats); rest=[]; seen=set()
     for p in flats:
         if p["prod"] in seen and len(seen)<NF: continue
         if p.get("breed") in ub or p.get("colour") in uc: continue

@@ -13,8 +13,12 @@ def parse(m):
 def view(m): 
     p=parse(m); c=next((x for x in CAT if x["file"].startswith(f"{p['product']}/{p['breed']}/{p['code']}")),None)
     return "back" if p["back"] else (c["view"] if c else "front")
+def is_self(x,e):
+    """2026-11-30 fix at source: an entry already committed to the registry (variation.py commit / pick_music commit) must not clash with ITS OWN registration (scheduler re-check produced false 'music already used' / 'neon breed already had its week')."""
+    if x.get("date")!=e.get("date") or (x.get("model") or x.get("type"))!=e.get("model"): return False
+    return (x.get("name")==e["name"]) if e.get("name") else (x.get("music")==e.get("music"))
 def check(e,r=None):
-    r=r if r is not None else reg(); v=[]; d=datetime.date.fromisoformat(e["date"]); past=[x for x in r if x.get("date","")<e["date"] and x.get("model") or x.get("type")]
+    r=r if r is not None else reg(); r=[x for x in r if not is_self(x,e)]; v=[]; d=datetime.date.fromisoformat(e["date"]); past=[x for x in r if x.get("date","")<e["date"] and x.get("model") or x.get("type")]
     past=sorted([x for x in r if x.get("date","")<e["date"]],key=lambda x:x["date"]); prev=past[-1] if past else None
     mdl=e["model"]; 
     if mdl not in M["models"]: v.append(f"unknown model {mdl}")
@@ -55,7 +59,7 @@ def check(e,r=None):
         for b in e.get("bg",[]):
             if not (b.startswith("pg_") or b.startswith("scenery_")): v.append(f"scenery model needs a real scenery photo, got {b}")
     # music / joke / laugh never
-    mu=json.load(open("docs/music_used.json")); cat=json.load(open("docs/music_catalog.json")); cm={}
+    mu=json.load(open("docs/music_used.json")); mu={k:i for k,i in mu.items() if not (i.get("date")==e.get("date") and k.rsplit(".",1)[0]==e.get("music"))}; cat=json.load(open("docs/music_catalog.json")); cm={}
     for t in cat:
         cm[t["file"]]=t["id"]; cm[t["file"][:-4]]=t["id"]
         if t.get("legacy"): cm[t["legacy"]]=t["id"]; cm[t["legacy"][:-4]]=t["id"]
