@@ -461,3 +461,12 @@
 - Result: posts OK (none missed); 2 added (d5d, c52); c48 skipped for V1 (rebuild needed); d6e and c53 waiting for slots.
 - 2026-11-30T04:41Z checker (Sun Nov 29 20:34 PT, Post B slot): Buffer posts listed for acct 1 (IG+TikTok) and acct 2 (FB+Pinterest), runs 46354443431 and 46354436077, both success. Checked Post A Nov 29 (Labrador, 18:00Z) and Post B Nov 29 (Boston, 04:00Z): sent on IG, TikTok, FB, Pinterest. No failed, error or stuck items. Nothing missed, nothing forced, nothing deleted. Future scheduled posts (Nov 30 A Corgi through Dec 5) left untouched.
 - 2026-11-30T17:41Z checker (Mon Nov 30 09:00 PT Post A slot, run 09:40 PT): Buffer posts listed for acct 1 (IG+TikTok) and acct 2 (FB+Pinterest), runs 46475330444 and 46475310208, both success. Checked Post A Nov 30 (Corgi, 17:00Z): sent on IG, TikTok, FB, Pinterest. Also Post B Nov 29 (Boston, Nov 30 04:00Z) sent on all 4 apps. No failed, error or stuck items. Nothing missed, nothing forced, nothing deleted. Heads-up (not a miss): Dec 4 04:00Z (Post B for Dec 3 PT) has no post on any of the 4 apps yet; generator/auto-scheduler owns filling it. Future scheduled posts left untouched.
+
+## 2026-11-30T18:42Z checker (Mon Nov 30, 10:30 PT run)
+- Listed Buffer acct1 (IG+TikTok) run 46486347185 and acct2 (FB+Pinterest) run 46486361684; logs read (both success).
+- Mon Nov 30 9:00 PT Post A (laugh01_corgi_bread, due 17:00Z): sent on IG, TikTok, Facebook, Pinterest.
+- Sun Nov 29 20:00 PT Post B (Boston Terrier, due 04:00Z Nov 30): sent on IG, TikTok, Facebook, Pinterest.
+- Earlier items due 20+ min ago (Nov 29 A Labrador, Nov 29 B Golden Retriever, Nov 28, etc.): all sent on all channels checked. No failed, error or stuck items.
+- Nothing forced, nothing deleted. Future scheduled items left alone (Dec 1-5, IG and TikTok and FB/Pinterest).
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+- add_repo tool not present in this run; the existing clone was used. Local main was diverged from origin; reset denied, not retried.
