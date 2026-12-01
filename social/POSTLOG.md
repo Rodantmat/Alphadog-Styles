@@ -500,3 +500,11 @@
 - Status counts per job: 88 sent, 12 scheduled (all future, Dec 2 04:00Z to Dec 5 04:00Z) per account. 0 failed/error/stuck.
 - Future scheduled items untouched.
 - Result: OK.
+
+## 2026-12-01T18:37Z Post checker (Tue Dec 1, 10:34 PT run)
+- Listed Buffer posts: acct1 (IG+TikTok) run 46716640722 and acct2 (FB+Pinterest) run 46716645981, both success; job logs read.
+- Post A Dec 1 9:00 PT ("Real dogs in shades vs. our designs", due 17:00Z): sent on IG, TikTok, FB, Pinterest (Pinterest uses its own caption).
+- Post B Nov 30 20:00 PT (Chihuahua, due Dec 1 04:00Z): sent on IG, TikTok, FB, Pinterest.
+- Missed: none. Forced: none. Deleted: none. Failed/error/stuck: none.
+- Future scheduled, untouched: 6 per channel, Dec 2 04:00Z to Dec 5 04:00Z. Heads-up (not a miss): no Buffer item yet for Dec 4 04:00Z (Post B for Dec 3) or Dec 5 17:00Z (Post A Dec 5); generator/auto-scheduler owns these.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
