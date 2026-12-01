@@ -536,6 +536,26 @@
     "note": "replaces c55 (all 3 breeds of same-day A d7d: Cavalier, Chihuahua, Mini Schnauzer; Heather Navy twice). Built 2026-11-30 (seed 591, French Bulldog lead): excludes d7d breeds/colours/Dad Hat+Polo, c57 breeds/people/colours/product+colour; relaxed: Ash twice (tee B), small emblems on folded tee/hoodie; Dec 7 A (laugh4) must avoid c59 colours/breeds"
    },
    "status": "A d7d_which_one_chihuahua built, needs scheduling (due Dec 6 18:00Z): its 'music already used' BLOCK was a FALSE POSITIVE (own registration), fixed in variation.py 2026-11-30 | B c59 built, needs scheduling (due Dec 7 04:00Z), replaces c55 (breed clash with same-day A)"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "Mon",
+   "A": {
+    "video": "social/videos/laugh01_gsd_poker.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Hip-hop & Trap",
+    "music": "mx637",
+    "note": "laugh4 new joke 'Why are German Shepherds bad at poker? / Their tails tell everything!' (JOKES.md #14), laugh track 418, bg pg_rural_crossroads_0 (real scenery), GSD merch tee cream big face / hoodie light blue big face / white tank emblem / mint wtank back / foam cap, looped 12.0 s, caption social/videos/laugh01_gsd_poker.caption.txt; contact sheet 6 fps reviewed"
+   },
+   "B": {
+    "id": "c60",
+    "reel": "out/postc/c60/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Latin & Reggae",
+    "music": "mx274",
+    "note": "Labrador lead, built 2026-11-30 (seed 602): zero exact-colour overlap with c59 and same-day A (cream/light blue/white/mint/blue trim), no foam hat, GSD excluded, art c40+; relaxed (V14): Sport Grey hoodie twice, small emblem on folded black hoodie. Dec 8 A must avoid c60 colours/breeds"
+   },
+   "status": "built, needs scheduling (A due Dec 7 17:00Z, B due Dec 8 04:00Z)"
   }
  ]
 }

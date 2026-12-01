@@ -579,5 +579,28 @@
    "pt_aerial_beach_02_1.jpg",
    "pt_mossy_brick_1.jpg"
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "model": "laugh4",
+  "breeds": [
+   "german_shepherd"
+  ],
+  "merch": [
+   "tee/german_shepherd/2CR",
+   "hoodie/german_shepherd/5LB",
+   "tank/german_shepherd/1WH",
+   "wtank/german_shepherd/3MI_back",
+   "cap_foam/german_shepherd/2FB"
+  ],
+  "music": "mx637",
+  "joke": "Why are German Shepherds bad at poker? / Their tails tell everything!",
+  "laugh": "418",
+  "neon_color": "",
+  "name": "laugh01_gsd_poker",
+  "type": "laugh4",
+  "bg_ids": [
+   "pg_rural_crossroads_0.jpg"
+  ]
  }
 ]

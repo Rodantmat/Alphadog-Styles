@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "100682@6ae589d0_Sport Grey",
+   "raw": "100682",
+   "breed": "Labrador Retriever",
+   "colour": "Sport Grey",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_03_0.jpg",
+   "bgname": "Ferndale Studio 03",
+   "fam": "hdri:studio:0",
+   "ratio": 9.4
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "100615@6ae58817_Natural",
+   "raw": "100615",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Natural",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pt_climbing_wall_base_1.jpg",
+   "bgname": "Climbing Wall Base",
+   "fam": "texture:wall:0",
+   "ratio": 3.4
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102059@6aed2f03_Forest",
+   "raw": "102059",
+   "breed": "Australian Shepherd",
+   "colour": "Forest",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_kloppenheim_06_puresky_1.jpg",
+   "bgname": "Kloppenheim 06 (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.7
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98425@6ae58d73_Sport Grey",
+   "raw": "98425",
+   "breed": "Border Collie",
+   "colour": "Sport Grey",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Metal029.jpg",
+   "bgname": "Metal 029",
+   "fam": "texture:x:2",
+   "ratio": 7.2
+  },
+  {
+   "i": 4,
+   "prod": "Dad Hat",
+   "cam": "135048@6ae79f89_Stone",
+   "raw": "135048",
+   "breed": "Dachshund",
+   "colour": "Stone",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_studio_small_02_2.jpg",
+   "bgname": "Studio Small 02",
+   "fam": "hdri:indoor:3",
+   "ratio": 7.4
+  },
+  {
+   "i": 5,
+   "prod": "Hoodie",
+   "cam": "98432@6ae58039_Black",
+   "raw": "98432",
+   "breed": "Great Dane",
+   "colour": "Black",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Metal011.jpg",
+   "bgname": "Metal 011",
+   "fam": "texture:x:3",
+   "ratio": 6.2
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "92720@6ae6cd93_Athletic Heather",
+   "raw": "92720",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Athletic Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_plank_flooring_04_1.jpg",
+   "bgname": "Plank Flooring 04",
+   "fam": "texture:floor:0",
+   "ratio": 7.0
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "100620@6ae5749f_Heather Navy",
+   "raw": "100620",
+   "breed": "Rottweiler",
+   "colour": "Heather Navy",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_paul_lobe_haus_0.jpg",
+   "bgname": "Paul Lobe Haus",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.9
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.4643990929705213,
+ "shot_len": 0.6733786848072563,
+ "variant": "v5",
+ "hook_id": 1
+}

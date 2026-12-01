@@ -118,3 +118,5 @@
 - 2026-12-05 Post B c57: mx787.mp3 "Love" - Michael Ramir C. [Funk & Disco, style postB]
 - 2026-12-03 Post B c58: mx822.mp3 "Banjo Man in Africa" - Michael Ramir C. [Feel-good, style postB]
 - 2026-12-06 Post B c59: mx640.mp3 "Smooth Jazz" - Francisco Alvear [Chill & Lo-fi, style postB]
+- 2026-12-07 A laugh01_gsd_poker: mx637.mp3 "Wounds" - Eugenio Mininni [Hip-hop & Trap, style laugh4]
+- 2026-12-07 Post B c60: mx274.mp3 "Reggaetton" - Arulo [Latin & Reggae, style postB]
