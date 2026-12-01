@@ -475,7 +475,7 @@
     "music": "mx822",
     "note": "replaces c54 (colours Maroon/Heather Navy/Charcoal/Ash shared with neighbour B c51/c52). Built 2026-11-30 (seed 563, Shiba Inu lead): zero exact-colour overlap with c51+c52, same-day A laugh02_bernese and next-morning A d5d (colours, foam/dad hat products, A breeds bernese/rottweiler/boxer/doberman/bulldog); relaxed (V14): art window c49+, people window c52, breed window none; tee-heavy (colour pool exhausted), 3 greys, small chest emblems on 3 tees/hoodie"
    },
-   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z); B c58 built, needs scheduling (due Dec 4 04:00Z) | replaces c54 (colour clash with c51/c52), 2026-11-30 generator run"
+   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z). B c58 BLOCKED, not scheduled (due Dec 4 04:00Z): shares Shiba Inu + Miniature Schnauzer with neighbour B c51 (owner rule 8: no shared breed between neighbours). 2026-12-01 fill run; rebuild needed."
   },
   {
    "date": "2026-12-04",
@@ -515,7 +515,7 @@
     "music": "mx787",
     "note": "replaces c53 (Maroon/Navy colours + Dad Hat shared with neighbour c52). Built 2026-11-30 (seed 571, Rottweiler lead): zero exact-colour overlap with c52, same-day A d6e (Ash, boxer) and next-morning A d7d (Black, Athletic Heather, greens, Dad Hat/Polo, its 4 breeds); relaxed (V14): breed window none (Border Collie, Bernese repeat c52), people window c52; folded Sand hoodie and white mesh cap emblems small"
    },
-   "status": "B c57 built, needs scheduling (due Dec 6 04:00Z) | replaces c53 (V1 colour clash vs c52), 2026-11-30 generator run. A d6e_neon_boxer: 'BLOCKED' note was a FALSE POSITIVE of the variation.py re-check (clashed with its own registration); fixed in variation.py 2026-11-30, check now OK -> A built, needs scheduling (due Dec 5 18:00Z)"
+   "status": "A d6e_neon_boxer SCHEDULED on all 4 apps (Dec 5 18:00Z, 2026-12-01 fill run). B c57 BLOCKED, not scheduled (due Dec 6 04:00Z): shares Bernese Mountain Dog + Border Collie with neighbour B c52 (rule 8). Rebuild needed."
   },
   {
    "date": "2026-12-06",
@@ -535,7 +535,7 @@
     "music": "mx640",
     "note": "replaces c55 (all 3 breeds of same-day A d7d: Cavalier, Chihuahua, Mini Schnauzer; Heather Navy twice). Built 2026-11-30 (seed 591, French Bulldog lead): excludes d7d breeds/colours/Dad Hat+Polo, c57 breeds/people/colours/product+colour; relaxed: Ash twice (tee B), small emblems on folded tee/hoodie; Dec 7 A (laugh4) must avoid c59 colours/breeds"
    },
-   "status": "A d7d_which_one_chihuahua built, needs scheduling (due Dec 6 18:00Z): its 'music already used' BLOCK was a FALSE POSITIVE (own registration), fixed in variation.py 2026-11-30 | B c59 built, needs scheduling (due Dec 7 04:00Z), replaces c55 (breed clash with same-day A)"
+   "status": "A d7d_which_one_chihuahua SCHEDULED on all 4 apps (Dec 6 18:00Z, 2026-12-01 fill run). B c59 BLOCKED, not scheduled (due Dec 7 04:00Z): shares French Bulldog, German Shorthaired Pointer, Golden Retriever with B c52 (rule 8). Rebuild needed."
   },
   {
    "date": "2026-12-07",
@@ -555,7 +555,7 @@
     "music": "mx274",
     "note": "Labrador lead, built 2026-11-30 (seed 602): zero exact-colour overlap with c59 and same-day A (cream/light blue/white/mint/blue trim), no foam hat, GSD excluded, art c40+; relaxed (V14): Sport Grey hoodie twice, small emblem on folded black hoodie. Dec 8 A must avoid c60 colours/breeds"
    },
-   "status": "built, needs scheduling (A due Dec 7 17:00Z, B due Dec 8 04:00Z)"
+   "status": "A laugh01_gsd_poker SCHEDULED on all 4 apps (Dec 7 17:00Z, 2026-12-01 fill run). B c60 BLOCKED, not scheduled (due Dec 8 04:00Z): shares Bernese Mountain Dog + Border Collie with B c52 (rule 8). Rebuild needed."
   }
  ]
 }

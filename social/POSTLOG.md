@@ -508,3 +508,16 @@
 - Missed: none. Forced: none. Deleted: none. Failed/error/stuck: none.
 - Future scheduled, untouched: 6 per channel, Dec 2 04:00Z to Dec 5 04:00Z. Heads-up (not a miss): no Buffer item yet for Dec 4 04:00Z (Post B for Dec 3) or Dec 5 17:00Z (Post A Dec 5); generator/auto-scheduler owns these.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-01T20:30Z Buffer fill run (Tue Dec 1 12:20 PT, scheduled task)
+- Posts check (buffer-run posts, acct1 run 46735470477, acct2 run 46735475490): every Nov 30 and Dec 1 post is `sent` on IG, TikTok, FB and Pinterest. 0 failed, 0 missed, nothing forced or deleted.
+- ADDED (plan commit 842754f0; runs 46736337411 acct1 ig_tt, 46736333138 acct2 fbpin; re-list confirmed): A d6e_neon_boxer Dec 5 18:00Z, A d7d_which_one_chihuahua Dec 6 18:00Z, A laugh01_gsd_poker Dec 7 17:00Z, each on all 4 apps. Buffer now 9/10 per channel (Dec 2 to Dec 7 17:00Z). variation.py check OK on all three.
+- BLOCKED, NOT SCHEDULED (owner rule 8: no shared breed between neighbouring Post B; the builds need redoing with breed exclusions):
+  - B c58 (Dec 4 04:00Z): Shiba Inu and Miniature Schnauzer shared with c51.
+  - B c57 (Dec 6 04:00Z): Bernese Mountain Dog and Border Collie shared with c52.
+  - B c59 (Dec 7 04:00Z) and B c60 (Dec 8 04:00Z): French Bulldog, German Shorthaired Pointer, Golden Retriever (c59) and Bernese, Border Collie (c60) shared with c52.
+- ALERT (stock): Post B slots Dec 4, 6, 7 and 8 have no compliant built reel, and no Post A is built for Dec 8 (7-day lead target). Post A is covered to Dec 7.
+- NOT TOUCHED, flagged: c51 (Dec 3) and c52 (Dec 5) already scheduled share French Bulldog, GSHP, Golden Retriever and Shiba Inu; c50 and c51 share Pembroke Welsh Corgi. The generator should rebuild one of each pair with breed exclusions.
+- Accepted minor overlaps (not blocking): hoodie on d6e vs c52 the same day (Ash vs Heather Navy); wtank on d7d vs laugh01 (Light Orange vs Mint).
+- Tooling gap (still open): scripts/video/postb_variety.py cannot read out/postc/*/meta.json, so Post B neighbour checks were done by hand this run.
+- Result: posts OK (0 missed); 3 added; 4 Post B items blocked; ALERT on Post B and Dec 8 Post A stock.
