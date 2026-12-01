@@ -491,3 +491,12 @@
 - Missed: none. Forced: none. Deleted: none.
 - Future scheduled: 7 per channel, Dec 1 17:00Z to Dec 5 04:00Z, untouched.
 - Result: OK.
+
+## 2026-12-01T17:39Z Post checker (morning, Post A Tue Dec 1 slot, due 17:00Z / 09:00 PT)
+- Checked Buffer posts (acct1 run 46705080902, acct2 run 46705096358, both success; job logs read).
+- Post A Real dogs in shades (d2d_shades_vs_ours, due 2026-12-01T17:00Z): sent on IG, TikTok, FB, Pinterest. All 4 apps OK (Pinterest caption is its own text per plan_20261126_d2d_d4d_fbpin.json).
+- Post B Chihuahua (due 2026-12-01T04:00Z): sent on all 4 (checked in the 04:35Z run, still sent).
+- Missed: none. Forced: none. Deleted: none.
+- Status counts per job: 88 sent, 12 scheduled (all future, Dec 2 04:00Z to Dec 5 04:00Z) per account. 0 failed/error/stuck.
+- Future scheduled items untouched.
+- Result: OK.
