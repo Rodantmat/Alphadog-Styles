@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102060@6ae6c9fb_Sand Dune",
+   "raw": "102060",
+   "breed": "French Bulldog",
+   "colour": "Sand Dune",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_provence_studio_3.jpg",
+   "bgname": "Provence Studio",
+   "fam": "hdri:studio:3",
+   "ratio": 7.3
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "100615@6ae5744f_Light Pink",
+   "raw": "100615",
+   "breed": "Beagle",
+   "colour": "Light Pink",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pt_exterior_wall_cladding_0.jpg",
+   "bgname": "Exterior Wall Cladding",
+   "fam": "texture:outdoor:0",
+   "ratio": 3.4
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "98426@6ae579fc_Dark Chocolate",
+   "raw": "98426",
+   "breed": "Boston Terrier",
+   "colour": "Dark Chocolate",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_corrugated_iron_0.jpg",
+   "bgname": "Corrugated Iron",
+   "fam": "texture:wall:2",
+   "ratio": 6.2
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "102058@6ae6cae2_Soft Pink",
+   "raw": "102058",
+   "breed": "Standard Poodle",
+   "colour": "Soft Pink",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_snow_field_3.jpg",
+   "bgname": "Snow Field",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.2
+  },
+  {
+   "i": 4,
+   "prod": "Tee A",
+   "cam": "100619@6ae5856f_Maroon",
+   "raw": "100619",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Maroon",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_syferfontein_1d_clear_puresky_0.jpg",
+   "bgname": "Syferfontein 1d Clear (Pure Sky)",
+   "fam": "hdri:outdoor:2",
+   "ratio": 6.2
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "92720@6ae6ca55_Ash",
+   "raw": "92720",
+   "breed": "Golden Retriever",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_RoofingTiles014A.jpg",
+   "bgname": "Roofing Tiles 014 A",
+   "fam": "texture:x:0",
+   "ratio": 5.2
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "98430@6ae57ea8_Dark Heather",
+   "raw": "98430",
+   "breed": "English Bulldog",
+   "colour": "Dark Heather",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_dawn_puresky_0.jpg",
+   "bgname": "Qwantani Dawn (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.2
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "92720@6ae6cb88_Ash",
+   "raw": "92720",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Ash",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_moon_footprints_01_0.jpg",
+   "bgname": "Moon Footprints 01",
+   "fam": "texture:outdoor:0",
+   "ratio": 3.5
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.45278911564625857,
+ "shot_len": 0.6733786848072563,
+ "variant": "v5",
+ "hook_id": 1
+}

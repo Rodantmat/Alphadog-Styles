@@ -115,3 +115,6 @@
 - 2026-12-03 Post B c54: mx512.mp3 "Holiday / Seasonal 5" - Diego Nava [Feel-good, style postB]
 - 2026-12-06 Post B c55: mx56.mp3 "Couture" - Ahjay Stelino [Electronic & House, style postB]
 - 2026-12-06 Post A d7d_which_one_chihuahua: mx559.mp3 "Spring" - Eugenio Mininni [Pop & Party, style d7]
+- 2026-12-05 Post B c57: mx787.mp3 "Love" - Michael Ramir C. [Funk & Disco, style postB]
+- 2026-12-03 Post B c58: mx822.mp3 "Banjo Man in Africa" - Michael Ramir C. [Feel-good, style postB]
+- 2026-12-06 Post B c59: mx640.mp3 "Smooth Jazz" - Francisco Alvear [Chill & Lo-fi, style postB]
