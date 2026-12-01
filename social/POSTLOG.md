@@ -484,3 +484,10 @@
 - Look-alike white-mockup reels (b01-b14, m41-m53): none scheduled, none pending.
 - docs/schedule.json: status notes added for Dec 3, Dec 5 and Dec 6 (BLOCKED, with reasons).
 - Result: posts OK (0 missed); 0 added; 4 built items blocked; ALERT on stock. gh's GH_TOKEN is invalid in this session, but gh REST dispatch and reads worked.
+
+## 2026-12-01T04:37Z Post checker (evening, Post B Nov 30 slot)
+- Checked Buffer posts (acct1 run 46576867501, acct2 run 46576870262, both success).
+- Post B Chihuahua (due 2026-12-01 04:00Z): sent on IG, TikTok, FB, Pinterest. All 4 apps OK.
+- Missed: none. Forced: none. Deleted: none.
+- Future scheduled: 7 per channel, Dec 1 17:00Z to Dec 5 04:00Z, untouched.
+- Result: OK.
