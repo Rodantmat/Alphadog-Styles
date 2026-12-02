@@ -107,8 +107,16 @@ def build(o):
     return body
 def fulfil(o):
     body=build(o)
-    r=pf("POST",f"/v1/shops/{SHOP}/orders.json",body)
-    pf("POST",f"/v1/shops/{SHOP}/orders/{r['id']}/send_to_production.json",{})
+    r=None
+    for x in (pf("GET",f"/v1/shops/{SHOP}/orders.json?limit=50") or {}).get("data",[]):   # never create a second Printify order for the same store order
+        if (x.get("metadata") or {}).get("shop_order_id")==o["id"] or x.get("external_id")==o["id"]: r=x; print("reusing existing Printify order",o["id"],flush=True); break
+    if not r: r=pf("POST",f"/v1/shops/{SHOP}/orders.json",body)
+    st("POST",f"/api/internal/orders/{o['id']}",{"status":"paid","printify_id":r["id"]})
+    for a in range(5):                       # Printify needs a moment to validate a new order before it can be sent
+        try: pf("POST",f"/v1/shops/{SHOP}/orders/{r['id']}/send_to_production.json",{}); break
+        except RuntimeError as e:
+            if a==4 or "8502" not in str(e): raise
+            time.sleep(25)
     st("POST",f"/api/internal/orders/{o['id']}",{"status":"in_production","printify_id":r["id"]}); print("sent",o["id"],r["id"],flush=True)
 for o in st("GET","/api/internal/orders?status=paid_test")["items"]:  # Stripe TEST payments: build every print file to prove the pipeline, never touch Printify
     try:

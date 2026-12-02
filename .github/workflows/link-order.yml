@@ -1,9 +1,0 @@
-name: link-order
-on: { workflow_dispatch: {} }
-jobs:
-  go:
-    runs-on: ubuntu-latest
-    steps:
-      - env: { A: "${{ secrets.STORE_ADMIN_TOKEN }}" }
-        run: |
-          curl -s -X POST https://alphadogstyles.com/api/internal/orders/MK-AM-112-9609203-2768262 -H "x-admin-token: $(printf '%s' "$A" | tr -d '[:space:]')" -H "content-type: application/json" -H "User-Agent: alphadog" -d '{"status":"in_production","printify_id":"6b0f88f00bb99232f10442cf"}'; echo
