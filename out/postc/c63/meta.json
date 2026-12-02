@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102060@6ae6c9fb_Sand Dune",
+   "raw": "102060",
+   "breed": "French Bulldog",
+   "colour": "Sand Dune",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kiara_5_noon_3.jpg",
+   "bgname": "Kiara 5 Noon",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.2
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "100615@6ae574cf_Dark Heather",
+   "raw": "100615",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Dark Heather",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pa_Carpet016.jpg",
+   "bgname": "Carpet 016",
+   "fam": "texture:x:0",
+   "ratio": 4.4
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "98429@6ae57de0_White",
+   "raw": "98429",
+   "breed": "Standard Poodle",
+   "colour": "White",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_blouberg_sunrise_2_3.jpg",
+   "bgname": "Blouberg Sunrise 2",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.5
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "92720@6ae6ccdf_Sand Dune",
+   "raw": "92720",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Sand Dune",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_concrete_tile_facade_0.jpg",
+   "bgname": "Concrete Tile Facade",
+   "fam": "texture:wall:3",
+   "ratio": 7.9
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "98430@6ae57bd8_Military Green",
+   "raw": "98430",
+   "breed": "Border Collie",
+   "colour": "Military Green",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_bell_park_dawn_1.jpg",
+   "bgname": "Bell Park Dawn",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.6
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "102044@6aed2f07_Navy",
+   "raw": "102044",
+   "breed": "Doberman Pinscher",
+   "colour": "Navy",
+   "design": "",
+   "style": "Other",
+   "kind": "flat",
+   "bg": "pt_concrete_wall_001_0.jpg",
+   "bgname": "Concrete Wall 001",
+   "fam": "texture:outdoor:0",
+   "ratio": 4.5
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "98428@6ae5800c_Heather Navy",
+   "raw": "98428",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Heather Navy",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_08_3.jpg",
+   "bgname": "Ferndale Studio 08",
+   "fam": "hdri:studio:0",
+   "ratio": 3.3
+  },
+  {
+   "i": 7,
+   "prod": "Hoodie",
+   "cam": "98424@6ae58157_Maroon",
+   "raw": "98424",
+   "breed": "Shiba Inu",
+   "colour": "Maroon",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Metal052C.jpg",
+   "bgname": "Metal 052 C",
+   "fam": "texture:x:2",
+   "ratio": 6.5
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.11609977324263232,
+ "shot_len": 0.9752380952380952,
+ "variant": "v5",
+ "hook_id": 0
+}

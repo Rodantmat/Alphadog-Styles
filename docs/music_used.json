@@ -817,5 +817,47 @@
   "style": "postB",
   "theme": "Latin & Reggae",
   "title": "Reggaetton"
+ },
+ "mx435.mp3": {
+  "date": "2026-12-08",
+  "use": "Post A d3e_scenery_hoodies",
+  "style": "d3",
+  "theme": "Latin & Reggae",
+  "title": "Uncontrollable"
+ },
+ "mx154.mp3": {
+  "date": "2026-12-03",
+  "use": "Post B c61",
+  "style": "postB",
+  "theme": "Feel-good",
+  "title": "Electron 02"
+ },
+ "mx849.mp3": {
+  "date": "2026-12-05",
+  "use": "Post B c62",
+  "style": "postB",
+  "theme": "Funk & Disco",
+  "title": "Light it Up Boy"
+ },
+ "mx124.mp3": {
+  "date": "2026-12-06",
+  "use": "Post B c63",
+  "style": "postB",
+  "theme": "Electronic & House",
+  "title": "Techno Fest Vibes"
+ },
+ "mx700.mp3": {
+  "date": "2026-12-07",
+  "use": "Post B c64",
+  "style": "postB",
+  "theme": "Chill & Lo-fi",
+  "title": "Pop 03"
+ },
+ "mx130.mp3": {
+  "date": "2026-12-08",
+  "use": "Post B c65",
+  "style": "postB",
+  "theme": "Electronic & House",
+  "title": "Tech House vibes"
  }
 }

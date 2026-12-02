@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "98427@6ae599e2_Light Blue",
+   "raw": "98427",
+   "breed": "Shiba Inu",
+   "colour": "Light Blue",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_modern_buildings_night_3.jpg",
+   "bgname": "Modern Buildings Night",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.5
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "97993@6ae579dd_Heather Navy",
+   "raw": "97993",
+   "breed": "Boston Terrier",
+   "colour": "Heather Navy",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_bamboo_veneer_0.jpg",
+   "bgname": "Bamboo Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 4.1
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "111848@6ae58ba4_Ash",
+   "raw": "111848",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_belfast_sunset_2.jpg",
+   "bgname": "Belfast Sunset",
+   "fam": "hdri:outdoor:5",
+   "ratio": 3.5
+  },
+  {
+   "i": 3,
+   "prod": "Polo",
+   "cam": "102236@6ae79ff1_White",
+   "raw": "102236",
+   "breed": "Standard Poodle",
+   "colour": "White",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Metal035.jpg",
+   "bgname": "Metal 035",
+   "fam": "texture:x:0",
+   "ratio": 4.0
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102062@6ae6cf43_Light Blue",
+   "raw": "102062",
+   "breed": "Border Collie",
+   "colour": "Light Blue",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_wooden_studio_04_3.jpg",
+   "bgname": "Wooden Studio 04",
+   "fam": "hdri:studio:0",
+   "ratio": 6.6
+  },
+  {
+   "i": 5,
+   "prod": "Foam Trucker Hat",
+   "cam": "109489@6ae7a1d9_none",
+   "raw": "109489",
+   "breed": "Australian Shepherd",
+   "colour": "none",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_slate_floor_03_1.jpg",
+   "bgname": "Slate Floor 03",
+   "fam": "texture:floor:0",
+   "ratio": 7.1
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100616@6ae59139_Natural",
+   "raw": "100616",
+   "breed": "Chihuahua",
+   "colour": "Natural",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_gray_pier_0.jpg",
+   "bgname": "Gray Pier",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.4
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "92547@6ae6cf36_Soft Cream",
+   "raw": "92547",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Soft Cream",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Clay007.jpg",
+   "bgname": "Clay 007",
+   "fam": "texture:x:0",
+   "ratio": 3.3
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.2554195011337872,
+ "shot_len": 0.9752380952380952,
+ "variant": "v5",
+ "hook_id": 2
+}

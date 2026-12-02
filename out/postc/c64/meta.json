@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102059@6ae6cbe6_White",
+   "raw": "102059",
+   "breed": "Cane Corso",
+   "colour": "White",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_qwantani_noon_puresky_3.jpg",
+   "bgname": "Qwantani Noon (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.3
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98425@6ae57aed_Forest Green",
+   "raw": "98425",
+   "breed": "Siberian Husky",
+   "colour": "Forest Green",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_WoodFloor044.jpg",
+   "bgname": "Wood Floor 044",
+   "fam": "texture:x:0",
+   "ratio": 4.0
+  },
+  {
+   "i": 2,
+   "prod": "Tee A",
+   "cam": "100615@6ae5744f_Light Pink",
+   "raw": "100615",
+   "breed": "Beagle",
+   "colour": "Light Pink",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pt_scuffed_cement_0.jpg",
+   "bgname": "Scuffed Cement",
+   "fam": "texture:floor:0",
+   "ratio": 4.1
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "92579@6aed2f1d_Black",
+   "raw": "92579",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Black",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_qwantani_puresky_1.jpg",
+   "bgname": "Qwantani (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.5
+  },
+  {
+   "i": 4,
+   "prod": "Polo",
+   "cam": "102236@6ae7a291_Athletic Heather",
+   "raw": "102236",
+   "breed": "Miniature Schnauzer",
+   "colour": "Athletic Heather",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Road009B.jpg",
+   "bgname": "Road 009 B",
+   "fam": "texture:x:0",
+   "ratio": 5.5
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "102054@6ae6cb3c_Soft Pink",
+   "raw": "102054",
+   "breed": "Rottweiler",
+   "colour": "Soft Pink",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_rocky_ridge_2.jpg",
+   "bgname": "Rocky Ridge",
+   "fam": "hdri:outdoor:4",
+   "ratio": 3.3
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100623@6ae573e3_Maroon",
+   "raw": "100623",
+   "breed": "Dachshund",
+   "colour": "Maroon",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_dusk_1_puresky_0.jpg",
+   "bgname": "Qwantani Dusk 1 (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 5.2
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "92720@6ae6ca55_Ash",
+   "raw": "92720",
+   "breed": "Golden Retriever",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_dirt_aerial_03_0.jpg",
+   "bgname": "Dirt Aerial 03",
+   "fam": "texture:outdoor:0",
+   "ratio": 4.8
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.32507936507936463,
+ "shot_len": 0.6733786848072563,
+ "variant": "v5",
+ "hook_id": 1
+}

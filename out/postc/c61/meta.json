@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "111847@6ae58068_Light Pink",
+   "raw": "111847",
+   "breed": "Boston Terrier",
+   "colour": "Light Pink",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_paul_lobe_haus_2.jpg",
+   "bgname": "Paul Lobe Haus",
+   "fam": "hdri:outdoor:3",
+   "ratio": 5.0
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "102046@6aed2f16_Navy",
+   "raw": "102046",
+   "breed": "Siberian Husky",
+   "colour": "Navy",
+   "design": "",
+   "style": "Other",
+   "kind": "folded",
+   "bg": "pt_bamboo_veneer_1.jpg",
+   "bgname": "Bamboo Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 6.2
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "98427@6ae57db9_White",
+   "raw": "98427",
+   "breed": "Dachshund",
+   "colour": "White",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_modern_buildings_night_3.jpg",
+   "bgname": "Modern Buildings Night",
+   "fam": "hdri:outdoor:0",
+   "ratio": 4.2
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "97993@6ae576d5_Natural",
+   "raw": "97993",
+   "breed": "Doberman Pinscher",
+   "colour": "Natural",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_scuffed_cement_1.jpg",
+   "bgname": "Scuffed Cement",
+   "fam": "texture:floor:0",
+   "ratio": 4.6
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "92581@6aed2eec_Dark Grey Heather",
+   "raw": "92581",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Dark Grey Heather",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_kloofendal_38d_partly_cloudy_puresky_0.jpg",
+   "bgname": "Kloofendal 38d Partly Cloudy (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.9
+  },
+  {
+   "i": 5,
+   "prod": "Polo",
+   "cam": "102236@6ae7a2cb_White",
+   "raw": "102236",
+   "breed": "Boxer",
+   "colour": "White",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_moon_footprints_01_1.jpg",
+   "bgname": "Moon Footprints 01",
+   "fam": "texture:outdoor:0",
+   "ratio": 3.5
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "92578@6aed2f0b_Asphalt",
+   "raw": "92578",
+   "breed": "Great Dane",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_newman_lobby_1.jpg",
+   "bgname": "Newman Lobby",
+   "fam": "hdri:indoor:0",
+   "ratio": 3.4
+  },
+  {
+   "i": 7,
+   "prod": "Hoodie",
+   "cam": "98424@6ae57dae_Dark Heather",
+   "raw": "98424",
+   "breed": "German Shepherd",
+   "colour": "Dark Heather",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_bamboo_veneer_0.jpg",
+   "bgname": "Bamboo Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 4.5
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.2554195011337867,
+ "shot_len": 0.7198185941043084,
+ "variant": "v5",
+ "hook_id": 2
+}

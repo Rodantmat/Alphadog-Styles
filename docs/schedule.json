@@ -468,14 +468,14 @@
     "note": "laugh2 new joke 'Why is a Bernese the best winter coat? / 100 pounds of fluff!' (JOKES.md #16), laugh track 413, bg pg_viale_giuseppe_garibaldi_2 (night city), looped 12.0 s, caption social/videos/laugh02_bernese.caption.txt (3 tags + send-this line, rule 16c)"
    },
    "B": {
-    "id": "c58",
-    "reel": "out/postc/c58/reel.mp4",
+    "id": "c61",
+    "reel": "out/postc/c61/reel.mp4",
     "slot": "20:00 PT",
     "theme": "Feel-good",
-    "music": "mx822",
-    "note": "replaces c54 (colours Maroon/Heather Navy/Charcoal/Ash shared with neighbour B c51/c52). Built 2026-11-30 (seed 563, Shiba Inu lead): zero exact-colour overlap with c51+c52, same-day A laugh02_bernese and next-morning A d5d (colours, foam/dad hat products, A breeds bernese/rottweiler/boxer/doberman/bulldog); relaxed (V14): art window c49+, people window c52, breed window none; tee-heavy (colour pool exhausted), 3 greys, small chest emblems on 3 tees/hoodie"
+    "music": "mx154",
+    "note": "replaces c58 (rule 8: shared breeds with neighbouring Post B). Built 2026-12-01 (seed 704, Boston Terrier lead) with breed exclusion vs both neighbouring B reels (C2_EXCLP); minor V14 relaxations: some people cutouts repeat vs non-adjacent reels, one repeated colour inside reel"
    },
-   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z). B c58 BLOCKED, not scheduled (due Dec 4 04:00Z): shares Shiba Inu + Miniature Schnauzer with neighbour B c51 (owner rule 8: no shared breed between neighbours). 2026-12-01 fill run; rebuild needed."
+   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z). | B c61 built, needs scheduling (replaces c58)"
   },
   {
    "date": "2026-12-04",
@@ -508,14 +508,14 @@
     "note": "d6 neon, ONE new breed boxer, hoodie/boxer/3AS_back (ash), cyan art + orange text on real brick wall pt_brick_wall_10_1, looped 11.6 s, caption social/videos/d6e_neon_boxer.caption.txt"
    },
    "B": {
-    "id": "c57",
-    "reel": "out/postc/c57/reel.mp4",
+    "id": "c62",
+    "reel": "out/postc/c62/reel.mp4",
     "slot": "20:00 PT",
     "theme": "Funk & Disco",
-    "music": "mx787",
-    "note": "replaces c53 (Maroon/Navy colours + Dad Hat shared with neighbour c52). Built 2026-11-30 (seed 571, Rottweiler lead): zero exact-colour overlap with c52, same-day A d6e (Ash, boxer) and next-morning A d7d (Black, Athletic Heather, greens, Dad Hat/Polo, its 4 breeds); relaxed (V14): breed window none (Border Collie, Bernese repeat c52), people window c52; folded Sand hoodie and white mesh cap emblems small"
+    "music": "mx849",
+    "note": "replaces c57 (rule 8: shared breeds with neighbouring Post B). Built 2026-12-01 (seed 811, Rottweiler lead) with breed exclusion vs both neighbouring B reels (C2_EXCLP); minor V14 relaxations: some people cutouts repeat vs non-adjacent reels, one repeated colour inside reel"
    },
-   "status": "A d6e_neon_boxer SCHEDULED on all 4 apps (Dec 5 18:00Z, 2026-12-01 fill run). B c57 BLOCKED, not scheduled (due Dec 6 04:00Z): shares Bernese Mountain Dog + Border Collie with neighbour B c52 (rule 8). Rebuild needed."
+   "status": "A d6e_neon_boxer SCHEDULED on all 4 apps (Dec 5 18:00Z, 2026-12-01 fill run). | B c62 built, needs scheduling (replaces c57)"
   },
   {
    "date": "2026-12-06",
@@ -528,14 +528,14 @@
     "note": "d7 which one is yours: chihuahua tee back, aussie dad hat, schnauzer wtank, cavalier polo; real bgs; looped 10.7 s; caption social/videos/d7d_which_one_chihuahua.caption.txt"
    },
    "B": {
-    "id": "c59",
-    "reel": "out/postc/c59/reel.mp4",
+    "id": "c63",
+    "reel": "out/postc/c63/reel.mp4",
     "slot": "20:00 PT",
-    "theme": "Chill & Lo-fi",
-    "music": "mx640",
-    "note": "replaces c55 (all 3 breeds of same-day A d7d: Cavalier, Chihuahua, Mini Schnauzer; Heather Navy twice). Built 2026-11-30 (seed 591, French Bulldog lead): excludes d7d breeds/colours/Dad Hat+Polo, c57 breeds/people/colours/product+colour; relaxed: Ash twice (tee B), small emblems on folded tee/hoodie; Dec 7 A (laugh4) must avoid c59 colours/breeds"
+    "theme": "Electronic & House",
+    "music": "mx124",
+    "note": "replaces c59 (rule 8: shared breeds with neighbouring Post B). Built 2026-12-01 (seed 821, French Bulldog lead) with breed exclusion vs both neighbouring B reels (C2_EXCLP); minor V14 relaxations: some people cutouts repeat vs non-adjacent reels, one repeated colour inside reel"
    },
-   "status": "A d7d_which_one_chihuahua SCHEDULED on all 4 apps (Dec 6 18:00Z, 2026-12-01 fill run). B c59 BLOCKED, not scheduled (due Dec 7 04:00Z): shares French Bulldog, German Shorthaired Pointer, Golden Retriever with B c52 (rule 8). Rebuild needed."
+   "status": "A d7d_which_one_chihuahua SCHEDULED on all 4 apps (Dec 6 18:00Z, 2026-12-01 fill run). | B c63 built, needs scheduling (replaces c59)"
   },
   {
    "date": "2026-12-07",
@@ -548,14 +548,34 @@
     "note": "laugh4 new joke 'Why are German Shepherds bad at poker? / Their tails tell everything!' (JOKES.md #14), laugh track 418, bg pg_rural_crossroads_0 (real scenery), GSD merch tee cream big face / hoodie light blue big face / white tank emblem / mint wtank back / foam cap, looped 12.0 s, caption social/videos/laugh01_gsd_poker.caption.txt; contact sheet 6 fps reviewed"
    },
    "B": {
-    "id": "c60",
-    "reel": "out/postc/c60/reel.mp4",
+    "id": "c64",
+    "reel": "out/postc/c64/reel.mp4",
     "slot": "20:00 PT",
-    "theme": "Latin & Reggae",
-    "music": "mx274",
-    "note": "Labrador lead, built 2026-11-30 (seed 602): zero exact-colour overlap with c59 and same-day A (cream/light blue/white/mint/blue trim), no foam hat, GSD excluded, art c40+; relaxed (V14): Sport Grey hoodie twice, small emblem on folded black hoodie. Dec 8 A must avoid c60 colours/breeds"
+    "theme": "Chill & Lo-fi",
+    "music": "mx700",
+    "note": "replaces c60 (rule 8: shared breeds with neighbouring Post B). Built 2026-12-01 (seed 831, Cane Corso lead) with breed exclusion vs both neighbouring B reels (C2_EXCLP); minor V14 relaxations: some people cutouts repeat vs non-adjacent reels, one repeated colour inside reel"
    },
-   "status": "A laugh01_gsd_poker SCHEDULED on all 4 apps (Dec 7 17:00Z, 2026-12-01 fill run). B c60 BLOCKED, not scheduled (due Dec 8 04:00Z): shares Bernese Mountain Dog + Border Collie with B c52 (rule 8). Rebuild needed."
+   "status": "A laugh01_gsd_poker SCHEDULED on all 4 apps (Dec 7 17:00Z, 2026-12-01 fill run). | B c64 built, needs scheduling (replaces c60)"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tue",
+   "A": {
+    "video": "social/videos/d3e_scenery_hoodies.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Latin & Reggae",
+    "music": "mx435",
+    "note": "d3 scenery: 8 small breeds (bichon, havanese, maltese, mini poodle, pomeranian, pug, shih tzu, yorkie) on hoodies/tanks/tees, 8 real scenery photos, caption social/videos/d3e_scenery_hoodies.caption.txt"
+   },
+   "B": {
+    "id": "c65",
+    "reel": "out/postc/c65/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx130",
+    "note": "Shiba lead, seed 841; excludes c64 breeds, d3e colours and bgs"
+   },
+   "status": "built, needs scheduling"
   }
  ]
 }

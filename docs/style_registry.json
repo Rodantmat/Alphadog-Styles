@@ -602,5 +602,45 @@
   "bg_ids": [
    "pg_rural_crossroads_0.jpg"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "model": "d3",
+  "breeds": [
+   "bichon_frise",
+   "havanese",
+   "maltese",
+   "mini_poodle",
+   "pomeranian",
+   "pug",
+   "shih_tzu",
+   "yorkshire_terrier"
+  ],
+  "merch": [
+   "wtank/bichon_frise/5HG",
+   "tank/havanese/5HE",
+   "tank/maltese/1BK_back",
+   "wtank/mini_poodle/1TB_back",
+   "hoodie/pomeranian/1SA",
+   "tee/pug/1RD_back",
+   "hoodie/shih_tzu/2GR",
+   "hoodie/yorkshire_terrier/1PK_back"
+  ],
+  "bg_ids": [
+   "pg_crosswalk_0.jpg",
+   "pg_sabie_tent_0.jpg",
+   "pg_qwantani_dusk_1_puresky_0.jpg",
+   "pg_narrow_moonlit_road_1.jpg",
+   "pg_pool_1.jpg",
+   "pg_drakensberg_solitary_mountain_puresky_0.jpg",
+   "pg_moonlit_golf_0.jpg",
+   "pg_konigsallee_0.jpg"
+  ],
+  "music": "mx435",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "",
+  "name": "d3e_scenery_hoodies",
+  "type": "d3"
  }
 ]
