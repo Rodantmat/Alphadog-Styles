@@ -530,3 +530,11 @@
 - Post A Dec 1 09:00 PT (d2d_shades_vs_ours) and Post B Nov 30: all four sent (checked earlier), no changes.
 - Final status: IG OK, TikTok OK, FB OK, Pinterest OK (forced). Result: OK.
 - Heads-up (not a miss): no Buffer item for Dec 4 04:00Z (Post B for Dec 3, c61) on any app.
+
+## 2026-12-02T17:38Z Post checker (Wed Dec 2 09:36 PT run, A slot)
+- Listed Buffer posts: acct 1 (IG+TikTok, run 46933961389) and acct 2 (FB+Pinterest, run 46933962719), both success, job logs read.
+- Post A Dec 2 09:00 PT (d4d_german_shepherd_line_art, due 2026-12-02T17:00Z): IG sent, TikTok sent, FB sent, Pinterest sent.
+- Post B Dec 1 20:00 PT (c50, due 2026-12-02T04:00Z): IG sent, TikTok sent, FB sent, Pinterest sent (forced item 6b0fa1fca547c92df8406749 from the earlier run).
+- Missed: none. Forced: none. Deleted: none. Failed/error/stuck: none.
+- Future scheduled, untouched: 7 per channel, Dec 3 04:00Z to Dec 7 17:00Z. Heads-up (not a miss): no Buffer item for Dec 4 04:00Z (Post B for Dec 3, c61) on any app; the auto-scheduler owns it.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
