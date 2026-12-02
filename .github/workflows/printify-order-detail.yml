@@ -1,0 +1,17 @@
+name: printify-order-detail
+on: { workflow_dispatch: { inputs: { oid: { default: "6b0f88f00bb99232f10442cf" } } } }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - env: { T: "${{ secrets.PRINTIFY_TOKEN }}", OID: "${{ inputs.oid }}" }
+        run: |
+          python3 - <<'P'
+          import os,json,urllib.request
+          T=os.environ["T"].strip()
+          r=urllib.request.Request(f"https://api.printify.com/v1/shops/29559517/orders/{os.environ['OID']}.json",headers={"Authorization":"Bearer "+T,"User-Agent":"ad"})
+          o=json.load(urllib.request.urlopen(r)); o.pop("address_to",None)
+          for li in o.get("line_items",[]):
+              li.get("metadata",{}).pop("image",None); li.pop("print_areas",None)
+          print("DETAIL",json.dumps(o)[:3000])
+          P
