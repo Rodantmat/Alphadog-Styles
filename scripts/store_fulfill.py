@@ -89,14 +89,24 @@ def neck_url(prod):
     except Exception: return None
 PRODS={p["id"]:p for p in cat["products"]}; _lab={}
 _V3=json.load(open("out/brand_v2_ids.json")) if os.path.exists("out/brand_v2_ids.json") else {}
-def label_url(prod,lab,dark=False):
-    """Inside neck label. Uses the SAME approved v3 artwork (logo + 'AlphaDog Styles', top half of the label) as the live listings, so
-    Printify's mandatory layer (size, fabric, country of origin, care) below it stays fully legible. Verified in Printify's product editor 2026-12-02."""
-    if lab["pos"]=="neck":
-        k="neck_whiteink_v3" if dark else "neck_blackink_v3"
-        if k in _V3:
-            if k not in _lab: _lab[k]=pf("GET",f"/v1/uploads/{_V3[k]}.json")["preview_url"]
-            return _lab[k]
+_TONE=json.load(open("out/brand_tone_ids.json")) if os.path.exists("out/brand_tone_ids.json") else {}
+def ctone(prod,color):
+    """garment tone bucket (light/medium/dark) from the catalog hex: same thresholds as scripts/printify_tones.py"""
+    for p in cat['products']:
+        if p['id']==prod:
+            for c in p['colors']:
+                if c[0]==color:
+                    h=c[1].lstrip("#"); r,g,b=[int(h[i:i+2],16) for i in (0,2,4)]; y=(0.299*r+0.587*g+0.114*b)/255
+                    return "dark" if y<0.33 else "light" if y>0.66 else "medium"
+    raise RuntimeError("unknown colour "+color+" for "+prod)
+def label_url(prod,lab,tone):
+    """Inside neck label, tone-on-tone (owner rule 2026-12-02: ink close to the garment tone so it never shows through to the outside).
+    Uses the approved logo + 'AlphaDog Styles' artwork (top half of the label) recoloured light/medium/dark, same as the live listings, so
+    Printify's mandatory layer (size, fabric, country, care) below it stays fully legible."""
+    if lab["pos"]=="neck" and tone in _TONE:
+        k="tone_"+tone
+        if k not in _lab: _lab[k]=pf("GET",f"/v1/uploads/{_TONE[tone]}.json")["preview_url"]
+        return _lab[k]
     raise RuntimeError("no approved neck-label artwork for "+prod+" - refusing to guess a label layout")
 def build(o):
     items=[]; d=o["data"]; s=d["ship"]; nm=s["name"].split(" ",1)
@@ -105,7 +115,7 @@ def build(o):
         for side in ("front","back"):
             if it.get(side): pa[POS[it["prod"]][side]]=upload(f"{o['id']}_{i}_{side}.png",compose(it["prod"],side,it[side],cdark(it["prod"],it["color"])))
         lab=PRODS[it["prod"]].get("label")
-        if lab and lab["pos"]=="neck": pa[lab["pos"]]=label_url(it["prod"],lab,cdark(it["prod"],it["color"]))
+        if lab and lab["pos"]=="neck": pa[lab["pos"]]=label_url(it["prod"],lab,ctone(it["prod"],it["color"]))
         items.append({"print_provider_id":99,"blueprint_id":BP[it["prod"]],"variant_id":variant(it["prod"],it["color"],it["size"]),"print_areas":pa,"quantity":it["qty"]})
     body={"external_id":o["id"],"label":o["id"],"line_items":items,"shipping_method":1,"is_printify_express":False,"send_shipping_notification":not d.get("source"),
       "address_to":{"first_name":nm[0],"last_name":nm[1] if len(nm)>1 else ".","email":o["email"] or "orders@alphadogstyles.com","phone":s.get("phone") or "","country":s.get("country") or "US","region":s.get("st") or "","address1":s["a1"],"address2":s.get("a2",""),"city":s["city"],"zip":s["zip"]}}
