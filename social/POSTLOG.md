@@ -521,3 +521,12 @@
 - Accepted minor overlaps (not blocking): hoodie on d6e vs c52 the same day (Ash vs Heather Navy); wtank on d7d vs laugh01 (Light Orange vs Mint).
 - Tooling gap (still open): scripts/video/postb_variety.py cannot read out/postc/*/meta.json, so Post B neighbour checks were done by hand this run.
 - Result: posts OK (0 missed); 3 added; 4 Post B items blocked; ALERT on Post B and Dec 8 Post A stock.
+
+## 2026-12-02T04:53Z Post checker (Tue Dec 1, 20:35 PT run)
+- Listed Buffer posts: acct 2 (FB+Pinterest) and acct 1 (IG+TikTok); both runs success, job logs read.
+- Post B Dec 1 20:00 PT (c50, American Pit Bull Terrier, due 2026-12-02T04:00Z): IG sent, TikTok sent, FB sent. Pinterest ERROR: "Sorry! This site doesn't allow you to save Pins" (rawError: Failed to send pin).
+- Forced: deleted errored Pinterest item 6b0b37e4c2c05b6cf49c3c05 (acct 2). Plan social/plan_force_20261202_0443_1.json: same caption, video and Pinterest board metadata as the original c50 entry, due 2026-12-02T04:50:00Z. Dispatched to acct 2 (run 46811735468, scheduled as 6b0fa1fca547c92df8406749).
+- Re-list after due time (run 46812881073): forced Pinterest post sent. Retry not needed.
+- Post A Dec 1 09:00 PT (d2d_shades_vs_ours) and Post B Nov 30: all four sent (checked earlier), no changes.
+- Final status: IG OK, TikTok OK, FB OK, Pinterest OK (forced). Result: OK.
+- Heads-up (not a miss): no Buffer item for Dec 4 04:00Z (Post B for Dec 3, c61) on any app.
