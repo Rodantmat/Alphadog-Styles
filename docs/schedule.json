@@ -475,7 +475,7 @@
     "music": "mx154",
     "note": "replaces c58 (rule 8: shared breeds with neighbouring Post B). Built 2026-12-01 (seed 704, Boston Terrier lead) with breed exclusion vs both neighbouring B reels (C2_EXCLP); minor V14 relaxations: some people cutouts repeat vs non-adjacent reels, one repeated colour inside reel"
    },
-   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z). | B c61 built, needs scheduling (replaces c58)"
+   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z). | B c61 built but NOT scheduled (2026-12-02 run): colour overlap with neighbour B posts, White with c51 (Dec 2 B) and Navy with c52 (Dec 4 B); owner rule 8 and the back-to-back colour check fail. Generator: rebuild with C2_NOCOL/C2_EXCLC covering c51/c52 colours."
   },
   {
    "date": "2026-12-04",
@@ -515,7 +515,7 @@
     "music": "mx849",
     "note": "replaces c57 (rule 8: shared breeds with neighbouring Post B). Built 2026-12-01 (seed 811, Rottweiler lead) with breed exclusion vs both neighbouring B reels (C2_EXCLP); minor V14 relaxations: some people cutouts repeat vs non-adjacent reels, one repeated colour inside reel"
    },
-   "status": "A d6e_neon_boxer SCHEDULED on all 4 apps (Dec 5 18:00Z, 2026-12-01 fill run). | B c62 built, needs scheduling (replaces c57)"
+   "status": "A d6e_neon_boxer scheduled on all 4 apps (Dec 5 18:00Z). | B c62 built but NOT scheduled (2026-12-02 run): colour overlap with neighbours, Navy and Heather Navy with c52 (Dec 4 B), and Heather Navy, Military Green, Navy and White with c63. Generator: rebuild with colour exclusion vs c52 and c63."
   },
   {
    "date": "2026-12-06",
@@ -535,7 +535,7 @@
     "music": "mx124",
     "note": "replaces c59 (rule 8: shared breeds with neighbouring Post B). Built 2026-12-01 (seed 821, French Bulldog lead) with breed exclusion vs both neighbouring B reels (C2_EXCLP); minor V14 relaxations: some people cutouts repeat vs non-adjacent reels, one repeated colour inside reel"
    },
-   "status": "A d7d_which_one_chihuahua SCHEDULED on all 4 apps (Dec 6 18:00Z, 2026-12-01 fill run). | B c63 built, needs scheduling (replaces c59)"
+   "status": "A d7d_which_one_chihuahua scheduled on all 4 apps (Dec 6 18:00Z). | B c63 built but NOT scheduled (2026-12-02 run): colour overlap with neighbours, Heather Navy, Military Green, Navy and White with c62, and Maroon and White with c64. Generator: rebuild with colour exclusion vs c62 and c64."
   },
   {
    "date": "2026-12-07",
@@ -555,7 +555,7 @@
     "music": "mx700",
     "note": "replaces c60 (rule 8: shared breeds with neighbouring Post B). Built 2026-12-01 (seed 831, Cane Corso lead) with breed exclusion vs both neighbouring B reels (C2_EXCLP); minor V14 relaxations: some people cutouts repeat vs non-adjacent reels, one repeated colour inside reel"
    },
-   "status": "A laugh01_gsd_poker SCHEDULED on all 4 apps (Dec 7 17:00Z, 2026-12-01 fill run). | B c64 built, needs scheduling (replaces c60)"
+   "status": "A laugh01_gsd_poker scheduled on all 4 apps (Dec 7 17:00Z). | B c64 built but NOT scheduled (2026-12-02 run): colour overlap with neighbours, Maroon and White with c63, and Ash and White with c65. Generator: rebuild with colour exclusion vs c63 and c65."
   },
   {
    "date": "2026-12-08",
@@ -575,7 +575,7 @@
     "music": "mx130",
     "note": "Shiba lead, seed 841; excludes c64 breeds, d3e colours and bgs"
    },
-   "status": "built, needs scheduling"
+   "status": "A d3e_scenery_hoodies SCHEDULED on all 4 apps (Dec 8 17:00Z, 2026-12-02 fill run; variation.py check OK; plan social/plan_20261202_d3e_ig_tt.json + _fbpin.json). | B c65 built but NOT scheduled: colour overlap with c64, Ash and White. Generator: rebuild."
   }
  ]
 }

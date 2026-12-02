@@ -547,3 +547,11 @@
 - Future scheduled, untouched: 7 per channel, Dec 3 04:00Z to Dec 7 17:00Z.
 - Heads-up (not a miss): no Buffer item yet for Post B Dec 3 (Dec 4 04:00Z), Dec 4 B (Dec 5 04:00Z), Dec 5 B (Dec 6 04:00Z), Dec 6 B (Dec 7 04:00Z). None due yet; auto-scheduler owns them.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-02T20:45Z Buffer fill run (Wed Dec 2 12:45 PT, scheduled task)
+- Posts check (acct1 run 46960935674, acct2 run 46960942620, job logs read): every item due so far is `sent` on IG, TikTok, FB and Pinterest. 0 failed, 0 missed, 0 error, nothing forced or deleted.
+- ADDED: A d3e_scenery_hoodies, Dec 8 17:00Z, on IG, TikTok, FB and Pinterest (plan social/plan_20261202_d3e_ig_tt.json and _fbpin.json; runs 46961981912 acct1, 46961985635 acct2; re-list run 46962476907 / 46962482442 confirmed). variation.py check OK. Buffer now 8 of 10 per channel, through Dec 8 17:00Z.
+- BLOCKED, built but NOT scheduled (colour overlap between neighbouring Post B, owner rule 8): c61 (Dec 4 04:00Z), c62 (Dec 6), c63 (Dec 7), c64 (Dec 8 04:00Z), c65 (Dec 9). Shared colour names: c51-c61 White; c61-c52 Navy; c52-c62 Navy and Heather Navy; c62-c63 Heather Navy, Military Green, Navy, White; c63-c64 Maroon, White; c64-c65 Ash, White. Breeds, music and exact product+colour pairs are clean. Owner decision: if one shared colour name is acceptable, c61 and c62 fit the 2 free slots per channel now; otherwise the generator rebuilds with colour exclusion (C2_NOCOL/C2_EXCLC).
+- ALERT (stock): no Post B is scheduled for Dec 4, 6, 7, 8 or 9. No Post A built for Dec 9 (7-day lead target missed). Look-alike white-mockup reels: none scheduled.
+- OPEN (owner rule 8, not enforced by any script): breed repeats within a 7-post window across c45-c65 (for example French Bulldog in c51 and c63). Tooling gap: postb_variety.py still cannot read out/postc/*/meta.json, so Post B neighbour checks were done by hand.
+- Result: posts OK (0 missed); 1 added; 5 Post B reels blocked; ALERT on Post B and Dec 9 stock.
