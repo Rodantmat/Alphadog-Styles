@@ -46,6 +46,19 @@ def _amz():
     import amazon_sp as A
     if not (os.environ.get("AMZ_LWA_CLIENT_ID") and os.environ.get("AMZ_LWA_CLIENT_SECRET") and os.environ.get("AMZ_LWA_REFRESH_TOKEN")): return None,None
     return A,{"CLIENT_ID":os.environ["AMZ_LWA_CLIENT_ID"].strip(),"CLIENT_SECRET":os.environ["AMZ_LWA_CLIENT_SECRET"].strip(),"REFRESH_TOKEN":os.environ["AMZ_LWA_REFRESH_TOKEN"].strip()}
+def _amz_address(A,c,oid):
+    """Shipping address is restricted PII: needs a Restricted Data Token. Falls back to the plain call."""
+    import json, urllib.request, urllib.error
+    path=f"/orders/v0/orders/{oid}/address"
+    try:
+        t=A.call(c,"POST","/tokens/2021-03-01/restrictedDataToken",body={"restrictedResources":[{"method":"GET","path":path,"dataElements":["shippingAddress"]}]},tries=2,quiet=True).get("restrictedDataToken")
+        if t:
+            req=urllib.request.Request(A.API+path,headers={"x-amz-access-token":t,"Content-Type":"application/json","User-Agent":A.UA})
+            with urllib.request.urlopen(req,timeout=90) as r:
+                return (json.loads(r.read().decode()).get("payload") or {}).get("ShippingAddress") or {}
+    except Exception as e:
+        print("amazon address RDT failed:",str(e)[:300])
+    return (A.call(c,"GET",path).get("payload") or {}).get("ShippingAddress") or {}
 def amazon_poll():
     A,c=_amz()
     if not A: print("amazon: no keys yet"); return 0
@@ -57,7 +70,7 @@ def amazon_poll():
         its=(A.call(c,"GET",f"/orders/v0/orders/{oid}/orderItems").get("payload") or {}).get("OrderItems",[])
         ours=[x for x in its if SKU.match((x.get("SellerSKU") or "").upper())]
         if not ours: continue
-        ad=(A.call(c,"GET",f"/orders/v0/orders/{oid}/address").get("payload") or {}).get("ShippingAddress") or {}
+        ad=_amz_address(A,c,oid)
         if not ad.get("AddressLine1"): print("amazon order",oid,"has no shipping address yet - skipped"); continue
         ship={"name":ad.get("Name",""),"a1":ad.get("AddressLine1",""),"a2":ad.get("AddressLine2") or "","city":ad.get("City",""),"st":ad.get("StateOrRegion",""),"zip":ad.get("PostalCode",""),"phone":ad.get("Phone") or "","country":ad.get("CountryCode") or "US"}
         cents=int(round(float((o.get("OrderTotal") or {}).get("Amount") or 0)*100))
