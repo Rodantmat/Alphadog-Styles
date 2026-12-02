@@ -2,7 +2,7 @@
 Printify auto-adds its mandatory required layer (size/fabric/origin/care) on save. Existing artwork is untouched. DRY=1 lists only. ONLY=id,id limits."""
 import os,json,urllib.request,urllib.error,time,collections
 T=os.environ["PRINTIFY_TOKEN"].strip();DRY=os.environ.get("DRY","1")=="1"
-ONLY=set(filter(None,os.environ.get("ONLY","").split(",")));BPS={12,145,77,18,39}
+ONLY=set(filter(None,os.environ.get("ONLY","").split(",")));BPS={12,145,77,18,39,6}
 def call(m,p,b=None,retry=8):
     for a in range(retry):
         d=json.dumps(b).encode() if b is not None else None
