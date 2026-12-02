@@ -538,3 +538,12 @@
 - Missed: none. Forced: none. Deleted: none. Failed/error/stuck: none.
 - Future scheduled, untouched: 7 per channel, Dec 3 04:00Z to Dec 7 17:00Z. Heads-up (not a miss): no Buffer item for Dec 4 04:00Z (Post B for Dec 3, c61) on any app; the auto-scheduler owns it.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-02T18:40Z Post checker (Wed Dec 2 10:34 PT run)
+- Listed Buffer posts: acct 1 (IG+TikTok, run 46942475651) and acct 2 (FB+Pinterest, run 46942479959), both success, job logs read (job 143680703586 / 143680717435).
+- Post A Dec 2 09:00 PT (d4d_german_shepherd_line_art, due 2026-12-02T17:00Z): IG sent, TikTok sent, FB sent, Pinterest sent.
+- Post B Dec 1 20:00 PT (c50 American Pit Bull Terrier, due 2026-12-02T04:00Z): IG sent, TikTok sent, FB sent, Pinterest sent (forced item 6b0fa1fca547c92df8406749 from the 04:50Z run).
+- Missed: none. Forced: none. Deleted: none. Failed/error/stuck: none.
+- Future scheduled, untouched: 7 per channel, Dec 3 04:00Z to Dec 7 17:00Z.
+- Heads-up (not a miss): no Buffer item yet for Post B Dec 3 (Dec 4 04:00Z), Dec 4 B (Dec 5 04:00Z), Dec 5 B (Dec 6 04:00Z), Dec 6 B (Dec 7 04:00Z). None due yet; auto-scheduler owns them.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
