@@ -88,11 +88,16 @@ def neck_url(prod):
     try: return pf("GET",f"/v1/uploads/{neck['blackink']}.json")["preview_url"]
     except Exception: return None
 PRODS={p["id"]:p for p in cat["products"]}; _lab={}
-def label_url(prod,lab):  # AlphaDog logo label: full-size canvas for the label area with the logo placed like the product listings
-    if prod in _lab: return _lab[prod]
-    W,H=lab["area"]; logo=Image.open("shop/brand/neck_blackink.png").convert("RGBA"); w=int(lab["scale"]*W); logo=logo.resize((w,int(w*logo.height/logo.width)),Image.LANCZOS)
-    can=Image.new("RGBA",(W,H),(0,0,0,0)); can.paste(logo,(int(lab["x"]*W-logo.width/2),int(lab["y"]*H-logo.height/2)),logo)
-    o=io.BytesIO(); can.save(o,"PNG"); _lab[prod]=upload(f"label_{prod}.png",o.getvalue()); return _lab[prod]
+_V3=json.load(open("out/brand_v2_ids.json")) if os.path.exists("out/brand_v2_ids.json") else {}
+def label_url(prod,lab,dark=False):
+    """Inside neck label. Uses the SAME approved v3 artwork (logo + 'AlphaDog Styles', top half of the label) as the live listings, so
+    Printify's mandatory layer (size, fabric, country of origin, care) below it stays fully legible. Verified in Printify's product editor 2026-12-02."""
+    if lab["pos"]=="neck":
+        k="neck_whiteink_v3" if dark else "neck_blackink_v3"
+        if k in _V3:
+            if k not in _lab: _lab[k]=pf("GET",f"/v1/uploads/{_V3[k]}.json")["preview_url"]
+            return _lab[k]
+    raise RuntimeError("no approved neck-label artwork for "+prod+" - refusing to guess a label layout")
 def build(o):
     items=[]; d=o["data"]; s=d["ship"]; nm=s["name"].split(" ",1)
     for i,it in enumerate(o["data"]["items"]):
@@ -100,7 +105,7 @@ def build(o):
         for side in ("front","back"):
             if it.get(side): pa[POS[it["prod"]][side]]=upload(f"{o['id']}_{i}_{side}.png",compose(it["prod"],side,it[side],cdark(it["prod"],it["color"])))
         lab=PRODS[it["prod"]].get("label")
-        if lab: pa[lab["pos"]]=label_url(it["prod"],lab)
+        if lab and lab["pos"]=="neck": pa[lab["pos"]]=label_url(it["prod"],lab,cdark(it["prod"],it["color"]))
         items.append({"print_provider_id":99,"blueprint_id":BP[it["prod"]],"variant_id":variant(it["prod"],it["color"],it["size"]),"print_areas":pa,"quantity":it["qty"]})
     body={"external_id":o["id"],"label":o["id"],"line_items":items,"shipping_method":1,"is_printify_express":False,"send_shipping_notification":not d.get("source"),
       "address_to":{"first_name":nm[0],"last_name":nm[1] if len(nm)>1 else ".","email":o["email"] or "orders@alphadogstyles.com","phone":s.get("phone") or "","country":s.get("country") or "US","region":s.get("st") or "","address1":s["a1"],"address2":s.get("a2",""),"city":s["city"],"zip":s["zip"]}}
