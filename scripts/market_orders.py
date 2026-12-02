@@ -71,6 +71,9 @@ def amazon_poll():
         ours=[x for x in its if SKU.match((x.get("SellerSKU") or "").upper())]
         if not ours: continue
         ad=_amz_address(A,c,oid)
+        try:
+            import audit_log; audit_log.log("amazon_address_read",oid,"ok" if ad.get("AddressLine1") else "none")
+        except Exception: pass
         if not ad.get("AddressLine1"): print("amazon order",oid,"has no shipping address yet - skipped"); continue
         ship={"name":ad.get("Name",""),"a1":ad.get("AddressLine1",""),"a2":ad.get("AddressLine2") or "","city":ad.get("City",""),"st":ad.get("StateOrRegion",""),"zip":ad.get("PostalCode",""),"phone":ad.get("Phone") or "","country":ad.get("CountryCode") or "US"}
         cents=int(round(float((o.get("OrderTotal") or {}).get("Amount") or 0)*100))

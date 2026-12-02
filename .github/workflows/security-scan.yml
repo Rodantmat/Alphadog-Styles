@@ -1,0 +1,46 @@
+name: security-scan
+# Vulnerability scans every 14 days (and on every release to main), code scanning, secret scan. Reports are committed (12-month+ retention).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 1,15 * *'
+  push:
+    branches: [main]
+    paths: ["store/**", "scripts/market_orders.py", "scripts/store_fulfill.py", "scripts/amazon_sp.py"]
+permissions:
+  contents: write
+  security-events: write
+  actions: read
+jobs:
+  codeql:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { language: [javascript-typescript, python] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v3
+        with: { languages: "${{ matrix.language }}" }
+      - uses: github/codeql-action/analyze@v3
+        continue-on-error: true
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Dependency audit + secret scan -> report
+        run: |
+          D=$(date -u +%F); R=docs/security/scan-$D.md; : > $R
+          echo "# Security scan $D" >> $R
+          echo "## npm audit (store worker)" >> $R
+          (cd store/worker && npm install --silent --package-lock-only && npm audit --audit-level=low 2>&1 | tail -25) >> $R || true
+          echo "## pip-audit (scripts)" >> $R
+          pip install -q pip-audit && pip-audit -r <(printf 'requests\npillow\nnumpy\nscipy\ncairosvg\n') 2>&1 | tail -25 >> $R || true
+          echo "## secret pattern scan" >> $R
+          (grep -rIEn "(AKIA[0-9A-Z]{16}|sk_live_[0-9a-zA-Z]{20,}|-----BEGIN (RSA |EC )?PRIVATE KEY-----)" store scripts .github --exclude-dir=node_modules | sed 's/:.*/: possible secret/' | head -5; echo done) >> $R
+          cat $R | tail -40
+          if (cd store/worker && npm audit --audit-level=critical >/dev/null 2>&1); then echo ok; else echo "CRITICAL vulnerability - fix within 7 days (high within 30)" >> $R; fi
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add -f docs/security; git commit -qm "security scan $D" || true; git pull -q --rebase --autostash; git push -q || true
