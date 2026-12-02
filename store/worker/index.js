@@ -375,6 +375,12 @@ export default {
     if(path==="/api/internal/support"&&m==="POST"){await DB.prepare("INSERT INTO support_inbox(mailbox,from_addr,subject,body,raw_size,created) VALUES(?,?,?,?,?,?)").bind(String(body.mailbox||"support"),String(body.from||""),String(body.subject||"").slice(0,300),String(body.body||"").slice(0,20000),0,now()).run();return J({ok:true})}
     if(path==="/api/internal/inbox"&&m==="GET"){const g=async q=>(await DB.prepare(q).all()).results;return J({messages:await g("SELECT email,body,created FROM msgs ORDER BY created DESC LIMIT 50"),subscribers:await g("SELECT email,created FROM subs ORDER BY created DESC LIMIT 200"),orders:await g("SELECT id,email,status,total,created FROM orders WHERE status NOT IN ('awaiting_payment','smoke_test') ORDER BY created DESC LIMIT 50")})}
     if(path==="/api/internal/dbcheck"&&m==="GET"){try{return J(await diag(env0.DATABASE_URL,env0.HYPERDRIVE))}catch(e){return J({error:String(e.message)},500)}}
+    if(path==="/api/internal/market/purge"&&m==="POST"){
+      // Privacy: erase the buyer's address/phone from marketplace orders 25+ days after they shipped (keeps order id, items, tracking)
+      const cut=now()-25*86400000;const r=await DB.prepare("SELECT id,data FROM orders WHERE id LIKE 'MK-%' AND status IN ('shipped','delivered') AND updated<?").bind(cut).all();let n=0;
+      for(const x of r.results){let d;try{d=JSON.parse(x.data)}catch(e){continue}if(!d.ship||d.ship.purged)continue;d.ship={purged:true,country:d.ship.country||"US"};await DB.prepare("UPDATE orders SET data=? WHERE id=?").bind(JSON.stringify(d),x.id).run();n++}
+      return J({ok:true,purged:n});
+    }
     if(path==="/api/internal/orders"&&m==="GET"&&u.searchParams.get("email")){const r=await DB.prepare("SELECT id,email,data,total,status,printify_id,tracking,created FROM orders WHERE email=? ORDER BY created DESC LIMIT 20").bind(u.searchParams.get("email").toLowerCase()).all();return J({items:r.results.map(x=>({...x,data:JSON.parse(x.data)}))})}
     if(path==="/api/internal/orders"&&m==="GET"){const st=u.searchParams.get("status")||"paid";const r=await DB.prepare("SELECT id,email,data,total,status,printify_id FROM orders WHERE status=? ORDER BY created LIMIT 50").bind(st).all();return J({items:r.results.map(x=>({...x,data:JSON.parse(x.data)}))})}
     if((mm=path.match(/^\/api\/internal\/orders\/([\w-]+)$/))&&m==="POST"){

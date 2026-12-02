@@ -138,3 +138,5 @@ for o in ([] if os.environ.get("ONLY_TEST")=="1" else st("GET","/api/internal/or
     except Exception as e: print("track error",o["id"],e)
 st("POST","/api/internal/kv/fulfil_last",{"v":int(time.time()*1000)})
 print("DONE")
+try: print("privacy purge:",st("POST","/api/internal/market/purge",{}),flush=True)
+except Exception as e: print("purge skipped:",str(e)[:120],flush=True)
