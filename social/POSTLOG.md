@@ -564,3 +564,8 @@
 - Future scheduled, untouched: 14 per account, earliest Dec 3 17:00Z (Post A Dec 3).
 - Heads-up (not a miss, not yet due): schedule.json has Post B for Dec 3 (c66, due Dec 4 04:00Z), Dec 5, Dec 6, Dec 7 and Dec 8 lacking Buffer items on some apps; the auto-scheduler (12:12 PT) owns these. Stock ALERT from prior runs still applies.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+- Post A Dec 3 09:00 PT (laugh02 Bernese, due 2026-12-03T17:00Z): IG sent, TikTok sent, FB sent, Pinterest sent. (checked 2026-12-03T17:40Z)
+- Post B Dec 3 20:00 PT is not yet due (Dec 4 04:00Z); not checked here.
+- Missed: none. Forced: none. Deleted: none. Past-due non-sent: none.
+- Future scheduled, untouched: acct1 IG/TT and acct2 FB/Pinterest earliest Dec 4 17:00Z. Dec 4 04:00Z (Post B c66) has no Buffer item on any app; auto-scheduler (12:12 PT) owns it.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
