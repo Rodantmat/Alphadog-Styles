@@ -578,3 +578,14 @@
 - Missed: none. Forced: none. Deleted: none.
 - Not yet due (not a miss): Post B Dec 3 (c66, Dec 4 04:00Z) has no Buffer item on any app; auto-scheduler (12:12 PT) owns it.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-03T20:30Z Buffer fill run (Wed Dec 3 12:30 PT, scheduled task)
+- Posts check (acct1 run 47194114255, acct2 run 47194127896, job logs read): every past-due item is `sent` on IG, TikTok, FB and Pinterest, incl. A Dec 3 09:00 PT (laugh02_bernese) and B Dec 3 20:00 PT (c51 French Bulldog). 0 failed, 0 missed, nothing forced or deleted.
+- ADDED on all 4 apps: B c66 (Dec 4 04:00Z, Great Dane), c67 (Dec 6 04:00Z, English Bulldog), c68 (Dec 7 04:00Z, French Bulldog), c69 (Dec 8 04:00Z, Beagle). Plans social/plan_20261203_b66_b69_ig_tt.json (acct1 run 47194830891) and social/plan_20261203_b66_b69_fbpin.json (acct2 run 47194846784); all RESULT scheduled; re-list runs 47195408485 (acct1) and 47195418744 (acct2) confirm.
+- Channels now FULL: 10 scheduled per channel, Dec 4 04:00Z to Dec 8 17:00Z.
+- BLOCKED (built, not scheduled, Buffer 10/10): B c70 (Dec 9 04:00Z), A d1f_pitbull_walk (Dec 9 17:00Z), B c71 (Dec 10 04:00Z). Schedule them first when a slot frees.
+- Checks run: variation.py check d1f_pitbull_walk = OK; pick_music.py check = ok (130 used of 1017); music of c66-c69 used only once; adjacent Post B (c51, c66, c52, c67, c68, c69, c70, c71) share no colour, breed or background and alternate music theme; no banned Post B breed in c66-c69.
+- OPEN RULE 8 (owner, not enforced by any script): breeds repeat inside a 7-post window across the whole Post B run (each reel has 8 breeds from ~25 allowed, so a strict window cannot be met). Breaches include c66 vs c68/c69, c68 vs c70, c69 vs c71, c67 vs c70. c66-c69 were scheduled anyway, because the same overlap already runs through the posted c45-c51. Owner decision needed: relax to lead-breed only, or expand the Post B people/breed cutout pool.
+- ALERT (stock): schedule.json ends at Dec 9. No built A or B for Dec 10 or later (7-day lead target missed by 1 day). Tomorrow (Dec 4) has A d5d and B c52 in Buffer, so no tomorrow alert.
+- Look-alikes: none scheduled (no old b01-b14 / m41-m53 items).
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: 0 missed; 4 added; 3 blocked by the channel cap; ALERT on stock after Dec 9 and the open rule-8 breed repeats.

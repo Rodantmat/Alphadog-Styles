@@ -475,7 +475,7 @@
     "music": "mx44",
     "note": "replaces c61 (rule 8/V1 colour overlap with neighbouring Post B). Built 2026-12-02 with disjoint colour groups vs neighbours and same-day A; breeds/people/bgs disjoint from adjacent B (checked); V14 minor: repeated grey/colour tones inside reel"
    },
-   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z). | B c66 built, needs scheduling (replaces c61, colour overlap)"
+   "status": "A laugh02_bernese scheduled on all 4 apps (Dec 3 17:00Z). | B c66 SCHEDULED on all 4 apps (Dec 4 04:00Z, 2026-12-03 fill run; plans social/plan_20261203_b66_b69_ig_tt.json + _fbpin.json)"
   },
   {
    "date": "2026-12-04",
@@ -515,7 +515,7 @@
     "music": "mx853",
     "note": "replaces c62 (rule 8/V1 colour overlap with neighbouring Post B). Built 2026-12-02 with disjoint colour groups vs neighbours and same-day A; breeds/people/bgs disjoint from adjacent B (checked); V14 minor: repeated grey/colour tones inside reel"
    },
-   "status": "A d6e_neon_boxer scheduled on all 4 apps (Dec 5 18:00Z). | B c67 built, needs scheduling (replaces c62, colour overlap)"
+   "status": "A d6e_neon_boxer scheduled on all 4 apps (Dec 5 18:00Z). | B c67 SCHEDULED on all 4 apps (Dec 6 04:00Z, 2026-12-03 fill run)"
   },
   {
    "date": "2026-12-06",
@@ -535,7 +535,7 @@
     "music": "mx603",
     "note": "replaces c63 (rule 8/V1 colour overlap with neighbouring Post B). Built 2026-12-02 with disjoint colour groups vs neighbours and same-day A; breeds/people/bgs disjoint from adjacent B (checked); V14 minor: repeated grey/colour tones inside reel"
    },
-   "status": "A d7d_which_one_chihuahua scheduled on all 4 apps (Dec 6 18:00Z). | B c68 built, needs scheduling (replaces c63, colour overlap)"
+   "status": "A d7d_which_one_chihuahua scheduled on all 4 apps (Dec 6 18:00Z). | B c68 SCHEDULED on all 4 apps (Dec 7 04:00Z, 2026-12-03 fill run)"
   },
   {
    "date": "2026-12-07",
@@ -555,7 +555,7 @@
     "music": "mx92",
     "note": "replaces c64 (rule 8/V1 colour overlap with neighbouring Post B). Built 2026-12-02 with disjoint colour groups vs neighbours and same-day A; breeds/people/bgs disjoint from adjacent B (checked); V14 minor: repeated grey/colour tones inside reel"
    },
-   "status": "A laugh01_gsd_poker scheduled on all 4 apps (Dec 7 17:00Z). | B c69 built, needs scheduling (replaces c64, colour overlap)"
+   "status": "A laugh01_gsd_poker scheduled on all 4 apps (Dec 7 17:00Z). | B c69 SCHEDULED on all 4 apps (Dec 8 04:00Z, 2026-12-03 fill run)"
   },
   {
    "date": "2026-12-08",
@@ -575,7 +575,7 @@
     "music": "mx786",
     "note": "replaces c65 (rule 8/V1 colour overlap with neighbouring Post B). Built 2026-12-02 with disjoint colour groups vs neighbours and same-day A; breeds/people/bgs disjoint from adjacent B (checked); V14 minor: repeated grey/colour tones inside reel"
    },
-   "status": "A d3e_scenery_hoodies SCHEDULED on all 4 apps (Dec 8 17:00Z, 2026-12-02 fill run; variation.py check OK; plan social/plan_20261202_d3e_ig_tt.json + _fbpin.json). | B c70 built, needs scheduling (replaces c65, colour overlap)"
+   "status": "A d3e_scenery_hoodies SCHEDULED on all 4 apps (Dec 8 17:00Z, 2026-12-02 fill run; variation.py check OK; plan social/plan_20261202_d3e_ig_tt.json + _fbpin.json). | B c70 built, NOT scheduled: Buffer full (10 per channel through Dec 8 17:00Z); due Dec 9 04:00Z (2026-12-03 fill run)"
   },
   {
    "date": "2026-12-09",
@@ -595,7 +595,7 @@
     "music": "mx1085",
     "note": "Golden Retriever lead, seed 951; excludes c70 breeds/colours, A d1f White/Stone/foam"
    },
-   "status": "A + B built, needs scheduling (2026-12-02 generator run)"
+   "status": "A d1f_pitbull_walk + B c71 built, NOT scheduled: Buffer full (10 per channel) (2026-12-03 fill run); A variation.py check OK"
   }
  ]
 }
