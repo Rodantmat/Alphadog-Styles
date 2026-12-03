@@ -555,3 +555,12 @@
 - ALERT (stock): no Post B is scheduled for Dec 4, 6, 7, 8 or 9. No Post A built for Dec 9 (7-day lead target missed). Look-alike white-mockup reels: none scheduled.
 - OPEN (owner rule 8, not enforced by any script): breed repeats within a 7-post window across c45-c65 (for example French Bulldog in c51 and c63). Tooling gap: postb_variety.py still cannot read out/postc/*/meta.json, so Post B neighbour checks were done by hand.
 - Result: posts OK (0 missed); 1 added; 5 Post B reels blocked; ALERT on Post B and Dec 9 stock.
+
+## 2026-12-03T04:39Z Post checker (Wed Dec 2 20:34 PT run, B slot)
+- Listed Buffer posts: acct 1 (IG+TikTok, run 47036530019) and acct 2 (FB+Pinterest, run 47036538883), both success, job logs read. 200 items: 172 sent, 28 scheduled, 0 failed/error/stuck.
+- Post A Dec 2 09:00 PT (d4d_german_shepherd_line_art, due 2026-12-02T17:00Z): IG sent, TikTok sent, FB sent, Pinterest sent.
+- Post B Dec 2 20:00 PT (c51 French Bulldog, due 2026-12-03T04:00Z): IG sent, TikTok sent, FB sent, Pinterest sent.
+- Missed: none. Forced: none. Deleted: none. Past-due non-sent: none.
+- Future scheduled, untouched: 14 per account, earliest Dec 3 17:00Z (Post A Dec 3).
+- Heads-up (not a miss, not yet due): schedule.json has Post B for Dec 3 (c66, due Dec 4 04:00Z), Dec 5, Dec 6, Dec 7 and Dec 8 lacking Buffer items on some apps; the auto-scheduler (12:12 PT) owns these. Stock ALERT from prior runs still applies.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
