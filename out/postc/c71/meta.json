@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102059@6ae6ca5f_Soft Cream",
+   "raw": "102059",
+   "breed": "Golden Retriever",
+   "colour": "Soft Cream",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_11_2.jpg",
+   "bgname": "Ferndale Studio 11",
+   "fam": "hdri:studio:0",
+   "ratio": 5.8
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "100615@6ae578a0_Ice Grey",
+   "raw": "100615",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Ice Grey",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pt_walnut_veneer_1.jpg",
+   "bgname": "Walnut Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 3.3
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102058@6ae6c9e1_Natural",
+   "raw": "102058",
+   "breed": "French Bulldog",
+   "colour": "Natural",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_kloofendal_overcast_puresky_0.jpg",
+   "bgname": "Kloofendal Overcast (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.0
+  },
+  {
+   "i": 3,
+   "prod": "Polo",
+   "cam": "102236@6ae7a535_Athletic Heather",
+   "raw": "102236",
+   "breed": "Border Collie",
+   "colour": "Athletic Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_rusty_metal_05_0.jpg",
+   "bgname": "Rusty Metal 05",
+   "fam": "texture:metal:0",
+   "ratio": 6.5
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102046@6aed2f1a_Dark Grey Heather",
+   "raw": "102046",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Dark Grey Heather",
+   "design": "",
+   "style": "Other",
+   "kind": "folded",
+   "bg": "pt_blue_plaster_weathered_1.jpg",
+   "bgname": "Blue Plaster Weathered",
+   "fam": "texture:wall:2",
+   "ratio": 4.5
+  },
+  {
+   "i": 5,
+   "prod": "Hoodie",
+   "cam": "98424@6ae5933e_Sport Grey",
+   "raw": "98424",
+   "breed": "Dachshund",
+   "colour": "Sport Grey",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_dark_paneled_wood_1.jpg",
+   "bgname": "Dark Paneled Wood",
+   "fam": "texture:wood:0",
+   "ratio": 7.8
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102054@6ae6ca34_Light Blue",
+   "raw": "102054",
+   "breed": "Labrador Retriever",
+   "colour": "Light Blue",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_studio_small_02_0.jpg",
+   "bgname": "Studio Small 02",
+   "fam": "hdri:indoor:3",
+   "ratio": 6.9
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "100623@6ae575a0_Dark Heather",
+   "raw": "100623",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Dark Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_kloppenheim_03_puresky_0.jpg",
+   "bgname": "Kloppenheim 03 (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.8
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.25541950113379186,
+ "shot_len": 1.0216780045351472,
+ "variant": "v5",
+ "hook_id": 3
+}

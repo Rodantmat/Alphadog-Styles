@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100617@6ae58a4d_Dark Chocolate",
+   "raw": "100617",
+   "breed": "Standard Poodle",
+   "colour": "Dark Chocolate",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_qwantani_moonrise_puresky_0.jpg",
+   "bgname": "Qwantani Moonrise (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 5.5
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "102046@6aed2f03_Maroon",
+   "raw": "102046",
+   "breed": "Australian Shepherd",
+   "colour": "Maroon",
+   "design": "",
+   "style": "Other",
+   "kind": "folded",
+   "bg": "pt_blue_plaster_wall_1.jpg",
+   "bgname": "Blue Plaster Wall",
+   "fam": "texture:outdoor:3",
+   "ratio": 3.8
+  },
+  {
+   "i": 2,
+   "prod": "Tee A",
+   "cam": "100620@6ae5749f_Heather Navy",
+   "raw": "100620",
+   "breed": "Rottweiler",
+   "colour": "Heather Navy",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kloofendal_28d_misty_1.jpg",
+   "bgname": "Kloofendal 28d Misty",
+   "fam": "hdri:outdoor:0",
+   "ratio": 4.8
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98425@6ae57aed_Forest Green",
+   "raw": "98425",
+   "breed": "Siberian Husky",
+   "colour": "Forest Green",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_marble_01_1.jpg",
+   "bgname": "Marble 01",
+   "fam": "texture:floor:0",
+   "ratio": 4.2
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "92578@6aed2ef8_Navy",
+   "raw": "92578",
+   "breed": "Boston Terrier",
+   "colour": "Navy",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_qwantani_sunrise_puresky_2.jpg",
+   "bgname": "Qwantani Sunrise (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 5.4
+  },
+  {
+   "i": 5,
+   "prod": "Tee A",
+   "cam": "97993@6ae58d8c_Navy",
+   "raw": "97993",
+   "breed": "Shiba Inu",
+   "colour": "Navy",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_aerial_beach_01_0.jpg",
+   "bgname": "Aerial Beach 01",
+   "fam": "texture:outdoor:0",
+   "ratio": 3.9
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "98428@6ae57f59_Maroon",
+   "raw": "98428",
+   "breed": "Doberman Pinscher",
+   "colour": "Maroon",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_belfast_sunset_puresky_0.jpg",
+   "bgname": "Belfast Sunset (Pure Sky)",
+   "fam": "hdri:outdoor:4",
+   "ratio": 3.1
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "97992@6ae57d94_Military Green",
+   "raw": "97992",
+   "breed": "German Shepherd",
+   "colour": "Military Green",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_washed_grey_oak_veneer_0.jpg",
+   "bgname": "Washed Grey Oak Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 3.3
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.32507936507937163,
+ "shot_len": 0.6965986394557823,
+ "variant": "v5",
+ "hook_id": 2
+}

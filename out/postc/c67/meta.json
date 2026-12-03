@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "98430@6ae57ea8_Dark Heather",
+   "raw": "98430",
+   "breed": "English Bulldog",
+   "colour": "Dark Heather",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_syferfontein_1d_clear_puresky_2.jpg",
+   "bgname": "Syferfontein 1d Clear (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.4
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "92720@6ae6cb23_Soft Cream",
+   "raw": "92720",
+   "breed": "Beagle",
+   "colour": "Soft Cream",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_slate_floor_03_0.jpg",
+   "bgname": "Slate Floor 03",
+   "fam": "texture:floor:0",
+   "ratio": 7.0
+  },
+  {
+   "i": 2,
+   "prod": "Foam Trucker Hat",
+   "cam": "110570@6ae7a524_none",
+   "raw": "110570",
+   "breed": "American Pit Bull Terrier",
+   "colour": "none",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_aarfontein_dawn_2_2.jpg",
+   "bgname": "Aarfontein Dawn 2",
+   "fam": "hdri:outdoor:4",
+   "ratio": 6.7
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "102045@6ae6cad9_Athletic Heather",
+   "raw": "102045",
+   "breed": "Standard Poodle",
+   "colour": "Athletic Heather",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_wooden_gate_0.jpg",
+   "bgname": "Wooden Gate",
+   "fam": "texture:wood:0",
+   "ratio": 6.2
+  },
+  {
+   "i": 4,
+   "prod": "Polo",
+   "cam": "102926@6ae7a058_White",
+   "raw": "102926",
+   "breed": "Rottweiler",
+   "colour": "White",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_modern_buildings_2.jpg",
+   "bgname": "Modern Buildings",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.1
+  },
+  {
+   "i": 5,
+   "prod": "Hoodie",
+   "cam": "98426@6ae57797_Charcoal",
+   "raw": "98426",
+   "breed": "Miniature Schnauzer",
+   "colour": "Charcoal",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_plastered_wall_0.jpg",
+   "bgname": "Plastered Wall",
+   "fam": "texture:wall:0",
+   "ratio": 3.2
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "92581@6aed2f03_Black",
+   "raw": "92581",
+   "breed": "Australian Shepherd",
+   "colour": "Black",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_qwantani_dusk_2_3.jpg",
+   "bgname": "Qwantani Dusk 2",
+   "fam": "hdri:outdoor:5",
+   "ratio": 4.7
+  },
+  {
+   "i": 7,
+   "prod": "Mesh Trucker Cap",
+   "cam": "109494@6ae7a22a_White",
+   "raw": "109494",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "White",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_embedded_rock_floor_0.jpg",
+   "bgname": "Embedded Rock Floor",
+   "fam": "texture:floor:0",
+   "ratio": 6.8
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.4643990929705206,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 0
+}

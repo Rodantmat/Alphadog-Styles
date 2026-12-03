@@ -642,5 +642,24 @@
   "neon_color": "",
   "name": "d3e_scenery_hoodies",
   "type": "d3"
+ },
+ {
+  "date": "2026-12-09",
+  "model": "d1",
+  "breeds": [
+   "american_pit_bull_terrier"
+  ],
+  "merch": [
+   "polo/american_pit_bull_terrier/4WH",
+   "cap_dad/american_pit_bull_terrier/3DS",
+   "cap_foam/american_pit_bull_terrier/4FB"
+  ],
+  "music": "mx870",
+  "joke": "not excited / hears the word walk / ears up",
+  "name": "d1f_pitbull_walk",
+  "type": "d1",
+  "bg_ids": [
+   "pg_pizzo_pernice_puresky_1.jpg"
+  ]
  }
 ]

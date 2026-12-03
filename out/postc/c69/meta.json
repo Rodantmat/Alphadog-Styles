@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "111847@6ae57429_Charcoal",
+   "raw": "111847",
+   "breed": "Beagle",
+   "colour": "Charcoal",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_syferfontein_1d_clear_puresky_1.jpg",
+   "bgname": "Syferfontein 1d Clear (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.1
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "102046@6ae6cab5_Natural",
+   "raw": "102046",
+   "breed": "Dachshund",
+   "colour": "Natural",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pt_old_planks_02_1.jpg",
+   "bgname": "Old Planks 02",
+   "fam": "texture:wood:0",
+   "ratio": 6.6
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "100682@6ae589d0_Sport Grey",
+   "raw": "100682",
+   "breed": "Labrador Retriever",
+   "colour": "Sport Grey",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_02_0.jpg",
+   "bgname": "Ferndale Studio 02",
+   "fam": "hdri:studio:4",
+   "ratio": 7.1
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "97992@6ae586d0_Ice Grey",
+   "raw": "97992",
+   "breed": "Great Dane",
+   "colour": "Ice Grey",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_WoodFloor043.jpg",
+   "bgname": "Wood Floor 043",
+   "fam": "texture:x:0",
+   "ratio": 6.1
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "111848@6ae58ba4_Ash",
+   "raw": "111848",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_brown_photostudio_06_2.jpg",
+   "bgname": "Brown Photostudio 06",
+   "fam": "hdri:indoor:0",
+   "ratio": 6.3
+  },
+  {
+   "i": 5,
+   "prod": "Polo",
+   "cam": "102236@6ae7a291_Athletic Heather",
+   "raw": "102236",
+   "breed": "Miniature Schnauzer",
+   "colour": "Athletic Heather",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_quatrefoil_jacquard_fabric_0.jpg",
+   "bgname": "Quatrefoil Jacquard Fabric",
+   "fam": "texture:fabric:5",
+   "ratio": 6.2
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102061@6aed2f12_Black",
+   "raw": "102061",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Black",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_lonely_road_afternoon_puresky_2.jpg",
+   "bgname": "Lonely Road Afternoon (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.0
+  },
+  {
+   "i": 7,
+   "prod": "Hoodie",
+   "cam": "98426@6ae575dc_Dark Heather",
+   "raw": "98426",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Dark Heather",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_corrugated_iron_1.jpg",
+   "bgname": "Corrugated Iron",
+   "fam": "texture:wall:2",
+   "ratio": 4.5
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.20897959183673542,
+ "shot_len": 0.9752380952380952,
+ "variant": "v5",
+ "hook_id": 2
+}

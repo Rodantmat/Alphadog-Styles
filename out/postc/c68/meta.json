@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102060@6ae6c9fb_Sand Dune",
+   "raw": "102060",
+   "breed": "French Bulldog",
+   "colour": "Sand Dune",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_moonlit_golf_3.jpg",
+   "bgname": "Moonlit Golf",
+   "fam": "hdri:outdoor:1",
+   "ratio": 7.4
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98424@6ae57587_Forest Green",
+   "raw": "98424",
+   "breed": "Cane Corso",
+   "colour": "Forest Green",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Onyx004.jpg",
+   "bgname": "Onyx 004",
+   "fam": "texture:x:0",
+   "ratio": 6.6
+  },
+  {
+   "i": 2,
+   "prod": "Tee A",
+   "cam": "100620@6ae57ac2_Sand",
+   "raw": "100620",
+   "breed": "Siberian Husky",
+   "colour": "Sand",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_summer_stage_02_3.jpg",
+   "bgname": "Summer Stage 02",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.2
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "92547@6ae6cb96_Soft Pink",
+   "raw": "92547",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Soft Pink",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_aerial_beach_02_0.jpg",
+   "bgname": "Aerial Beach 02",
+   "fam": "texture:outdoor:0",
+   "ratio": 4.9
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "98428@6ae57f59_Maroon",
+   "raw": "98428",
+   "breed": "Doberman Pinscher",
+   "colour": "Maroon",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_autumn_field_puresky_3.jpg",
+   "bgname": "Autumn Field (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.3
+  },
+  {
+   "i": 5,
+   "prod": "Tee A",
+   "cam": "97993@6ae58bcb_Dark Chocolate",
+   "raw": "97993",
+   "breed": "Boxer",
+   "colour": "Dark Chocolate",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_grey_oak_veneer_01_0.jpg",
+   "bgname": "Grey Oak Veneer 01",
+   "fam": "texture:wood:0",
+   "ratio": 6.9
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "98429@6ae57d76_Light Pink",
+   "raw": "98429",
+   "breed": "Golden Retriever",
+   "colour": "Light Pink",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_story_studio_01_1.jpg",
+   "bgname": "Story Studio 01",
+   "fam": "hdri:studio:3",
+   "ratio": 5.6
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "97993@6ae579dd_Heather Navy",
+   "raw": "97993",
+   "breed": "Boston Terrier",
+   "colour": "Heather Navy",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Wood095.jpg",
+   "bgname": "Wood 095",
+   "fam": "texture:x:0",
+   "ratio": 3.5
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.13931972789115565,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 1
+}
