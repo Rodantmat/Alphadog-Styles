@@ -569,3 +569,12 @@
 - Missed: none. Forced: none. Deleted: none. Past-due non-sent: none.
 - Future scheduled, untouched: acct1 IG/TT and acct2 FB/Pinterest earliest Dec 4 17:00Z. Dec 4 04:00Z (Post B c66) has no Buffer item on any app; auto-scheduler (12:12 PT) owns it.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-03 10:34 PT checker run (slot check; Post A Dec 3 09:00 PT due 17:00Z, Post B Dec 2 20:00 PT due 04:00Z)
+- Buffer runs: acct1 47175856500 (IG+TikTok) and acct2 47175878647 (FB+Pinterest), both success; job logs 144501404263 and 144501466330 read.
+- Post A Dec 3 (Bernese Mountain Dog, 17:00Z): sent on IG, TikTok, FB, Pinterest.
+- Post B Dec 2 (French Bulldog, 04:00Z Dec 3): sent on IG, TikTok, FB, Pinterest.
+- Counts per account: 86-88 sent, 6 scheduled per channel (future: Dec 4 17:00Z, Dec 5 04:00Z and 18:00Z, Dec 6 18:00Z, Dec 7 17:00Z, Dec 8 17:00Z), 0 failed/error/stuck.
+- Missed: none. Forced: none. Deleted: none.
+- Not yet due (not a miss): Post B Dec 3 (c66, Dec 4 04:00Z) has no Buffer item on any app; auto-scheduler (12:12 PT) owns it.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
