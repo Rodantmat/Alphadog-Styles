@@ -589,3 +589,11 @@
 - ALERT (stock): schedule.json ends at Dec 9. No built A or B for Dec 10 or later (7-day lead target missed by 1 day). Tomorrow (Dec 4) has A d5d and B c52 in Buffer, so no tomorrow alert.
 - Look-alikes: none scheduled (no old b01-b14 / m41-m53 items).
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: 0 missed; 4 added; 3 blocked by the channel cap; ALERT on stock after Dec 9 and the open rule-8 breed repeats.
+
+## 2026-12-04T04:39Z checker run (Wed Dec 3 20:34 PT, Post B slot; Post B Dec 3 due 2026-12-04T04:00Z)
+- Buffer runs: acct1 47267834050 (IG+TikTok) and acct2 47267836506 (FB+Pinterest), both success; job logs 144822768370 and 144822778062 read.
+- Post B Dec 3 (c66 Great Dane, 04:00Z Dec 4): sent on IG, TikTok, FB, Pinterest.
+- Also re-confirmed: Post A Dec 3 (Bernese, 17:00Z) and Post B Dec 2 (French Bulldog, 04:00Z Dec 3) sent on all 4.
+- Counts per account: 82 sent, 18 scheduled (future, earliest Dec 4 17:00Z), 0 failed/error/stuck.
+- Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
