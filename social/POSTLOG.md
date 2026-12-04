@@ -605,3 +605,11 @@
 - Counts per account: 100 items read, all past-due sent; future scheduled 8 per channel (earliest Dec 5 04:00Z), 0 failed/error/stuck.
 - Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-04T18:41Z checker run (Fri Dec 4 10:34 PT run; Post A due 2026-12-04T17:00Z, Post B Dec 3 due 2026-12-04T04:00Z)
+- Buffer runs: acct1 47399528581 (IG+TikTok) and acct2 47399532823 (FB+Pinterest), both success; job logs 145273895611 and 145273907415 read.
+- Post A Dec 4 (d5d breed compilation, 17:00Z): sent on IG, TikTok, FB, Pinterest.
+- Post B Dec 3 (c66 Great Dane, 04:00Z Dec 4): sent on IG, TikTok, FB, Pinterest.
+- Counts per account: 84 sent, 16 scheduled (future, earliest Dec 5 04:00Z), 0 failed/error/stuck.
+- Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
