@@ -661,5 +661,26 @@
   "bg_ids": [
    "pg_pizzo_pernice_puresky_1.jpg"
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "model": "laugh2",
+  "breeds": [
+   "siberian_husky"
+  ],
+  "merch": [
+   "tee/siberian_husky/2NV",
+   "hoodie/siberian_husky/4GR_back",
+   "wtank/siberian_husky/2MI",
+   "cap_dad/siberian_husky/2DR",
+   "cap_foam/siberian_husky/1FW"
+  ],
+  "music": "mx66",
+  "joke": "What does a Husky say at 6 a.m.? / AWOOO! Wake up!",
+  "laugh": "419",
+  "neon_color": "",
+  "name": "laugh02_husky",
+  "type": "laugh2",
+  "bg_ids": []
  }
 ]

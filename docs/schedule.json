@@ -596,6 +596,26 @@
     "note": "Golden Retriever lead, seed 951; excludes c70 breeds/colours, A d1f White/Stone/foam"
    },
    "status": "A d1f_pitbull_walk + B c71 built, NOT scheduled: Buffer full (10 per channel) (2026-12-03 fill run); A variation.py check OK"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Thu",
+   "A": {
+    "video": "social/videos/laugh02_husky.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Hip-hop & Trap",
+    "music": "mx66",
+    "note": "laugh2 new joke 'What does a Husky say at 6 a.m.? / AWOOO! Wake up!' (JOKES.md #1), laugh track 419, bg pg_lonely_road_afternoon_puresky_1 (real sunset scenery), Husky merch navy tee big face / grey hoodie back / mint wtank / forest dad cap / white foam cap, looped 12.0 s, caption social/videos/laugh02_husky.caption.txt; contact sheet 6 fps reviewed; variation.py check OK"
+   },
+   "B": {
+    "id": "c72",
+    "reel": "out/postc/c72/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx619",
+    "note": "Shiba Inu lead, seed 302; disjoint colours/breeds vs c71 and same-day A husky laugh (no Navy/Sport Grey/Mint/white foam/forest cap, no Husky); V14 minor: greys Charcoal/Asphalt/Ash repeat inside reel, back-view person pool empty so front-view people used; next-morning A Dec 11 not built yet: must avoid Maroon/Charcoal/Light Pink/Asphalt/Black/Ash/Dark Chocolate"
+   },
+   "status": "A laugh02_husky + B c72 built, needs scheduling (2026-12-03 generator run); A variation.py check OK"
   }
  ]
 }

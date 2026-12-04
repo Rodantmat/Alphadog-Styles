@@ -133,3 +133,5 @@
 - 2026-12-07 c69: mx92.mp3 "Time Out" - Ahjay Stelino [Chill & Lo-fi, style postB]
 - 2026-12-08 c70: mx786.mp3 "Kids" - Michael Ramir C. [Feel-good, style postB]
 - 2026-12-09 c71: mx1085.mp3 "I'm All Heart" - Michael Ramir C. [Funk & Disco, style postB]
+- 2026-12-10 laugh02_husky: mx66.mp3 "Experimental Fabric" - Ahjay Stelino [Hip-hop & Trap, style laugh2]
+- 2026-12-10 c72: mx619.mp3 "Before the Dawn" - Eugenio Mininni [Electronic & House, style postB]
