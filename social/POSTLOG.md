@@ -613,3 +613,12 @@
 - Counts per account: 84 sent, 16 scheduled (future, earliest Dec 5 04:00Z), 0 failed/error/stuck.
 - Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-04T20:30Z Buffer fill run (Fri Dec 4 12:30 PT, scheduled task)
+- Posts check (acct1 runs 47416499160 + 47416504295 read, acct2 same): 100 items per account read, every past-due item `sent` on IG, TikTok, FB and Pinterest. 0 failed, 0 missed, nothing forced or deleted.
+- ADDED on all 4 apps: B c70 (Standard Poodle, Dec 9 04:00Z) and A d1f_pitbull_walk (Dec 9 17:00Z). Plans social/plan_20261204_c70_d1f_ig_tt.json (acct1 run 47417153307) and social/plan_20261204_c70_d1f_fbpin.json (acct2 run 47417156359); all RESULT scheduled. Re-list runs 47417678160 (acct1) and 47417682504 (acct2) confirm 10 scheduled per channel, Dec 5 04:00Z to Dec 9 17:00Z.
+- Checks before adding: variation.py check d1f_pitbull_walk = OK; pick_music.py check = ok (132 used of 1017); c70 shares no colour or breed with its neighbours c69 and c71, and no colour with same-day A d1f; no banned Post B breed; no look-alikes scheduled.
+- BLOCKED (built, Buffer full at 10 per channel): B c71 (Dec 10 04:00Z), A laugh02_husky (Dec 10 17:00Z), B c72 (Dec 11 04:00Z). Schedule in date order as slots free.
+- OPEN rule 8 (owner decision, not enforced by script): c70 shares Boston Terrier, Doberman and Siberian Husky with c68 (two Post B reels back). Scheduled anyway, same as the earlier c66-c69 precedent.
+- STOCK: built items end at Dec 10 (A) and Dec 11 (B); no Dec 11 A and nothing for Dec 12 onward yet, so the 7-day lead target is not met. Tomorrow (Dec 5) has A and B scheduled, so no tomorrow ALERT.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: 0 missed; 2 days added (8 posts); 3 built items blocked by the channel cap.

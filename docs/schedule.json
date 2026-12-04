@@ -575,7 +575,7 @@
     "music": "mx786",
     "note": "replaces c65 (rule 8/V1 colour overlap with neighbouring Post B). Built 2026-12-02 with disjoint colour groups vs neighbours and same-day A; breeds/people/bgs disjoint from adjacent B (checked); V14 minor: repeated grey/colour tones inside reel"
    },
-   "status": "A d3e_scenery_hoodies SCHEDULED on all 4 apps (Dec 8 17:00Z, 2026-12-02 fill run; variation.py check OK; plan social/plan_20261202_d3e_ig_tt.json + _fbpin.json). | B c70 built, NOT scheduled: Buffer full (10 per channel through Dec 8 17:00Z); due Dec 9 04:00Z (2026-12-03 fill run)"
+   "status": "A d3e_scenery_hoodies SCHEDULED on all 4 apps (Dec 8 17:00Z, 2026-12-02 fill run; variation.py check OK; plan social/plan_20261202_d3e_ig_tt.json + _fbpin.json). | B c70 SCHEDULED on all 4 apps (Dec 9 04:00Z, 2026-12-04 fill run; plan social/plan_20261204_c70_d1f_ig_tt.json + _fbpin.json). Open rule-8 breed overlap with c68 (Boston Terrier, Doberman, Siberian Husky): owner decision"
   },
   {
    "date": "2026-12-09",
@@ -595,7 +595,7 @@
     "music": "mx1085",
     "note": "Golden Retriever lead, seed 951; excludes c70 breeds/colours, A d1f White/Stone/foam"
    },
-   "status": "A d1f_pitbull_walk + B c71 built, NOT scheduled: Buffer full (10 per channel) (2026-12-03 fill run); A variation.py check OK"
+   "status": "A d1f_pitbull_walk SCHEDULED on all 4 apps (Dec 9 17:00Z, 2026-12-04 fill run; variation.py check OK; music mx870 unique). | B c71 built, NOT scheduled: Buffer full (10 per channel through Dec 9 17:00Z); due Dec 10 04:00Z"
   },
   {
    "date": "2026-12-10",
@@ -615,7 +615,7 @@
     "music": "mx619",
     "note": "Shiba Inu lead, seed 302; disjoint colours/breeds vs c71 and same-day A husky laugh (no Navy/Sport Grey/Mint/white foam/forest cap, no Husky); V14 minor: greys Charcoal/Asphalt/Ash repeat inside reel, back-view person pool empty so front-view people used; next-morning A Dec 11 not built yet: must avoid Maroon/Charcoal/Light Pink/Asphalt/Black/Ash/Dark Chocolate"
    },
-   "status": "A laugh02_husky + B c72 built, needs scheduling (2026-12-03 generator run); A variation.py check OK"
+   "status": "A laugh02_husky + B c72 built, NOT scheduled: Buffer full (10 per channel); A due Dec 10 17:00Z, B c72 due Dec 11 04:00Z. Schedule in date order when slots free (c71 first)"
   }
  ]
 }
