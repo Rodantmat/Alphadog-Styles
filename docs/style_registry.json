@@ -682,5 +682,31 @@
   "name": "laugh02_husky",
   "type": "laugh2",
   "bg_ids": []
+ },
+ {
+  "date": "2026-12-11",
+  "model": "d2",
+  "breeds": [
+   "pembroke_welsh_corgi",
+   "dachshund",
+   "labrador_retriever",
+   "poodle",
+   "doberman_pinscher"
+  ],
+  "merch": [
+   "tee/pembroke_welsh_corgi/2RD",
+   "hoodie/dachshund/3NV_back",
+   "polo/labrador_retriever/4WH",
+   "wtank/poodle/1LO_back",
+   "wtank/doberman_pinscher/5TB",
+   "cap_dad/poodle/2DR",
+   "cap_foam/dachshund/1FB"
+  ],
+  "music": "mx515",
+  "name": "d2e_shades_vs_ours",
+  "type": "d2",
+  "bg_ids": [
+   "pt_silver_oak_veneer_02_1.jpg"
+  ]
  }
 ]

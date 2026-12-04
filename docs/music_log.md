@@ -135,3 +135,5 @@
 - 2026-12-09 c71: mx1085.mp3 "I'm All Heart" - Michael Ramir C. [Funk & Disco, style postB]
 - 2026-12-10 laugh02_husky: mx66.mp3 "Experimental Fabric" - Ahjay Stelino [Hip-hop & Trap, style laugh2]
 - 2026-12-10 c72: mx619.mp3 "Before the Dawn" - Eugenio Mininni [Electronic & House, style postB]
+- 2026-12-11 d2e_shades_vs_ours: mx515.mp3 "Ideas and Experiments" - Diego Nava [Pop & Party, style d2]
+- 2026-12-11 c73: mx70.mp3 "Shock and Awe" - Ahjay Stelino [Feel-good, style postB]
