@@ -1,11 +1,15 @@
 """Crawl ccMixter CC0 ('cczero') uploads (license: CC0 public domain dedication, commercial use, no attribution) -> out/musiclib/index_cc.json (same format as the Mixkit index; ids 'cc<upload_id>').
 Skips acapellas/spoken/samples-only and anything shorter than 40 s. Added 2026-12-05 (owner: expand every library)."""
-import json,urllib.request,os,time,re
+import json,urllib.request,os,time,re,subprocess
 H={"User-Agent":"Mozilla/5.0"}
 def get(u):
     for t in range(4):
-        try: return urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=60).read().decode("utf8","ignore")
-        except Exception as e: err=e; time.sleep(3+3*t)
+        try:
+            r=subprocess.run(["curl","-s","-L","-m","90","-A","Mozilla/5.0",u],capture_output=True,timeout=120)    # urllib chokes on ccMixter's >64 KB header line
+            if r.stdout: return r.stdout.decode("utf8","ignore")
+            err=r.stderr
+        except Exception as e: err=e
+        time.sleep(3+3*t)
     print("FAIL",u,repr(err)[:100]); return None
 out={}; off=0
 while True:
