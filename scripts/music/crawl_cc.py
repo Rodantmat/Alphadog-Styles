@@ -5,7 +5,7 @@ H={"User-Agent":"Mozilla/5.0"}
 def get(u):
     for t in range(4):
         try:
-            r=subprocess.run(["curl","-s","-L","-m","90","-A","Mozilla/5.0",u],capture_output=True,timeout=120)    # urllib chokes on ccMixter's >64 KB header line
+            r=subprocess.run(["curl","-sS","-L","-m","90","-A","Mozilla/5.0",u],capture_output=True,timeout=120)    # urllib chokes on ccMixter's >64 KB header line
             if r.stdout: return r.stdout.decode("utf8","ignore")
             err=r.stderr
         except Exception as e: err=e
@@ -13,7 +13,7 @@ def get(u):
     print("FAIL",u,repr(err)[:100]); return None
 out={}; off=0
 while True:
-    h=get(f"http://ccmixter.org/api/query?f=json&lic=zero&datasource=uploads&limit=100&offset={off}&sort=date&ord=desc")
+    h=get(f"http://ccmixter.org/api/query?f=json&lic=zero&datasource=uploads&limit=40&offset={off}")
     if not h: break
     try: rows=json.loads(h)
     except Exception: print("bad json",h[:200]); break
@@ -27,7 +27,7 @@ while True:
         m=re.match(r"(\d+):(\d+)",str(dur)); secs=int(m.group(1))*60+int(m.group(2)) if m else 0
         if secs and secs<40: continue
         out["cc"+str(r["upload_id"])]={"id":"cc"+str(r["upload_id"]),"title":r.get("upload_name"),"artist":r.get("user_real_name") or r.get("user_name"),"genre":",".join(t for t in tags.strip(",").split(",") if t in("jazz","funky","hip_hop","electronic","ambient","rock","pop","classical","chill","dance","house","reggae","latin","blues","country","folk")),"dur":f"PT{secs//60}M{secs%60}S","url":f["download_url"],"tags":[t for t in tags.strip(",").split(",") if t][:12]}
-    print(off,len(rows),len(out),flush=True); off+=100
-    if len(rows)<100 or off>6000: break
+    print(off,len(rows),len(out),flush=True); off+=40
+    if len(rows)<40 or off>6000: break
 os.makedirs("out/musiclib",exist_ok=True); L=sorted(out.values(),key=lambda x:int(x["id"][2:])); json.dump(L,open("out/musiclib/index_cc.json","w"),indent=0); print("TOTAL",len(L))
 if L: print(json.dumps(L[0])[:400])
