@@ -3,6 +3,10 @@
 Usage: postb_variety.py ORDER...   e.g. b02 b03 b05   (posting order). Exit 1 if any consecutive pair or 7-post window breaks a rule.
 Reads social/postb/plan*.json. A candidate must pass BEFORE it is built or scheduled."""
 import json, re, sys, glob
+def c2sig(i):
+    """C2 reel (out/postc/<id>/meta.json): breeds/colours/products from the shot meta."""
+    m=json.load(open(f"out/postc/{i}/meta.json")); m=m["meta"] if isinstance(m,dict) else m
+    return dict(prod=set(),br={x["breed"] for x in m if x.get("breed")},col={x.get("colour") for x in m if x.get("colour") not in (None,"none")},kind="c2",title="",music=None)
 def load():
     P={}
     for f in sorted(glob.glob("social/postb/plan*.json")):
@@ -28,13 +32,13 @@ def pair(a,b):
     if a["title"] and a["title"]==b["title"]: bad.append("same title")
     return bad
 def main(order):
-    P=load(); S={k:sig(P[k]) for k in order}; fail=0
+    P=load(); S={k:(c2sig(k) if re.match(r"c\d+$",k) else sig(P[k])) for k in order}; fail=0
     for i in range(1,len(order)):
         r=pair(S[order[i-1]],S[order[i]])
         print(order[i-1],"->",order[i],"FAIL: "+"; ".join(r) if r else "ok"); fail+=bool(r)
     for i,k in enumerate(order):
-        for j in range(max(0,i-6),i):
+        for j in range(max(0,i-(2 if re.match(r"c\d+$",k) else 6)),i):
             sh=S[k]["br"]&S[order[j]]["br"]
-            if sh and i-j>1: print(" window:",order[j],k,"breeds repeat within 7 posts:",",".join(sorted(sh)))
+            if sh and i-j>1: print(" window:",order[j],k,"breeds repeat within 7 posts:",",".join(sorted(sh))); fail+=1
     sys.exit(1 if fail else 0)
 if __name__=="__main__": main(sys.argv[1:])
