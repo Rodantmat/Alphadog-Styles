@@ -588,15 +588,14 @@
     "note": "d1 pit bull gag 'not excited / hears walk', polo White 4WH, dad cap Stone 3DS, foam cap blue trim 4FB, bg pg_pizzo_pernice_puresky_1, looped 12.2 s, caption social/videos/d1f_pitbull_walk.caption.txt"
    },
    "B": {
-    "id": "c71",
-    "reel": "out/postc/c71/reel.mp4",
+    "id": "c74",
+    "reel": "out/postc/c74/reel.mp4",
     "slot": "20:00 PT",
-    "theme": "Funk & Disco",
-    "music": "mx1085",
-    "note": "Golden Retriever lead, seed 951; excludes c70 breeds/colours, A d1f White/Stone/foam",
-    "buffer_status": "BLOCKED rule 8: c71 shares 5 breeds with c69 (2 posts back) and 2 with c68 - skipped; generator must rebuild"
+    "theme": "Chill & Lo-fi",
+    "music": "mx758",
+    "note": "replaces c71 (rule 8 breed window (c71 shared 5 breeds with c69); built 2026-12-05 excl c69/c70 breeds+people, A d1f pit bull, husky A colours; V14 open: back-view person 102046 repeats from c69/c70 (pool empty))"
    },
-   "status": "A d1f_pitbull_walk SCHEDULED on all 4 apps (Dec 9 17:00Z, 2026-12-04 fill run; variation.py check OK; music mx870 unique). | B c71 built, NOT scheduled: Buffer full (10 per channel through Dec 9 17:00Z); due Dec 10 04:00Z"
+   "status": "A as before | B c74 built, needs scheduling (replaces c71)"
   },
   {
    "date": "2026-12-10",

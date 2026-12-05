@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102059@6ae6ca5f_Soft Cream",
+   "raw": "102059",
+   "breed": "Golden Retriever",
+   "colour": "Soft Cream",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_paul_lobe_haus_1.jpg",
+   "bgname": "Paul Lobe Haus",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.8
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98432@6ae57ead_Dark Heather",
+   "raw": "98432",
+   "breed": "English Bulldog",
+   "colour": "Dark Heather",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pt_concrete_slab_wall_1.jpg",
+   "bgname": "Concrete Slab Wall",
+   "fam": "texture:wall:0",
+   "ratio": 3.7
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102058@6ae6c9e1_Natural",
+   "raw": "102058",
+   "breed": "French Bulldog",
+   "colour": "Natural",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_belfast_sunset_3.jpg",
+   "bgname": "Belfast Sunset",
+   "fam": "hdri:outdoor:5",
+   "ratio": 4.3
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "100619@6ae57bc7_Black",
+   "raw": "100619",
+   "breed": "Border Collie",
+   "colour": "Black",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_drakensberg_solitary_mountain_puresky_2.jpg",
+   "bgname": "Drakensberg Solitary Mountain (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.0
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102045@6ae6cbe1_Natural",
+   "raw": "102045",
+   "breed": "Cane Corso",
+   "colour": "Natural",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_old_planks_02_0.jpg",
+   "bgname": "Old Planks 02",
+   "fam": "texture:wood:0",
+   "ratio": 6.7
+  },
+  {
+   "i": 5,
+   "prod": "Hoodie",
+   "cam": "98430@6ae574b9_Black",
+   "raw": "98430",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Black",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_qwantani_dusk_2_puresky_3.jpg",
+   "bgname": "Qwantani Dusk 2 (Pure Sky)",
+   "fam": "hdri:outdoor:4",
+   "ratio": 4.5
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102046@6ae6ce56_Natural",
+   "raw": "102046",
+   "breed": "Chihuahua",
+   "colour": "Natural",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Bricks108B.jpg",
+   "bgname": "Bricks 108 B",
+   "fam": "texture:x:0",
+   "ratio": 6.6
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102044@6ae6cd2a_Light Blue",
+   "raw": "102044",
+   "breed": "Boxer",
+   "colour": "Light Blue",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_dark_paneled_wood_0.jpg",
+   "bgname": "Dark Paneled Wood",
+   "fam": "texture:wood:0",
+   "ratio": 9.7
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.2089795918367372,
+ "shot_len": 1.0681179138321995,
+ "variant": "v5",
+ "hook_id": 2
+}

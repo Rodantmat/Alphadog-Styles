@@ -137,3 +137,4 @@
 - 2026-12-10 c72: mx619.mp3 "Before the Dawn" - Eugenio Mininni [Electronic & House, style postB]
 - 2026-12-11 d2e_shades_vs_ours: mx515.mp3 "Ideas and Experiments" - Diego Nava [Pop & Party, style d2]
 - 2026-12-11 c73: mx70.mp3 "Shock and Awe" - Ahjay Stelino [Feel-good, style postB]
+- 2026-12-09 Post B c74: mx758.mp3 "Romantic 04" - Lily J [Chill & Lo-fi, style postB]
