@@ -24,3 +24,66 @@ Bank (q | a | breed for merch):
 17. Why is the Poodle never late? | Always groomed to the minute! | standard_poodle
 18. What does a Bulldog do on a diet? | Looks at the snack bag. | english_bulldog
 Keep the older pun style as a minority (max 1 in 3) and replace any pun whose answer needs more than 4 words.
+
+Bank extension (2026-12-05, owner: expand every library) - same rules, one per laugh video, never repeat:
+19. What does a Beagle do at dinner? | Sniffs the whole menu. | beagle
+20. Why is the Boxer always happy? | He's just a big softie. | boxer
+21. How does a Corgi take the stairs? | One short step at a time. | pembroke_welsh_corgi
+22. Why did the Shiba refuse the leash? | It was a trust issue. | shiba_inu
+23. What is a Husky's favorite subject? | Howl-gebra! | siberian_husky
+24. Why is the Lab a great swimmer? | Zero fear of water. | labrador_retriever
+25. How does a Frenchie ask for a snack? | With the whole body. | french_bulldog
+26. Why was the Dachshund late? | Long commute. | dachshund
+27. What does a Golden do all day? | Fetches compliments. | golden_retriever
+28. Why did the Aussie round up the family? | Nobody asked him to. | australian_shepherd
+29. How does a Pit Bull say hello? | With a full-body hug. | american_pit_bull_terrier
+30. Why is the Great Dane the best roommate? | Takes the whole couch. | great_dane
+31. What is a Rottweiler's secret? | Total teddy bear. | rottweiler
+32. How does a Poodle enter a room? | Like it's a runway. | standard_poodle
+33. Why does the Border Collie never nap? | Too many things to herd. | border_collie
+34. What is a Schnauzer's best feature? | The eyebrows say it all. | miniature_schnauzer
+35. How does a Cavalier ask for cuddles? | Puppy eyes, no words. | cavalier_king_charles_spaniel
+36. What is a Bernese's favorite season? | Snow. Always snow. | bernese_mountain_dog
+37. Why is the Cane Corso the best bouncer? | Nobody argues. | cane_corso
+38. Why did the GSP point at the fridge? | He smelled cheese. | german_shorthaired_pointer
+39. How does a Husky answer the phone? | AWOO-hello? | siberian_husky
+40. What is a Lab's idea of a diet? | Eat slower. | labrador_retriever
+41. Why did the Corgi get a gym pass? | The sploot needs work. | pembroke_welsh_corgi
+42. How does a Beagle find the treats? | Nose first, always. | beagle
+43. Why is the Doberman so stylish? | Born in a tuxedo. | doberman_pinscher
+44. What does a Boxer do on Monday? | Throws punches of love. | boxer
+45. Why does the Frenchie love the AC? | Flat face, hot takes. | french_bulldog
+46. How does a Golden say sorry? | By stealing your sock. | golden_retriever
+47. Why is the Dachshund so good at yoga? | Perfect downward dog. | dachshund
+48. What does an Aussie want for Christmas? | A bigger flock. | australian_shepherd
+49. How does a Shiba show love? | By not leaving. | shiba_inu
+50. Why is the Pit Bull a great nanny? | Zero complaints. | american_pit_bull_terrier
+51. What is a Great Dane's cardio? | Walking to the couch. | great_dane
+52. Why did the Rottweiler join choir? | Great bark range. | rottweiler
+53. How does a Poodle do laundry? | Fluffs it twice. | standard_poodle
+54. What is a Border Collie's hobby? | Making spreadsheets. | border_collie
+55. Why is the Schnauzer so wise? | The beard says so. | miniature_schnauzer
+56. How does a Bulldog take a compliment? | Snores through it. | english_bulldog
+57. What do Cavaliers dream about? | Laps. Only laps. | cavalier_king_charles_spaniel
+58. How does a Bernese take a hike? | Slowly, with snacks. | bernese_mountain_dog
+59. Why is the Cane Corso a good listener? | He never interrupts. | cane_corso
+60. What does a Chihuahua order at the cafe? | Everything, tiny size. | chihuahua
+61. Why is the GSP never lost? | Nose has GPS. | german_shorthaired_pointer
+62. What is a Husky's secret talent? | Escaping. Always. | siberian_husky
+63. How does a Lab ask for a walk? | Brings the leash. | labrador_retriever
+64. What does a Golden say at the vet? | Is this a party? | golden_retriever
+65. Why does the Corgi love the beach? | Sand sploots. | pembroke_welsh_corgi
+66. How does a German Shepherd park? | With authority. | german_shepherd
+67. Why is the GSD a great boss? | Eyes on everything. | german_shepherd
+68. What is a Dachshund's favorite pizza? | The long one. | dachshund
+69. How does a Frenchie win an argument? | Snores until you leave. | french_bulldog
+70. Why is the Aussie never bored? | Invents chores. | australian_shepherd
+71. What does a Boxer say after a nap? | Round two! | boxer
+72. What does a Shiba say at the door? | Prove you have snacks. | shiba_inu
+73. How does a Pit Bull do karaoke? | Loud and loving. | american_pit_bull_terrier
+74. Why is the Great Dane a good friend? | Always has your back. | great_dane
+75. How does a Poodle pick a hat? | Matches the fluff. | standard_poodle
+76. What is a Beagle's favorite sport? | Sniff and seek. | beagle
+77. Why is the Bulldog so calm? | Too comfy to care. | english_bulldog
+78. How does a Doberman say thanks? | With a loyal stare. | doberman_pinscher
+79. What does a Rottweiler dream of? | Belly rubs. | rottweiler
