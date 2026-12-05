@@ -12,3 +12,10 @@ Rebuild music library (new tracks): workflows music-crawl then music-build (8 sh
 Rules before using any asset: docs/RULES_LEDGER.md, docs/VIDEO_MODELS.md; always `python3 scripts/video/variation.py check ENTRY.json` before building/scheduling a Post A.
 
 Recycled variants (owner 2026-12-05): after restoring music and backgrounds run `python3 scripts/video/bg_variant.py make` (adds out/bg/*_vN.jpg + out/bgcat/catalog_recycled.json). Music variants are made on demand by `pick_music.py recycle STYLE`.
+
+## Expanded libraries (2026-12-05, owner: expand every library) - restore these too, counts are now HIGHER than the table above
+- Music: `python3 scripts/video/pick_music.py restore` now also pulls the extra shards (releases musiclib_x0..x3): catalog 1,171 tracks (154 new CC0 ccMixter tracks, ids cc<NNN>, files ccNNN.mp3).
+- Backgrounds: `python3 scripts/video/restore_bg.py --extra 2` (original 6,026 + the first 2 expansion shards ~6,000 photos; use --extra 8 for all 24,543 new photos, ~1.2 GB per shard). Catalogs docs/bgcat/catalog_x0..x7.json (copied to out/bgcat by the script). bgmatch only offers photos that exist on disk. Then `python3 scripts/video/bg_variant.py make` for recycled variants.
+- Cutouts (trans2): plan docs/trans2_plan.json = 1,465 pictures (was 472), release `trans2` (rebuilt 2026-12-05; counts in out/trans2/index.json).
+- Joke bank: social/laugh/JOKES.md now has 79 jokes (19-79 added), one per laugh video, never repeat.
+- If a pool still runs short: recycle (VIDEO_RULES 17), then widen the exclusion window one step and log it.
