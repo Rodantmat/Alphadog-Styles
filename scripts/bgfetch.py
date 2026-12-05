@@ -9,6 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np, cv2
 from PIL import Image
 Image.MAX_IMAGE_PIXELS=None
+EXTRA=os.environ.get("BG_EXTRA")=="1"   # 2026-12-05 expansion mode: NEW views/crops/materials only (names never collide with the first library: pg_<id>_4+, pt_<id>_2+, new pa_ ids)
 H={"User-Agent":"AlphaDogStyles-bg/1.0 (alphadogstyles.com)"}
 BLOCK=("hospital","factory","warehouse","garage","sewer","toilet","bathroom","prison","parking","workshop","industrial","boiler","tunnel","dirty","grunge","gore","blood","urine","cell","clinic","morgue","server","cabinet")
 def get(u,tries=3):
@@ -42,8 +43,9 @@ def do_hdri(i,A,out,nv,rnd_seed):
     rnd=random.Random(rnd_seed); cat=[]
     F=J(f"https://api.polyhaven.com/files/{i}"); u=F["tonemapped"]["url"]
     im=Image.open(io.BytesIO(get(u))).convert("RGB").resize((4096,2048),Image.LANCZOS); eq=np.asarray(im)
-    for k in range(nv):
-        yaw=(360/nv)*k+rnd.uniform(-25,25); pitch=rnd.uniform(0,14); hf=rnd.uniform(56,76)
+    for k in (range(4,4+nv) if EXTRA else range(nv)):
+        if EXTRA: yaw=(360/nv)*(k-4)+(180/nv)+rnd.uniform(-20,20); pitch=rnd.uniform(-3,16); hf=rnd.uniform(50,82)
+        else: yaw=(360/nv)*k+rnd.uniform(-25,25); pitch=rnd.uniform(0,14); hf=rnd.uniform(56,76)
         save(Image.fromarray(view(eq,yaw,pitch,hf)),out,f"pg_{i}_{k}",dict(kind="hdri",src=i,name=A[i].get("name"),cats=A[i].get("categories"),tags=A[i].get("tags"),license="CC0 Poly Haven",yaw=round(yaw),pitch=round(pitch,1),hfov=round(hf)),cat)
     return cat
 def portrait(im,rnd,k=0):
@@ -53,16 +55,23 @@ def portrait(im,rnd,k=0):
 def do_tex(i,T,out,rnd_seed):
     rnd=random.Random(rnd_seed); cat=[]; F=J(f"https://api.polyhaven.com/files/{i}"); d=F.get("Diffuse") or next(F[k] for k in F if k.lower().startswith(("diff","col","albedo"))); res="4k" if "4k" in d else sorted(d)[-1]
     im=Image.open(io.BytesIO(get(d[res]["jpg"]["url"]))).convert("RGB")
-    for k in range(2):
+    for k in (range(2,5) if EXTRA else range(2)):
         save(portrait(im,rnd,k),out,f"pt_{i}_{k}",dict(kind="texture",src=i,name=T[i].get("name"),cats=T[i].get("categories"),tags=T[i].get("tags"),license="CC0 Poly Haven"),cat)
     return cat
 def do_amb(a,out,rnd_seed):
-    rnd=random.Random(rnd_seed); cat=[]; aid=a["assetId"]; dl=a["downloadFolders"]["default"]["downloadFiletypeCategories"]["zip"]["downloads"]
+    rnd=random.Random(rnd_seed); cat=[]; aid=a["assetId"]
+    if aid in OLD_AMB: return []
+    dl=a["downloadFolders"]["default"]["downloadFiletypeCategories"]["zip"]["downloads"]
     pick=[x for x in dl if x.get("attribute")=="2K-JPG"] or [x for x in dl if "JPG" in x.get("attribute","")]
     z=zipfile.ZipFile(io.BytesIO(get(pick[0]["downloadLink"]))); n=[x for x in z.namelist() if x.lower().endswith("color.jpg")][0]
     im=Image.open(io.BytesIO(z.read(n))).convert("RGB")
     tags=[t for t in a.get("tags",[])]; 
     save(portrait(im,rnd),out,f"pa_{aid}",dict(kind="texture",src=aid,name=a.get("displayName") or aid,cats=[a.get("displayCategory","")],tags=tags,license="CC0 ambientCG"),cat); return cat
+OLD_AMB=set()
+if EXTRA:
+    import glob
+    for f in glob.glob("docs/bgcat/catalog_*.json"):
+        OLD_AMB|={r["file"][3:-4] for r in json.load(open(f)) if r["file"].startswith("pa_")}
 def main():
     out,sh,ns,nv=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]); hm=int(sys.argv[5]) if len(sys.argv)>5 else 9999; tm=int(sys.argv[6]) if len(sys.argv)>6 else 9999; am=int(sys.argv[7]) if len(sys.argv)>7 else 0
     os.makedirs(out,exist_ok=True); cat=[]; jobs=[]
@@ -84,5 +93,5 @@ def main():
         for n,f in enumerate(fs):
             cat+=f.result()
             if n%20==0: print("done",n,"/",len(fs),len(cat),flush=True)
-    json.dump(cat,open(f"{out}/catalog_{sh}.json","w"),default=lambda o:o.item() if hasattr(o,"item") else str(o)); print("TOTAL",len(cat))
+    json.dump(cat,open(f"{out}/catalog_{"x" if EXTRA else ""}{sh}.json","w"),default=lambda o:o.item() if hasattr(o,"item") else str(o)); print("TOTAL",len(cat))
 if __name__=="__main__": main()
