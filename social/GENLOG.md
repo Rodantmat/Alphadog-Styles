@@ -258,3 +258,4 @@
 2026-12-05T18:41Z checker finish (Sat Dec 5 10:34 PT run): OK. Post A Sat Dec 5 (18:00Z) and Post B Dec 5 (04:00Z) sent on IG, TikTok, FB, Pinterest. Buffer runs acct1 47554701851 (IG+TikTok) and acct2 47554704134 (FB+Pinterest) success; job logs 145782149876 and 145782156821 read: 100 items each, 0 failed/error/stuck past-due; 8 scheduled per channel (earliest Dec 6 04:00Z). Nothing missed, forced or deleted; future items untouched.
 2026-12-05T20:23Z buffer fill run finish (Dec 5 12:25 PT): added A laugh02_husky Dec 10 and A d2e Dec 11 on 4 apps; B c71/c72/c73 blocked by rule 8 (generator must rebuild); ALERT no Post B after Dec 9 04:00Z. Buffer runs 47564212811/47564210648 (list), 47564583799/47564581685 (plans), 47564804856/47564802499 (re-list).
 2026-12-05T20:28:25Z generator run started
+2026-12-05T21:26:57Z generator progress: rebuilt B c74 (Dec 9, replaces c71), c75 (Dec 10, replaces c72), c76 (Dec 11, replaces c73); next Dec 12 A d4 + B

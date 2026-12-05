@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Polo",
+   "cam": "102926@6ae7a484_Athletic Heather",
+   "raw": "102926",
+   "breed": "Siberian Husky",
+   "colour": "Athletic Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_stone_alley_02_3.jpg",
+   "bgname": "Stone Alley 02",
+   "fam": "hdri:outdoor:0",
+   "ratio": 6.9
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98425@6ae58d9a_Ash",
+   "raw": "98425",
+   "breed": "Shiba Inu",
+   "colour": "Ash",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_stone_pathway_02_1.jpg",
+   "bgname": "Stone Pathway 02",
+   "fam": "texture:floor:0",
+   "ratio": 8.8
+  },
+  {
+   "i": 2,
+   "prod": "Dad Hat",
+   "cam": "135048@6ae79f89_Stone",
+   "raw": "135048",
+   "breed": "Dachshund",
+   "colour": "Stone",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_studio_small_07_2.jpg",
+   "bgname": "Studio Small 07",
+   "fam": "hdri:indoor:4",
+   "ratio": 8.0
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "97993@6ae578bb_Ice Grey",
+   "raw": "97993",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Ice Grey",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Road011A.jpg",
+   "bgname": "Road 011 A",
+   "fam": "texture:x:0",
+   "ratio": 6.1
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102060@6ae6ca85_Light Blue",
+   "raw": "102060",
+   "breed": "German Shepherd",
+   "colour": "Light Blue",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_08_0.jpg",
+   "bgname": "Ferndale Studio 08",
+   "fam": "hdri:studio:0",
+   "ratio": 7.5
+  },
+  {
+   "i": 5,
+   "prod": "Foam Trucker Hat",
+   "cam": "109489@6ae7a066_none",
+   "raw": "109489",
+   "breed": "Rottweiler",
+   "colour": "none",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_wood_planks_1.jpg",
+   "bgname": "Wood Planks",
+   "fam": "texture:floor:0",
+   "ratio": 5.7
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100620@6ae58b71_Sport Grey",
+   "raw": "100620",
+   "breed": "Doberman Pinscher",
+   "colour": "Sport Grey",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_06_2.jpg",
+   "bgname": "Ferndale Studio 06",
+   "fam": "hdri:studio:5",
+   "ratio": 6.7
+  },
+  {
+   "i": 7,
+   "prod": "Polo",
+   "cam": "102236@6ae7a1cb_Athletic Heather",
+   "raw": "102236",
+   "breed": "Australian Shepherd",
+   "colour": "Athletic Heather",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_herringbone_brick_1.jpg",
+   "bgname": "Herringbone Brick",
+   "fam": "texture:outdoor:0",
+   "ratio": 6.3
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.17414965986394398,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 0
+}

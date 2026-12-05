@@ -630,15 +630,14 @@
     "buffer_status": "scheduled 2026-12-11T17:00Z on IG, TikTok, FB, Pinterest (checker 2026-12-05)"
    },
    "B": {
-    "id": "c73",
-    "reel": "out/postc/c73/reel.mp4",
+    "id": "c76",
+    "reel": "out/postc/c76/reel.mp4",
     "slot": "20:00 PT",
     "theme": "Feel-good",
-    "music": "mx70",
-    "note": "Golden Retriever lead, seed 1211; excludes c72 breeds/colours/people/art, same-day A d2e breeds (corgi, dachshund, labrador, doberman, poodle) and colours (red, navy, white, light orange, forest, pinks, light blue); V14 minor: Sand + Sand Dune in reel. Next-morning A Dec 12 (not built) must avoid Athletic Heather, Sport Grey, Dark Grey Heather, Sand, Soft Cream, Stone, Ice Grey and breeds Golden Retriever, Border Collie, Pit Bull, Chihuahua, Husky, French Bulldog, English Bulldog, Great Dane",
-    "buffer_status": "BLOCKED rule 8: c73 shares 3 breeds with c71 (2 posts back) - skipped; generator must rebuild"
+    "music": "mx74",
+    "note": "replaces c73 (rule 8 breed window (c73 shared 3 breeds with c71); built 2026-12-05 excl c74/c75 breeds+people+cameras, c75 colours, A d2e colours; V14 minor: shares Dachshund/Doberman with same-day A d2e (pool of 8 breeds), Athletic Heather polo twice)"
    },
-   "status": "A d2e + B c73 built 2026-12-04, needs scheduling (A due Dec 11 17:00Z, B due Dec 12 04:00Z)"
+   "status": "A as before | B c76 built, needs scheduling (replaces c73)"
   }
  ]
 }
