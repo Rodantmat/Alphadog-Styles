@@ -6,14 +6,45 @@ permissions:
 jobs:
   r:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5]
     steps:
       - uses: actions/checkout@v4
       - run: pip install pillow -q
-      - run: python3 -u scripts/printify_trans2.py | tee trans2_log.txt
+      - env:
+          SHARD: ${{ matrix.shard }}
+          NSHARDS: "6"
+        run: python3 -u scripts/printify_trans2.py | tee trans2_log${{ matrix.shard }}.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: t2s${{ matrix.shard }}
+          path: |
+            out/trans2
+            trans2_log*.txt
+  merge:
+    needs: r
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: t2s*
+          merge-multiple: true
       - env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
+          python3 - <<'PY'
+          import json,glob
+          idx=[]
+          for f in sorted(glob.glob("out/trans2/index[0-9]*.json")): idx+=json.load(open(f))
+          idx.sort(key=lambda x:x["file"])
+          json.dump(idx,open("out/trans2/index.json","w"),indent=0); print("TOTAL",len(idx))
+          PY
+          rm -f out/trans2/index[0-9]*.json
+          cat trans2_log*.txt > trans2_log.txt
           cd out && zip -qr ../trans2.zip trans2 && cd ..
           gh release delete trans2 -y --cleanup-tag || true
           gh release create trans2 trans2.zip trans2_log.txt --title trans2 --notes "Multi-breed/colour Printify transparent cutouts (docs/trans2_plan.json)"
