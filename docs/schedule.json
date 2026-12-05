@@ -638,6 +638,26 @@
     "note": "replaces c73 (rule 8 breed window (c73 shared 3 breeds with c71); built 2026-12-05 excl c74/c75 breeds+people+cameras, c75 colours, A d2e colours; V14 minor: shares Dachshund/Doberman with same-day A d2e (pool of 8 breeds), Athletic Heather polo twice)"
    },
    "status": "A as before | B c76 built, needs scheduling (replaces c73)"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Sat",
+   "A": {
+    "video": "social/videos/d4e_golden_retriever_line_art.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Chill & Lo-fi",
+    "music": "mx808",
+    "note": "d4 line-art hoodies, Golden Retriever: hoodie 1BK_back black / 4SA sand / 5WH white; bgs pa_Fabric019 draw, pt_marble_01, pt_japanese_cedar_bark_1, pt_monastery_stone_floor_1; looped 12.2 s; caption social/videos/d4e_golden_retriever_line_art.caption.txt; variation.py check OK; contact sheet 6 fps reviewed; golden hoodie audit 0 fail"
+   },
+   "B": {
+    "id": "c77",
+    "reel": "out/postc/c77/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Funk & Disco",
+    "music": "mx850",
+    "note": "English Bulldog lead, seed 7711; excl c75/c76 breeds+cameras, c76 people/colours, same-day A d4e Golden Retriever + black/sand/white; V14 minor: Navy+Heather Navy, Soft Pink+Pink, Dark Heather+Asphalt in reel; next-morning A Dec 13 not built: must avoid Maroon-free? B colours Dark Heather, Navy, Soft Pink, Pink, Heather Navy, Asphalt, Forest Green, Dark Chocolate and breeds English Bulldog, Cane Corso, Poodle, GSP, Chihuahua, Boxer, French Bulldog, Border Collie"
+   },
+   "status": "A d4e + B c77 built 2026-12-05, need scheduling"
   }
  ]
 }

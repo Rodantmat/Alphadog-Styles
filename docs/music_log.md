@@ -140,3 +140,5 @@
 - 2026-12-09 Post B c74: mx758.mp3 "Romantic 04" - Lily J [Chill & Lo-fi, style postB]
 - 2026-12-10 Post B c75: mx755.mp3 "Workout 01" - Lily J [Electronic & House, style postB]
 - 2026-12-11 Post B c76: mx74.mp3 "Funky Fit" - Ahjay Stelino [Feel-good, style postB]
+- 2026-12-12 Post A d4e: mx808.mp3 "I'm Hungry!" - Michael Ramir C. [Chill & Lo-fi, style d4]
+- 2026-12-12 Post B c77: mx850.mp3 "Marcus" - Michael Ramir C. [Funk & Disco, style postB]

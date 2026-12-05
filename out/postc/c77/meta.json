@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "98430@6ae57ea8_Dark Heather",
+   "raw": "98430",
+   "breed": "English Bulldog",
+   "colour": "Dark Heather",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_puresky_3.jpg",
+   "bgname": "Qwantani (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.4
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "100615@6ae57ec7_Navy",
+   "raw": "100615",
+   "breed": "Cane Corso",
+   "colour": "Navy",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pa_Clay006.jpg",
+   "bgname": "Clay 006",
+   "fam": "texture:x:0",
+   "ratio": 3.6
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102058@6ae6cae2_Soft Pink",
+   "raw": "102058",
+   "breed": "Standard Poodle",
+   "colour": "Soft Pink",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_fort_schanskop_morning_2.jpg",
+   "bgname": "Fort Schanskop Morning",
+   "fam": "hdri:outdoor:2",
+   "ratio": 3.9
+  },
+  {
+   "i": 3,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a081_Pink",
+   "raw": "135042",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Pink",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Metal028.jpg",
+   "bgname": "Metal 028",
+   "fam": "texture:x:2",
+   "ratio": 9.7
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "111848@6ae57a67_Heather Navy",
+   "raw": "111848",
+   "breed": "Chihuahua",
+   "colour": "Heather Navy",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kloofendal_misty_morning_puresky_1.jpg",
+   "bgname": "Kloofendal Misty Morning (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.3
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "102046@6aed2ef0_Asphalt",
+   "raw": "102046",
+   "breed": "Boxer",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "folded",
+   "bg": "pt_angli_veneer_0.jpg",
+   "bgname": "Angli Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 3.2
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "98429@6ae57d4e_Forest Green",
+   "raw": "98429",
+   "breed": "French Bulldog",
+   "colour": "Forest Green",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_drackenstein_quarry_puresky_1.jpg",
+   "bgname": "Drackenstein Quarry (Pure Sky)",
+   "fam": "hdri:outdoor:0",
+   "ratio": 4.8
+  },
+  {
+   "i": 7,
+   "prod": "Hoodie",
+   "cam": "98424@6ae58144_Dark Chocolate",
+   "raw": "98424",
+   "breed": "Border Collie",
+   "colour": "Dark Chocolate",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_white_planks_clean_0.jpg",
+   "bgname": "White Planks Clean",
+   "fam": "texture:wall:0",
+   "ratio": 6.1
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.3715192743764186,
+ "shot_len": 1.1145578231292517,
+ "variant": "v5",
+ "hook_id": 1
+}
