@@ -50,6 +50,7 @@ class Catalog:
         paths=[path] if path else sorted(glob.glob(ROOT+"/out/bgcat/catalog_*.json"))   # includes catalog_recycled.json (bg_variant.py make)
         self.rows=[]
         for p in paths: self.rows+=json.load(open(p))
+        self.rows=[r for r in self.rows if os.path.exists(ROOT+"/out/bg/"+r["file"])] if glob.glob(ROOT+"/out/bg/*.jpg")[:1] else self.rows   # partial restores (restore_bg.py --extra N) only offer photos that exist
         self.used=json.load(open(USED)) if os.path.exists(USED) else {}
     def recent(self,days=int(os.environ.get("BG_WINDOW_DAYS",60))):   # owner 2026-12-05: oldest backgrounds may return (as bg_variant.py variants); BG_WINDOW_DAYS may be lowered when the pool runs short
         lim=(datetime.date.today()-datetime.timedelta(days=days)).isoformat(); return {k for k,v in self.used.items() if v>=lim}

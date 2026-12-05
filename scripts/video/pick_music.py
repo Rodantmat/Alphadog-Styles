@@ -56,8 +56,10 @@ def main():
     a=sys.argv[1:]
     if a[0]=="restore":
         os.makedirs(CLIPS,exist_ok=True)
-        for s in range(8):
-            tag=f"musiclib_s{s}"; ids=subprocess.check_output(["gh","api",f"repos/Rodantmat/Alphadog-Styles/releases/tags/{tag}","--jq",'.assets[]|select(.name|endswith(".zip"))|.id']).split()
+        for s in [f"s{i}" for i in range(8)]+[f"x{i}" for i in range(4)]:
+            tag=f"musiclib_{s}"
+            try: ids=subprocess.check_output(["gh","api",f"repos/Rodantmat/Alphadog-Styles/releases/tags/{tag}","--jq",'.assets[]|select(.name|endswith(".zip"))|.id']).split()
+            except subprocess.CalledProcessError: print("no release",tag); continue      # extra shards (musiclib_x*) exist only once music-build-extra has run
             for i in ids:
                 z=f"/tmp/{tag}.zip"; open(z,"wb").write(subprocess.check_output(["gh","api","-H","Accept: application/octet-stream",f"repos/Rodantmat/Alphadog-Styles/releases/assets/{i.decode()}"])); subprocess.run(["unzip","-q","-o",z,"-d",CLIPS],check=True)
         print("clips",len(glob.glob(CLIPS+"*.mp3")));return
