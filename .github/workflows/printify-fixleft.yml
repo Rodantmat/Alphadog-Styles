@@ -1,0 +1,24 @@
+name: printify-fixleft
+on:
+  workflow_dispatch:
+    inputs:
+      dry: {default: "1"}
+      only: {default: ""}
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          PRINTIFY_TOKEN: ${{ secrets.PRINTIFY_TOKEN }}
+          MODE: fix
+          DRY: ${{ inputs.dry }}
+          ONLY: ${{ inputs.only }}
+        run: python3 scripts/printify_fixleft.py 2>&1 | tee out/fixleft.log
+      - if: always()
+        run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          for f in out/fixleft.log out/fixleft_result.json; do [ -e $f ] && git add -f $f; done; git commit -qm "fixleft" ; for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 5; done
