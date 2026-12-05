@@ -650,3 +650,11 @@
 - Future scheduled untouched (earliest Dec 6 04:00Z). 8 per channel scheduled to Dec 9 17:00Z.
 - Missed: none. Forced: none. Deleted: none.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-05T20:25Z Sat Dec 5 12:25 PT Buffer fill run (scheduled task)
+- Posts check: acct1 runs 47564212811 (IG+TikTok) and acct2 47564210648 (FB+Pinterest), 100 items each, every past-due item `sent` (Dec 5 18:00Z Post A and Dec 5 04:00Z Post B included). 0 failed, 0 missed, nothing forced or deleted.
+- ADDED on all 4 apps: Post A laugh02_husky (Dec 10 17:00Z) and Post A d2e_shades_vs_ours (Dec 11 17:00Z). Plans social/plan_20261205_husky_d2e_ig_tt.json (run 47564583799 is fbpin, 47564581685 ig_tt; all RESULT scheduled) and social/plan_20261205_husky_d2e_fbpin.json. Re-list runs 47564804856 (FB+Pin) and 47564802499 (IG+TikTok) confirm 10 scheduled per channel, Dec 6 04:00Z to Dec 11 17:00Z.
+- Checks before adding: variation.py check OK for both A entries; pick_music.py check ok (134 used of 1017); music mx66 and mx515 unused before.
+- SKIPPED (rule 8, VIDEO_RULES 8: no breed twice inside 7 posts; script exit = do not post): B c71 (Dec 9 PT, due Dec 10 04:00Z) shares 5 breeds with c69 two posts back; B c72 (Dec 10 PT) shares Australian Shepherd, Boston Terrier, Rottweiler, Shiba Inu with c70; B c73 (Dec 11 PT) shares Golden Retriever, French Bulldog, Border Collie with c71. Also merch sprite 102046 recurs in c69, c70, c71 and c72. NOT silently dropped: the generator must rebuild these with a rule-8-clean breed window. postb_variety.py cannot read C2 reels (it reads only social/postb plans), so the check was run from out/postc/*/meta.json.
+- ALERT: no Post B is scheduled after Dec 9 04:00Z (Dec 8 20:00 PT, c70). Dec 9, 10 and 11 PT have Post A only, which breaks the 2-posts-per-day rule. Built stock ends at A Dec 11 and B c73 (blocked). Lead target of 7 days is NOT met. Tomorrow (Dec 6) has A and B scheduled, so no tomorrow alert.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: 2 Post A added, 3 Post B blocked (rule 8), ALERT on Post B gap.

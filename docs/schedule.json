@@ -593,7 +593,8 @@
     "slot": "20:00 PT",
     "theme": "Funk & Disco",
     "music": "mx1085",
-    "note": "Golden Retriever lead, seed 951; excludes c70 breeds/colours, A d1f White/Stone/foam"
+    "note": "Golden Retriever lead, seed 951; excludes c70 breeds/colours, A d1f White/Stone/foam",
+    "buffer_status": "BLOCKED rule 8: c71 shares 5 breeds with c69 (2 posts back) and 2 with c68 - skipped; generator must rebuild"
    },
    "status": "A d1f_pitbull_walk SCHEDULED on all 4 apps (Dec 9 17:00Z, 2026-12-04 fill run; variation.py check OK; music mx870 unique). | B c71 built, NOT scheduled: Buffer full (10 per channel through Dec 9 17:00Z); due Dec 10 04:00Z"
   },
@@ -605,7 +606,8 @@
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Hip-hop & Trap",
     "music": "mx66",
-    "note": "laugh2 new joke 'What does a Husky say at 6 a.m.? / AWOOO! Wake up!' (JOKES.md #1), laugh track 419, bg pg_lonely_road_afternoon_puresky_1 (real sunset scenery), Husky merch navy tee big face / grey hoodie back / mint wtank / forest dad cap / white foam cap, looped 12.0 s, caption social/videos/laugh02_husky.caption.txt; contact sheet 6 fps reviewed; variation.py check OK"
+    "note": "laugh2 new joke 'What does a Husky say at 6 a.m.? / AWOOO! Wake up!' (JOKES.md #1), laugh track 419, bg pg_lonely_road_afternoon_puresky_1 (real sunset scenery), Husky merch navy tee big face / grey hoodie back / mint wtank / forest dad cap / white foam cap, looped 12.0 s, caption social/videos/laugh02_husky.caption.txt; contact sheet 6 fps reviewed; variation.py check OK",
+    "buffer_status": "scheduled 2026-12-10T17:00Z on IG, TikTok, FB, Pinterest (checker 2026-12-05)"
    },
    "B": {
     "id": "c72",
@@ -613,7 +615,8 @@
     "slot": "20:00 PT",
     "theme": "Electronic & House",
     "music": "mx619",
-    "note": "Shiba Inu lead, seed 302; disjoint colours/breeds vs c71 and same-day A husky laugh (no Navy/Sport Grey/Mint/white foam/forest cap, no Husky); V14 minor: greys Charcoal/Asphalt/Ash repeat inside reel, back-view person pool empty so front-view people used; next-morning A Dec 11 not built yet: must avoid Maroon/Charcoal/Light Pink/Asphalt/Black/Ash/Dark Chocolate"
+    "note": "Shiba Inu lead, seed 302; disjoint colours/breeds vs c71 and same-day A husky laugh (no Navy/Sport Grey/Mint/white foam/forest cap, no Husky); V14 minor: greys Charcoal/Asphalt/Ash repeat inside reel, back-view person pool empty so front-view people used; next-morning A Dec 11 not built yet: must avoid Maroon/Charcoal/Light Pink/Asphalt/Black/Ash/Dark Chocolate",
+    "buffer_status": "BLOCKED rule 8: c72 shares 4 breeds with c70 (2 posts back) - skipped; generator must rebuild"
    },
    "status": "A laugh02_husky + B c72 built, NOT scheduled: Buffer full (10 per channel); A due Dec 10 17:00Z, B c72 due Dec 11 04:00Z. Schedule in date order when slots free (c71 first)"
   },
@@ -625,7 +628,8 @@
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Pop & Party",
     "music": "mx515",
-    "note": "d2 shades vs ours: corgi, dachshund, labrador, poodle (+doberman tank end card); tee Red big face / hoodie Navy back / polo White emblem / wtank Light Orange back; bg pt_silver_oak_veneer_02_1; looped 9.7 s; caption social/videos/d2e_shades_vs_ours.caption.txt; builder engine/vidS2e.py (logo pill moved into feed-safe zone); variation.py check OK"
+    "note": "d2 shades vs ours: corgi, dachshund, labrador, poodle (+doberman tank end card); tee Red big face / hoodie Navy back / polo White emblem / wtank Light Orange back; bg pt_silver_oak_veneer_02_1; looped 9.7 s; caption social/videos/d2e_shades_vs_ours.caption.txt; builder engine/vidS2e.py (logo pill moved into feed-safe zone); variation.py check OK",
+    "buffer_status": "scheduled 2026-12-11T17:00Z on IG, TikTok, FB, Pinterest (checker 2026-12-05)"
    },
    "B": {
     "id": "c73",
@@ -633,7 +637,8 @@
     "slot": "20:00 PT",
     "theme": "Feel-good",
     "music": "mx70",
-    "note": "Golden Retriever lead, seed 1211; excludes c72 breeds/colours/people/art, same-day A d2e breeds (corgi, dachshund, labrador, doberman, poodle) and colours (red, navy, white, light orange, forest, pinks, light blue); V14 minor: Sand + Sand Dune in reel. Next-morning A Dec 12 (not built) must avoid Athletic Heather, Sport Grey, Dark Grey Heather, Sand, Soft Cream, Stone, Ice Grey and breeds Golden Retriever, Border Collie, Pit Bull, Chihuahua, Husky, French Bulldog, English Bulldog, Great Dane"
+    "note": "Golden Retriever lead, seed 1211; excludes c72 breeds/colours/people/art, same-day A d2e breeds (corgi, dachshund, labrador, doberman, poodle) and colours (red, navy, white, light orange, forest, pinks, light blue); V14 minor: Sand + Sand Dune in reel. Next-morning A Dec 12 (not built) must avoid Athletic Heather, Sport Grey, Dark Grey Heather, Sand, Soft Cream, Stone, Ice Grey and breeds Golden Retriever, Border Collie, Pit Bull, Chihuahua, Husky, French Bulldog, English Bulldog, Great Dane",
+    "buffer_status": "BLOCKED rule 8: c73 shares 3 breeds with c71 (2 posts back) - skipped; generator must rebuild"
    },
    "status": "A d2e + B c73 built 2026-12-04, needs scheduling (A due Dec 11 17:00Z, B due Dec 12 04:00Z)"
   }
