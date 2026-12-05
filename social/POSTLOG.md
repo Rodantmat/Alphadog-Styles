@@ -641,3 +641,12 @@
 - Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
 - Heads-up (not a miss): 9 of 10 channel slots used; Dec 10+ slots are owned by the auto-scheduler and the content generator.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-05T18:41Z Sat Dec 5 10:34 PT checker run (Post A slot due 2026-12-05T18:00Z; Post B Dec 5 due 04:00Z)
+- Buffer runs: acct1 47554701851 (IG+TikTok) and acct2 47554704134 (FB+Pinterest), both success; job logs 145782149876 and 145782156821 read (100 items per account).
+- Post A Sat Dec 5 (18:00Z): sent on IG, TikTok, FB, Pinterest.
+- Post B Dec 5 (04:00Z): sent on IG, TikTok, FB, Pinterest.
+- Counts: acct1 IG 41 sent + 8 scheduled, TikTok 43 sent + 8 scheduled; acct2 FB 40 sent + 8 scheduled, Pinterest 44 sent + 8 scheduled. 0 failed/error/stuck.
+- Future scheduled untouched (earliest Dec 6 04:00Z). 8 per channel scheduled to Dec 9 17:00Z.
+- Missed: none. Forced: none. Deleted: none.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
