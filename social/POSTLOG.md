@@ -622,3 +622,12 @@
 - OPEN rule 8 (owner decision, not enforced by script): c70 shares Boston Terrier, Doberman and Siberian Husky with c68 (two Post B reels back). Scheduled anyway, same as the earlier c66-c69 precedent.
 - STOCK: built items end at Dec 10 (A) and Dec 11 (B); no Dec 11 A and nothing for Dec 12 onward yet, so the 7-day lead target is not met. Tomorrow (Dec 5) has A and B scheduled, so no tomorrow ALERT.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: 0 missed; 2 days added (8 posts); 3 built items blocked by the channel cap.
+
+## 2026-12-05T04:39Z Dec 4 20:34 PT checker run (Post B slot, due 2026-12-05T04:00Z; Post A Dec 4 due 17:00Z)
+- Buffer runs: acct1 47479505332 (IG+TikTok) and acct2 47479510062 (FB+Pinterest), both success; job logs 145546838369 and 145546851993 read.
+- Post A Dec 4 (d5d breed compilation, 17:00Z): sent on IG, TikTok, FB, Pinterest.
+- Post B Dec 4 (c52 Border Collie, 2026-12-05 04:00Z): sent on IG, TikTok, FB, Pinterest.
+- Counts per account: 100 items read; IG 40 sent + 9 scheduled, TikTok 42 sent + 9 scheduled (FB 39 + 9, Pinterest 43 + 9). 0 failed/error/stuck.
+- Future scheduled untouched (earliest Dec 5 18:00Z, Boxer A).
+- Missed: none. Forced: none. Deleted: none.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
