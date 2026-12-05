@@ -9,7 +9,6 @@ jobs:
       - name: probe
         run: |
           set +e
-          echo "== freepd"; curl -s -m 30 -A "Mozilla/5.0" https://freepd.com/music.php | grep -o 'href="[^"]*\.php[^"]*"' | head -20; curl -s -m 30 -A "Mozilla/5.0" https://freepd.com/ | grep -o 'music/[^"]*\.mp3' | wc -l; curl -s -m 30 -o /dev/null -w "freepd %{http_code}\n" https://freepd.com/upbeat.php
-          echo "== ccmixter cc0"; curl -s -m 40 "http://ccmixter.org/api/query?f=json&lic=zero&limit=3&datasource=uploads&tags=instrumental" | head -c 800; echo; curl -s -m 40 "http://ccmixter.org/api/query?f=count&lic=zero&datasource=uploads"; echo
-          echo "== archive.org cc0 music"; curl -s -m 40 "https://archive.org/advancedsearch.php?q=mediatype%3Aaudio+AND+licenseurl%3A%28*publicdomain%2Fzero*%29&fl%5B%5D=identifier&rows=3&output=json" | head -c 600; echo
-          echo "== fma cc0 page"; curl -s -m 30 -A "Mozilla/5.0" "https://freemusicarchive.org/music/search/?license=cc0" | grep -o 'data-track-url="[^"]*"' | head -3
+          for L in 3 10 20 40; do for X in "" "&tags=instrumental"; do echo "== limit $L $X"; curl -sS -m 60 -D /tmp/h.txt -o /tmp/b.json "http://ccmixter.org/api/query?f=json&lic=zero&datasource=uploads&limit=$L&offset=0$X"; echo "rc=$? hdr=$(wc -c </tmp/h.txt) body=$(wc -c </tmp/b.json)"; awk '{ if (length($0)>2000) print "LONG header line:", length($0), substr($0,1,60) }' /tmp/h.txt; done; done
+          echo "== files field"; curl -sS -m 60 "http://ccmixter.org/api/query?f=json&lic=zero&datasource=uploads&limit=2&offset=0&tags=instrumental" | python3 -c "import sys,json;d=json.load(sys.stdin);print(json.dumps(d[0].get('files'))[:900])"
+          echo "== count"; curl -sS -m 60 "http://ccmixter.org/api/query?f=count&lic=zero&datasource=uploads"; curl -sS -m 60 "http://ccmixter.org/api/query?f=count&lic=zero&datasource=uploads&tags=instrumental"
