@@ -5,7 +5,7 @@ H={"User-Agent":"Mozilla/5.0"}
 def get(u):
     for t in range(4):
         try:
-            r=subprocess.run(["curl","-sS","-L","-m","90","-A","Mozilla/5.0",u],capture_output=True,timeout=120)    # urllib chokes on ccMixter's >64 KB header line
+            r=subprocess.run(["curl","-sS","-m","90",u],capture_output=True,timeout=120)    # urllib chokes on ccMixter's >64 KB header line
             if r.stdout: return r.stdout.decode("utf8","ignore")
             err=r.stderr
         except Exception as e: err=e
