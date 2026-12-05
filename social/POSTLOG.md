@@ -631,3 +631,13 @@
 - Future scheduled untouched (earliest Dec 5 18:00Z, Boxer A).
 - Missed: none. Forced: none. Deleted: none.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-05T17:38Z Sat Dec 5 09:34 PT checker run (no slot due yet; Post B Dec 4 due 2026-12-05T04:00Z already sent)
+- Buffer runs: acct1 47548796228 (IG+TikTok) and acct2 47548803359 (FB+Pinterest), both success; job logs read (100 items per account).
+- Post B Dec 4 (c52 Border Collie, 2026-12-05 04:00Z): sent on IG, TikTok, FB, Pinterest.
+- Post A Dec 4 (d5d, 17:00Z) : sent on all 4.
+- Post A Sat Dec 5 (18:00Z) is NOT due yet (10:00 PT slot); it is scheduled on all 4 apps, so nothing to force.
+- Counts per account: all past-due items sent; 9 scheduled per channel (earliest Dec 5 18:00Z, latest Dec 9 17:00Z); 0 failed/error/stuck.
+- Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
+- Heads-up (not a miss): 9 of 10 channel slots used; Dec 10+ slots are owned by the auto-scheduler and the content generator.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
