@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "92579@6aed2f1d_Black",
+   "raw": "92579",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Black",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_qwantani_dusk_2_puresky_11.jpg",
+   "bgname": "Qwantani Dusk 2 (Pure Sky)",
+   "fam": "hdri:outdoor:4",
+   "ratio": 7.4
+  },
+  {
+   "i": 1,
+   "prod": "Foam Trucker Hat",
+   "cam": "109489@6ae7a263_none",
+   "raw": "109489",
+   "breed": "Miniature Schnauzer",
+   "colour": "none",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Tiles023.jpg",
+   "bgname": "Tiles 023",
+   "fam": "texture:x:2",
+   "ratio": 6.8
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "92581@6aed2eec_Dark Grey Heather",
+   "raw": "92581",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Dark Grey Heather",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_scythian_tombs_puresky_5.jpg",
+   "bgname": "Scythian Tombs (Pure Sky)",
+   "fam": "hdri:outdoor:0",
+   "ratio": 7.2
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "97992@6ae586d0_Ice Grey",
+   "raw": "97992",
+   "breed": "Great Dane",
+   "colour": "Ice Grey",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Fabric004.jpg",
+   "bgname": "Fabric 004",
+   "fam": "texture:x:4",
+   "ratio": 8.9
+  },
+  {
+   "i": 4,
+   "prod": "Foam Trucker Hat",
+   "cam": "110280@6ae7a00a_none",
+   "raw": "110280",
+   "breed": "Beagle",
+   "colour": "none",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_studio_small_05_11.jpg",
+   "bgname": "Studio Small 05",
+   "fam": "hdri:indoor:0",
+   "ratio": 5.1
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "92720@6ae6ca55_Ash",
+   "raw": "92720",
+   "breed": "Golden Retriever",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Bark005.jpg",
+   "bgname": "Bark 005",
+   "fam": "texture:x:0",
+   "ratio": 6.4
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100618@6ae5855b_Military Green",
+   "raw": "100618",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Military Green",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_wooden_studio_18_4.jpg",
+   "bgname": "Wooden Studio 18",
+   "fam": "hdri:studio:3",
+   "ratio": 5.0
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102045@6ae6ca34_Sand Dune",
+   "raw": "102045",
+   "breed": "Labrador Retriever",
+   "colour": "Sand Dune",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_MetalPlates007.jpg",
+   "bgname": "Metal Plates 007",
+   "fam": "texture:x:3",
+   "ratio": 5.8
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.2554195011337856,
+ "shot_len": 1.1609977324263039,
+ "variant": "v5",
+ "hook_id": 2
+}

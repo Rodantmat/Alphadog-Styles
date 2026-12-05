@@ -142,3 +142,5 @@
 - 2026-12-11 Post B c76: mx74.mp3 "Funky Fit" - Ahjay Stelino [Feel-good, style postB]
 - 2026-12-12 Post A d4e: mx808.mp3 "I'm Hungry!" - Michael Ramir C. [Chill & Lo-fi, style d4]
 - 2026-12-12 Post B c77: mx850.mp3 "Marcus" - Michael Ramir C. [Funk & Disco, style postB]
+- 2026-12-13 social/videos/d5f_breed_compilation.mp4: mx496.mp3 "Don't Go" - Diego Nava [Pop & Party, style d5]
+- 2026-12-13 out/postc/c78/reel.mp4: mx580.mp3 "Sun and His Daughter" - Eugenio Mininni [Electronic & House, style postB]

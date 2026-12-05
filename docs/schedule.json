@@ -658,6 +658,26 @@
     "note": "English Bulldog lead, seed 7711; excl c75/c76 breeds+cameras, c76 people/colours, same-day A d4e Golden Retriever + black/sand/white; V14 minor: Navy+Heather Navy, Soft Pink+Pink, Dark Heather+Asphalt in reel; next-morning A Dec 13 not built: must avoid Maroon-free? B colours Dark Heather, Navy, Soft Pink, Pink, Heather Navy, Asphalt, Forest Green, Dark Chocolate and breeds English Bulldog, Cane Corso, Poodle, GSP, Chihuahua, Boxer, French Bulldog, Border Collie"
    },
    "status": "A d4e + B c77 built 2026-12-05, need scheduling"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Sun",
+   "A": {
+    "video": "social/videos/d5f_breed_compilation.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Pop & Party",
+    "music": "mx496",
+    "note": "d5 breed compilation: rottweiler, pug, boston terrier, german shepherd, pomeranian, aussie + end card yorkie/beagle/shiba; tee cream big heart, wtank mint back, polo white, hoodie light blue, tee red, dad hat khaki; 7 real scenery bgs; looped 14.2 s; caption social/videos/d5f_breed_compilation.caption.txt; variation.py check OK; 6 fps sheet reviewed; avoids c77 colours/breeds"
+   },
+   "B": {
+    "id": "c78",
+    "reel": "out/postc/c78/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx580",
+    "note": "Cavalier lead, seed 7814, excl c76/c77 breeds+cameras+colours, A d5f colours/products (polo/hoodie/dad hat/tanks); V14 minor: breed window relaxed to allow same-day A breeds Beagle (pool of 8 breeds); front-view person used for back slots; Ash/Dark Grey Heather/Ice Grey greys in reel"
+   },
+   "status": "A d5f + B c78 built 2026-12-05, need scheduling"
   }
  ]
 }

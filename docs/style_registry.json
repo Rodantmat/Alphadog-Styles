@@ -732,5 +732,46 @@
    "pt_japanese_cedar_bark_1.jpg",
    "pt_monastery_stone_floor_1.jpg"
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "model": "d5",
+  "breeds": [
+   "rottweiler",
+   "pug",
+   "boston_terrier",
+   "german_shepherd",
+   "pomeranian",
+   "australian_shepherd",
+   "yorkshire_terrier",
+   "beagle",
+   "shiba_inu"
+  ],
+  "merch": [
+   "tee/rottweiler/6CR",
+   "wtank/pug/3MI_back",
+   "polo/boston_terrier/2WH",
+   "hoodie/german_shepherd/5LB",
+   "tee/pomeranian/2RD",
+   "cap_dad/australian_shepherd/2DK",
+   "wtank/yorkshire_terrier/1TB_back",
+   "tank/beagle/2WH",
+   "hoodie/shiba_inu/2GR"
+  ],
+  "music": "mx496",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "",
+  "name": "d5f_breed_compilation",
+  "type": "d5",
+  "bg_ids": [
+   "pg_modern_evening_street_9.jpg",
+   "pg_piazza_martin_lutero_3.jpg",
+   "pg_red_wall_4.jpg",
+   "pg_pretville_street_6.jpg",
+   "pg_qwantani_puresky_11.jpg",
+   "pg_blue_grotto_3.jpg",
+   "pg_cliffside_6.jpg"
+  ]
  }
 ]
