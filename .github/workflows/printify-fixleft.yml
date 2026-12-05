@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
+      - run: pip install pillow -q
       - env:
           PRINTIFY_TOKEN: ${{ secrets.PRINTIFY_TOKEN }}
           MODE: fix
