@@ -1,0 +1,20 @@
+name: music-build-extra
+on: {workflow_dispatch: {inputs: {shards: {default: "4"}}}}
+permissions: {contents: write}
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: {shard: [0,1,2,3]}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q ffmpeg && pip install -q librosa numpy soundfile
+      - run: python3 scripts/music/crawl_cc.py 2>&1 | tail -30
+      - env: {MUSIC_INDEX: out/musiclib/index_cc.json}
+        run: python3 scripts/music/build.py ${{ matrix.shard }} ${{ inputs.shards }}
+      - env: {GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: |
+          cd out/musicbuild/s${{ matrix.shard }} && zip -q -r ../../musiclib_x${{ matrix.shard }}.zip *.mp3 && cp catalog_${{ matrix.shard }}.json ../../catalog_x${{ matrix.shard }}.json
+          cd ../../.. && gh release create musiclib_x${{ matrix.shard }} out/musiclib_x${{ matrix.shard }}.zip out/catalog_x${{ matrix.shard }}.json --title "music library extra shard ${{ matrix.shard }}" --notes "ccMixter CC0 clips (45 s) + catalog" || gh release upload musiclib_x${{ matrix.shard }} out/musiclib_x${{ matrix.shard }}.zip out/catalog_x${{ matrix.shard }}.json --clobber

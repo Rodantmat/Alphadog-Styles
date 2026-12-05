@@ -1,7 +1,7 @@
 """Download + clip + analyse one shard of the Mixkit index. usage: build.py SHARD NSHARDS -> out/musicbuild/s<N>/mxNNN.mp3 + catalog_<N>.json
 Clip = the most energetic 45 s window (hook-friendly), 128 kbps. Analysis: bpm, energy (mean RMS dB), brightness; theme mapped from Mixkit genre/tags."""
 import sys,os,json,subprocess,urllib.request,time,numpy as np
-sh,n=int(sys.argv[1]),int(sys.argv[2]); idx=json.load(open("out/musiclib/index.json")); mine=[t for i,t in enumerate(idx) if i%n==sh]
+sh,n=int(sys.argv[1]),int(sys.argv[2]); idx=json.load(open(os.environ.get("MUSIC_INDEX","out/musiclib/index.json"))); mine=[t for i,t in enumerate(idx) if i%n==sh]
 od=f"out/musicbuild/s{sh}"; os.makedirs(od,exist_ok=True); H={"User-Agent":"Mozilla/5.0"}
 import librosa
 def theme(t):
@@ -32,7 +32,7 @@ for k,t in enumerate(mine):
         else: st=0.0
         subprocess.run(["ffmpeg","-y","-v","error","-ss",f"{st:.2f}","-t","45","-i",raw,"-ac","2","-b:a","128k","-af","afade=t=in:d=0.3,afade=t=out:st=43.5:d=1.5",out],check=True)
         cen=float(np.mean(librosa.feature.spectral_centroid(y=y,sr=sr)))
-        cat.append({**t,"theme":theme(t),"bpm":round(bpm,1),"energy":round(float(20*np.log10(np.mean(rms)+1e-6)),2),"bright":round(cen),"clip_start":round(st,1),"full_dur":round(dur,1),"file":f"{t['id']}.mp3","shard":sh,"license":"Mixkit Free License (commercial, no attribution)"})
+        cat.append({**t,"theme":theme(t),"bpm":round(bpm,1),"energy":round(float(20*np.log10(np.mean(rms)+1e-6)),2),"bright":round(cen),"clip_start":round(st,1),"full_dur":round(dur,1),"file":f"{t['id']}.mp3","shard":sh,"license":("CC0 ccMixter" if t["id"].startswith("cc") else "Mixkit Free License (commercial, no attribution)")})
         os.remove(raw)
     except Exception as e: print("ERR",t["id"],repr(e)[:100],flush=True)
     if k%25==0: print(sh,k,len(mine),flush=True)
