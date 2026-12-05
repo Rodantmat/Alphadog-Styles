@@ -708,5 +708,29 @@
   "bg_ids": [
    "pt_silver_oak_veneer_02_1.jpg"
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "model": "d4",
+  "breeds": [
+   "golden_retriever"
+  ],
+  "merch": [
+   "hoodie/golden_retriever/1BK_back",
+   "hoodie/golden_retriever/4SA",
+   "hoodie/golden_retriever/5WH"
+  ],
+  "music": "mx808",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "",
+  "name": "d4e_golden_retriever_line_art",
+  "type": "d4",
+  "bg_ids": [
+   "pa_Fabric019.jpg",
+   "pt_marble_01_0.jpg",
+   "pt_japanese_cedar_bark_1.jpg",
+   "pt_monastery_stone_floor_1.jpg"
+  ]
  }
 ]
