@@ -609,15 +609,14 @@
     "buffer_status": "scheduled 2026-12-10T17:00Z on IG, TikTok, FB, Pinterest (checker 2026-12-05)"
    },
    "B": {
-    "id": "c72",
-    "reel": "out/postc/c72/reel.mp4",
+    "id": "c75",
+    "reel": "out/postc/c75/reel.mp4",
     "slot": "20:00 PT",
     "theme": "Electronic & House",
-    "music": "mx619",
-    "note": "Shiba Inu lead, seed 302; disjoint colours/breeds vs c71 and same-day A husky laugh (no Navy/Sport Grey/Mint/white foam/forest cap, no Husky); V14 minor: greys Charcoal/Asphalt/Ash repeat inside reel, back-view person pool empty so front-view people used; next-morning A Dec 11 not built yet: must avoid Maroon/Charcoal/Light Pink/Asphalt/Black/Ash/Dark Chocolate",
-    "buffer_status": "BLOCKED rule 8: c72 shares 4 breeds with c70 (2 posts back) - skipped; generator must rebuild"
+    "music": "mx755",
+    "note": "replaces c72 (rule 8 breed window (c72 shared 4 breeds with c70); built 2026-12-05 excl c74 breeds+colours, c70 cameras/people/art; V14 minor: Boston Terrier repeats from c70 (breed pool 8 only; all other c70 breeds excluded), Light Pink twice, back-view people empty)"
    },
-   "status": "A laugh02_husky + B c72 built, NOT scheduled: Buffer full (10 per channel); A due Dec 10 17:00Z, B c72 due Dec 11 04:00Z. Schedule in date order when slots free (c71 first)"
+   "status": "A as before | B c75 built, needs scheduling (replaces c72)"
   },
   {
    "date": "2026-12-11",

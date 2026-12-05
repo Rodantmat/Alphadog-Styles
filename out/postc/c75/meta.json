@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "92581@6aed2f0b_Forest",
+   "raw": "92581",
+   "breed": "Great Dane",
+   "colour": "Forest",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_table_mountain_2_puresky_2.jpg",
+   "bgname": "Table Mountain 2 (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.4
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "97993@6ae57734_Military Green",
+   "raw": "97993",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Military Green",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Plastic013A.jpg",
+   "bgname": "Plastic 013 A",
+   "fam": "texture:x:0",
+   "ratio": 5.5
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "92579@6ae6ca42_Soft Pink",
+   "raw": "92579",
+   "breed": "Labrador Retriever",
+   "colour": "Soft Pink",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_red_wall_2.jpg",
+   "bgname": "Red Wall",
+   "fam": "hdri:outdoor:0",
+   "ratio": 4.0
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98432@6ae57f97_Dark Chocolate",
+   "raw": "98432",
+   "breed": "Miniature Schnauzer",
+   "colour": "Dark Chocolate",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pt_concrete_slab_wall_0.jpg",
+   "bgname": "Concrete Slab Wall",
+   "fam": "texture:wall:0",
+   "ratio": 5.4
+  },
+  {
+   "i": 4,
+   "prod": "Tee A",
+   "cam": "100623@6ae57b78_Light Pink",
+   "raw": "100623",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Light Pink",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_aristea_wreck_2.jpg",
+   "bgname": "Aristea Wreck",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.8
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "92720@6ae6cc1b_Sand Dune",
+   "raw": "92720",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Sand Dune",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Road008C.jpg",
+   "bgname": "Road 008 C",
+   "fam": "texture:x:0",
+   "ratio": 7.0
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100618@6ae59114_Forest Green",
+   "raw": "100618",
+   "breed": "Boston Terrier",
+   "colour": "Forest Green",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_nqweba_dawn_3.jpg",
+   "bgname": "Nqweba Dawn",
+   "fam": "hdri:outdoor:4",
+   "ratio": 3.0
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "97992@6ae57442_Light Pink",
+   "raw": "97992",
+   "breed": "Beagle",
+   "colour": "Light Pink",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pt_wooden_planks_0.jpg",
+   "bgname": "Wooden Planks",
+   "fam": "texture:wood:0",
+   "ratio": 4.1
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.2321995464852611,
+ "shot_len": 0.9752380952380952,
+ "variant": "v5",
+ "hook_id": 3
+}
