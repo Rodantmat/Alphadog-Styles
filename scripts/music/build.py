@@ -18,7 +18,11 @@ for k,t in enumerate(mine):
     try:
         raw=f"/tmp/{t['id']}.mp3"
         for a in range(3):
-            try: open(raw,"wb").write(urllib.request.urlopen(urllib.request.Request(t["url"],headers=H),timeout=90).read()); break
+            try:
+                if t["id"].startswith("cc"):    # ccMixter blocks bare clients (403): browser UA + referer
+                    subprocess.run(["curl","-sSL","--fail","-m","120","-A","Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36","-e","https://ccmixter.org/",t["url"],"-o",raw],check=True)
+                else: open(raw,"wb").write(urllib.request.urlopen(urllib.request.Request(t["url"],headers=H),timeout=90).read())
+                break
             except Exception as e:
                 if a==2: raise
                 time.sleep(3)
