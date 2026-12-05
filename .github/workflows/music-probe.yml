@@ -1,0 +1,18 @@
+name: music-probe
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: probe
+        run: |
+          set +e
+          echo "== openverse cc0 music"; curl -s -m 40 "https://api.openverse.org/v1/audio/?license=cc0,pdm&category=music&page_size=3&extension=mp3" | head -c 1500; echo
+          echo "== openverse by-source counts"; for s in jamendo freesound wikimedia_audio; do echo $s; curl -s -m 40 "https://api.openverse.org/v1/audio/?license=cc0,pdm&source=$s&page_size=1" | python3 -c "import sys,json;d=json.load(sys.stdin);print(d.get('result_count'),d.get('detail',''))"; done
+          echo "== fma"; curl -s -m 30 -o /dev/null -w "%{http_code}\n" "https://freemusicarchive.org/search/?quicksearch=&search-genre=Electronic&license=cc0"
+          echo "== pixabay"; curl -s -m 30 -o /dev/null -w "%{http_code}\n" "https://pixabay.com/music/"
+          echo "== pexels/unsplash keys present?"; [ -n "$PEXELS_API_KEY" ] && echo pexels-key || echo no-pexels-key
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
