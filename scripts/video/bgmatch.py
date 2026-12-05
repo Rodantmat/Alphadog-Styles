@@ -47,11 +47,11 @@ def score(row,garment,kind):
     return s
 class Catalog:
     def __init__(self,path=None):
-        paths=[path] if path else sorted(glob.glob(ROOT+"/out/bgcat/catalog_*.json"))
+        paths=[path] if path else sorted(glob.glob(ROOT+"/out/bgcat/catalog_*.json"))   # includes catalog_recycled.json (bg_variant.py make)
         self.rows=[]
         for p in paths: self.rows+=json.load(open(p))
         self.used=json.load(open(USED)) if os.path.exists(USED) else {}
-    def recent(self,days=60):
+    def recent(self,days=int(os.environ.get("BG_WINDOW_DAYS",60))):   # owner 2026-12-05: oldest backgrounds may return (as bg_variant.py variants); BG_WINDOW_DAYS may be lowered when the pool runs short
         lim=(datetime.date.today()-datetime.timedelta(days=days)).isoformat(); return {k for k,v in self.used.items() if v>=lim}
     def pick(self,garment,kind,avoid_fam=(),taken=(),rnd=random,top=12,only=None):
         rec=self.recent(); cands=[]

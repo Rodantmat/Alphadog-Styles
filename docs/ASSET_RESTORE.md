@@ -10,3 +10,5 @@ All big files live in GitHub release assets of Rodantmat/Alphadog-Styles (use `g
 | People backgrounds (legacy procedural) | 300 | docs/backgrounds_people_catalog.json | superseded by real photos; `python3 social/people_bg/bg_people.py out/bg_people` |
 Rebuild music library (new tracks): workflows music-crawl then music-build (8 shards), then merge catalogs into docs/music_catalog.json.
 Rules before using any asset: docs/RULES_LEDGER.md, docs/VIDEO_MODELS.md; always `python3 scripts/video/variation.py check ENTRY.json` before building/scheduling a Post A.
+
+Recycled variants (owner 2026-12-05): after restoring music and backgrounds run `python3 scripts/video/bg_variant.py make` (adds out/bg/*_vN.jpg + out/bgcat/catalog_recycled.json). Music variants are made on demand by `pick_music.py recycle STYLE`.
