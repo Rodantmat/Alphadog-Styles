@@ -45,6 +45,28 @@ jobs:
           PY
           rm -f out/trans2/index[0-9]*.json
           cat trans2_log*.txt > trans2_log.txt
-          cd out && zip -qr ../trans2.zip trans2 && cd ..
-          gh release delete trans2 -y --cleanup-tag || true
-          gh release create trans2 trans2.zip trans2_log.txt --title trans2 --notes "Multi-breed/colour Printify transparent cutouts (docs/trans2_plan.json)"
+          python3 - <<'PY'
+          import os,subprocess,json
+          idx=json.load(open("out/trans2/index.json"))
+          by={}
+          for r in idx: by.setdefault(os.path.dirname(r["file"]),[]).append(r["file"])
+          parts=[[]]; sz=0
+          for d,fs in sorted(by.items()):
+              for f in fs:
+                  n=os.path.getsize(f)
+                  if sz+n>1.7e9: parts.append([]); sz=0
+                  parts[-1].append(f); sz+=n
+          names=["trans2"]+["trans2"+c for c in "bcdefg"]
+          for k,fs in enumerate(parts):
+              lst=fs+(["out/trans2/index.json"] if k==0 else [])
+              open("l.txt","w").write("\n".join(lst))
+              subprocess.check_call(f"zip -q {names[k]}.zip -@ < l.txt",shell=True)
+          open("nparts.txt","w").write(str(len(parts))); print("PARTS",len(parts))
+          PY
+          n=$(cat nparts.txt)
+          for t in trans2 trans2b trans2c trans2d trans2e trans2f trans2g; do gh release delete $t -y --cleanup-tag || true; done
+          gh release create trans2 trans2.zip trans2_log.txt --title trans2 --notes "Cutouts part 1 + out/trans2/index.json (docs/trans2_plan.json). Further parts: releases trans2b, trans2c... unzip all into the same dir."
+          k=1
+          for t in trans2b trans2c trans2d trans2e trans2f trans2g; do
+            if [ $k -lt $n ]; then gh release create $t $t.zip --title $t --notes "Cutouts part $((k+1))"; fi; k=$((k+1))
+          done
