@@ -668,3 +668,12 @@
 - Helper change: social/buffer.py gained read-only command 'recent' (no effect on other commands).
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
 2026-12-06T17:41Z checker finish (Sun Dec 6 09:34 PT run): OK. Nothing missed, forced or deleted. Post B Dec 5 (due 2026-12-06T04:00Z) sent on IG, TikTok, FB, Pinterest. Post A Sun Dec 6 (due 18:00Z, not yet due at check) scheduled on all 4. Buffer runs 47680284646 (acct1) and 47680282354 (acct2) success; job logs 146179505315 and 146179499059 read; 'posts' listing unsorted (100 items each, 0 failed/error/stuck past due). WARNING (not yet due): no Post B scheduled on any app for Dec 9 PT (due 2026-12-10T04:00Z) or later Post B slots; auto-scheduler/generator must add before Dec 10 04:00Z.
+
+## 2026-12-06T18:42Z Sun Dec 6 10:00 PT Post checker
+- Buffer runs: 'recent' (sorted) acct1 47686576579 (IG+TikTok), acct2 47686586256 (FB+Pinterest), 100 items each, 0 failed/error.
+- Post A Sun Dec 6 (2026-12-06T18:00Z): sent on IG, TikTok, FB, Pinterest.
+- Post B Dec 5 (2026-12-06T04:00Z): sent on IG, TikTok, FB, Pinterest.
+- Post B Dec 6 (2026-12-07T04:00Z) and Post A Dec 7 onward: scheduled on all 4 (not due).
+- Missed: none. Forced: none. Deleted: none.
+- Gap (open, not due): no Post B scheduled for Dec 9, 10 or 11 PT on any app (see GENLOG WARNING).
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
