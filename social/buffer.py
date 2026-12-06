@@ -33,6 +33,12 @@ elif c == "posts":
     for e in (gql(q, {"o": org()}).get("posts") or {}).get("edges") or []:
         n = e["node"]; print("POST", n["id"], n["status"], n["dueAt"], n["channelService"], repr((n["text"] or "")[:50]))
         if n.get("error"): print("POSTERROR", n["id"], json.dumps(n["error"])[:700])
+elif c == "recent":
+    # read-only: newest 100 posts by dueAt desc (plain "posts" lists an unsorted 100 that can hide recent sent items)
+    q = 'query($o:OrganizationId!){posts(input:{organizationId:$o},first:100,sort:[{field:dueAt,direction:DESC}]){edges{node{id status dueAt channelService text error{message rawError}}}}}'
+    for e in (gql(q, {"o": org()}).get("posts") or {}).get("edges") or []:
+        n = e["node"]; print("POST", n["id"], n["status"], n["dueAt"], n["channelService"], repr((n["text"] or "")[:50]))
+        if n.get("error"): print("POSTERROR", n["id"], json.dumps(n["error"])[:700])
 elif c == "delete":
     ids=sys.argv[2:]
     if ids==["ALL"]:
