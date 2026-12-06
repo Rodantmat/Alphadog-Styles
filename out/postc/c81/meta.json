@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "92579@6ae6cf7f_Athletic Heather",
+   "raw": "92579",
+   "breed": "Shiba Inu",
+   "colour": "Athletic Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_museum_of_history_10.jpg",
+   "bgname": "Museum of History",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.0
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98432@6ae59396_Light Pink",
+   "raw": "98432",
+   "breed": "Rottweiler",
+   "colour": "Light Pink",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Facade001.jpg",
+   "bgname": "Facade 001",
+   "fam": "texture:x:3",
+   "ratio": 6.9
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102060@6ae6ca85_Light Blue",
+   "raw": "102060",
+   "breed": "German Shepherd",
+   "colour": "Light Blue",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_summer_stage_01_10.jpg",
+   "bgname": "Summer Stage 01",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.9
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "97992@6ae58718_Natural",
+   "raw": "97992",
+   "breed": "Boston Terrier",
+   "colour": "Natural",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Bark005.jpg",
+   "bgname": "Bark 005",
+   "fam": "texture:x:0",
+   "ratio": 6.0
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "100682@6ae577d9_Military Green",
+   "raw": "100682",
+   "breed": "Miniature Schnauzer",
+   "colour": "Military Green",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_puresky_4.jpg",
+   "bgname": "Qwantani (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.4
+  },
+  {
+   "i": 5,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a48f_Stone",
+   "raw": "135042",
+   "breed": "Siberian Husky",
+   "colour": "Stone",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_CorrugatedSteel006A.jpg",
+   "bgname": "Corrugated Steel 006 A",
+   "fam": "texture:x:2",
+   "ratio": 7.2
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "98429@6ae573f2_Dark Heather",
+   "raw": "98429",
+   "breed": "Standard Poodle",
+   "colour": "Dark Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_pink_sunrise_4.jpg",
+   "bgname": "Pink Sunrise",
+   "fam": "hdri:outdoor:5",
+   "ratio": 6.0
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102044@6aed2f07_Asphalt",
+   "raw": "102044",
+   "breed": "Doberman Pinscher",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "flat",
+   "bg": "pa_Snow002.jpg",
+   "bgname": "Snow 002",
+   "fam": "texture:x:3",
+   "ratio": 6.7
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.41795918367346907,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 0
+}

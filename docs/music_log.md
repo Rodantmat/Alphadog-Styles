@@ -144,3 +144,8 @@
 - 2026-12-12 Post B c77: mx850.mp3 "Marcus" - Michael Ramir C. [Funk & Disco, style postB]
 - 2026-12-13 social/videos/d5f_breed_compilation.mp4: mx496.mp3 "Don't Go" - Diego Nava [Pop & Party, style d5]
 - 2026-12-13 out/postc/c78/reel.mp4: mx580.mp3 "Sun and His Daughter" - Eugenio Mininni [Electronic & House, style postB]
+- 2026-12-09 Post B c79: mx775.mp3 "Do You Know God's Name?" - Mauro Urbina [Electronic & House, style postB]
+- 2026-12-10 Post B c80: mx480.mp3 "Curiosity" - Diego Nava [Chill & Lo-fi, style postB]
+- 2026-12-11 Post B c81: cc57575.mp3 "FIVE YEARS" - THE_CONCEPT_OF_ENERGY [Feel-good, style postB]
+- 2026-12-12 Post B c82: mx110.mp3 "Departure" - Alejandro Magaña (A. M.) [Electronic & House, style postB]
+- 2026-12-13 Post B c83: cc51643.mp3 "The Beautiful Rain" - Kimy from Black Art [Feel-good, style postB]

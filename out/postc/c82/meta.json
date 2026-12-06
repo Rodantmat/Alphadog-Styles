@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100617@6ae58ad9_Ice Grey",
+   "raw": "100617",
+   "breed": "English Bulldog",
+   "colour": "Ice Grey",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_blue_lagoon_10.jpg",
+   "bgname": "Blue Lagoon",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.1
+  },
+  {
+   "i": 1,
+   "prod": "Foam Trucker Hat",
+   "cam": "109489@6ae79e97_none",
+   "raw": "109489",
+   "breed": "French Bulldog",
+   "colour": "none",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Metal030.jpg",
+   "bgname": "Metal 030",
+   "fam": "texture:x:3",
+   "ratio": 5.9
+  },
+  {
+   "i": 2,
+   "prod": "Tee A",
+   "cam": "100620@6ae58be3_Forest Green",
+   "raw": "100620",
+   "breed": "Boxer",
+   "colour": "Forest Green",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_syferfontein_0d_clear_puresky_4.jpg",
+   "bgname": "Syferfontein 0d Clear (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 8.8
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "92720@6ae6ca55_Ash",
+   "raw": "92720",
+   "breed": "Golden Retriever",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Ground094C.jpg",
+   "bgname": "Ground 094 C",
+   "fam": "texture:x:0",
+   "ratio": 5.2
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "98428@6ae57e8c_Charcoal",
+   "raw": "98428",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Charcoal",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_scythian_tombs_puresky_5.jpg",
+   "bgname": "Scythian Tombs (Pure Sky)",
+   "fam": "hdri:outdoor:0",
+   "ratio": 4.1
+  },
+  {
+   "i": 5,
+   "prod": "Tee A",
+   "cam": "100615@6ae5765b_Heather Navy",
+   "raw": "100615",
+   "breed": "Australian Shepherd",
+   "colour": "Heather Navy",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Tiles025.jpg",
+   "bgname": "Tiles 025",
+   "fam": "texture:x:3",
+   "ratio": 6.9
+  },
+  {
+   "i": 6,
+   "prod": "Foam Trucker Hat",
+   "cam": "110570@6ae7a439_none",
+   "raw": "110570",
+   "breed": "Chihuahua",
+   "colour": "none",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_sunset_puresky_3.jpg",
+   "bgname": "Qwantani Sunset (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.7
+  },
+  {
+   "i": 7,
+   "prod": "Hoodie",
+   "cam": "98426@6ae57587_Navy",
+   "raw": "98426",
+   "breed": "Cane Corso",
+   "colour": "Navy",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Ivory001B.jpg",
+   "bgname": "Ivory 001 B",
+   "fam": "texture:x:0",
+   "ratio": 7.1
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.1393197278911552,
+ "shot_len": 0.9752380952380952,
+ "variant": "v5",
+ "hook_id": 1
+}

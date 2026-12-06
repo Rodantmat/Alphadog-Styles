@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "92580@6ae6ca11_Natural",
+   "raw": "92580",
+   "breed": "French Bulldog",
+   "colour": "Natural",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_blue_lagoon_7.jpg",
+   "bgname": "Blue Lagoon",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.8
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98432@6ae583c3_Dark Heather",
+   "raw": "98432",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Dark Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Paint004.jpg",
+   "bgname": "Paint 004",
+   "fam": "texture:x:3",
+   "ratio": 6.7
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102059@6ae6ca5f_Soft Cream",
+   "raw": "102059",
+   "breed": "Golden Retriever",
+   "colour": "Soft Cream",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_outdoor_umbrellas_7.jpg",
+   "bgname": "Outdoor Umbrellas",
+   "fam": "hdri:outdoor:1",
+   "ratio": 5.5
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "100615@6ae57576_Black",
+   "raw": "100615",
+   "breed": "Cane Corso",
+   "colour": "Black",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pa_Ivory001A.jpg",
+   "bgname": "Ivory 001 A",
+   "fam": "texture:x:0",
+   "ratio": 7.4
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102062@6ae6ce66_Light Blue",
+   "raw": "102062",
+   "breed": "Chihuahua",
+   "colour": "Light Blue",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_studio_kontrast_01_5.jpg",
+   "bgname": "Studio Kontrast 01",
+   "fam": "hdri:studio:5",
+   "ratio": 5.4
+  },
+  {
+   "i": 5,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a536_Pink",
+   "raw": "135042",
+   "breed": "Border Collie",
+   "colour": "Pink",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Tiles015.jpg",
+   "bgname": "Tiles 015",
+   "fam": "texture:x:3",
+   "ratio": 6.9
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102054@6ae6cbc9_Athletic Heather",
+   "raw": "102054",
+   "breed": "English Bulldog",
+   "colour": "Athletic Heather",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_studio_small_03_2.jpg",
+   "bgname": "Studio Small 03",
+   "fam": "hdri:indoor:3",
+   "ratio": 6.3
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102044@6ae6bd2c_Sand Dune",
+   "raw": "102044",
+   "breed": "Boxer",
+   "colour": "Sand Dune",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Fabric004.jpg",
+   "bgname": "Fabric 004",
+   "fam": "texture:x:4",
+   "ratio": 8.9
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.29024943310657614,
+ "shot_len": 0.9752380952380952,
+ "variant": "v5",
+ "hook_id": 3
+}

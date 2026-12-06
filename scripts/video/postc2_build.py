@@ -93,10 +93,18 @@ def build(vid,seed,music,variant="v5"):
     pool=P1.pool(); cat=BM.Catalog(); allpool=list(pool); REDO=bool(os.environ.get('C2_REDO')); OLD=json.load(open(f'{od}/meta.json')) if REDO else None
     if REDO: import shutil; shutil.copy(f'{od}/reel.mp4',f'{od}/reel_prefix.mp4')
     _ok={}
+    _cf="out/trans2/_okc_cache.json"                                                   # 2026-12-06 fix at source: the 1,465-picture audit took ~20 min per build; results are cached on disk (key = file + size + mtime)
+    try: _disk=json.load(open(_cf))
+    except Exception: _disk={}
     def okc(p):
-        if p["file"] not in _ok: _ok[p["file"]]=(lambda im:(not C.edge_bad(im,kind_of(p))) and EA.audit(im,kind_of(p))["ok"])(C.load(p["file"],kind_of(p)))
+        if p["file"] not in _ok:
+            st=os.stat(p["file"]); key=f'{p["file"]}|{st.st_size}|{int(st.st_mtime)}'
+            if key in _disk: _ok[p["file"]]=_disk[key]
+            else: _ok[p["file"]]=_disk[key]=(lambda im:(not C.edge_bad(im,kind_of(p))) and EA.audit(im,kind_of(p))["ok"])(C.load(p["file"],kind_of(p)))
         return _ok[p["file"]]
     pool=[p for p in pool if okc(p)]
+    try: json.dump(_disk,open(_cf,"w"))
+    except Exception: pass
     ex=[x for x in os.environ.get("C2_EXCL","").split(",") if x]                     # V9: never reuse a cutout camera or background from these reels
     exc=set(); exb=set()
     for x in ex:

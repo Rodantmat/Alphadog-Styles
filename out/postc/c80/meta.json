@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "111848@6ae575b1_Charcoal",
+   "raw": "111848",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Charcoal",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_qwantani_dusk_2_puresky_5.jpg",
+   "bgname": "Qwantani Dusk 2 (Pure Sky)",
+   "fam": "hdri:outdoor:5",
+   "ratio": 4.4
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "102046@6ae6bc4b_Ash",
+   "raw": "102046",
+   "breed": "Dachshund",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pa_MetalPlates005.jpg",
+   "bgname": "Metal Plates 005",
+   "fam": "texture:x:3",
+   "ratio": 7.9
+  },
+  {
+   "i": 2,
+   "prod": "Tee A",
+   "cam": "100619@6ae5856f_Maroon",
+   "raw": "100619",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Maroon",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_syferfontein_0d_clear_puresky_5.jpg",
+   "bgname": "Syferfontein 0d Clear (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.4
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "102045@6ae6ca3c_Ash",
+   "raw": "102045",
+   "breed": "Labrador Retriever",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Tiles023.jpg",
+   "bgname": "Tiles 023",
+   "fam": "texture:x:2",
+   "ratio": 7.1
+  },
+  {
+   "i": 4,
+   "prod": "Tee A",
+   "cam": "100618@6ae58041_Ice Grey",
+   "raw": "100618",
+   "breed": "Great Dane",
+   "colour": "Ice Grey",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_crystal_falls_10.jpg",
+   "bgname": "Crystal Falls",
+   "fam": "hdri:outdoor:1",
+   "ratio": 7.6
+  },
+  {
+   "i": 5,
+   "prod": "Hoodie",
+   "cam": "98426@6ae578da_Dark Chocolate",
+   "raw": "98426",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Dark Chocolate",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Footsteps002.jpg",
+   "bgname": "Footsteps 002",
+   "fam": "texture:x:0",
+   "ratio": 7.4
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102061@6aed2eec_Dark Grey Heather",
+   "raw": "102061",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Dark Grey Heather",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_syferfontein_0d_clear_puresky_11.jpg",
+   "bgname": "Syferfontein 0d Clear (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 7.7
+  },
+  {
+   "i": 7,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a032_Khaki",
+   "raw": "135042",
+   "breed": "Beagle",
+   "colour": "Khaki",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_SurfaceImperfections004.jpg",
+   "bgname": "Surface Imperfections 004",
+   "fam": "texture:x:1",
+   "ratio": 7.7
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.3715192743764173,
+ "shot_len": 0.7430385487528345,
+ "variant": "v5",
+ "hook_id": 3
+}

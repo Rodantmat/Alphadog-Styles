@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102058@6ae6cb13_Athletic Heather",
+   "raw": "102058",
+   "breed": "Beagle",
+   "colour": "Athletic Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_05_6.jpg",
+   "bgname": "Ferndale Studio 05",
+   "fam": "hdri:studio:4",
+   "ratio": 6.1
+  },
+  {
+   "i": 1,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae79fa7_Stone",
+   "raw": "135042",
+   "breed": "Dachshund",
+   "colour": "Stone",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_RoofingTiles013B.jpg",
+   "bgname": "Roofing Tiles 013 B",
+   "fam": "texture:x:0",
+   "ratio": 6.9
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102057@6aed2f0b_Asphalt",
+   "raw": "102057",
+   "breed": "Great Dane",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_wooden_studio_18_11.jpg",
+   "bgname": "Wooden Studio 18",
+   "fam": "hdri:studio:3",
+   "ratio": 7.0
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98426@6ae575dc_Dark Heather",
+   "raw": "98426",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Dark Heather",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_ChristmasTreeOrnament020.jpg",
+   "bgname": "Christmas Tree Ornament 020",
+   "fam": "texture:x:4",
+   "ratio": 5.2
+  },
+  {
+   "i": 4,
+   "prod": "Dad Hat",
+   "cam": "135048@6ae79ec7_Pink",
+   "raw": "135048",
+   "breed": "Labrador Retriever",
+   "colour": "Pink",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_studio_kontrast_01_6.jpg",
+   "bgname": "Studio Kontrast 01",
+   "fam": "hdri:studio:0",
+   "ratio": 6.2
+  },
+  {
+   "i": 5,
+   "prod": "Tee A",
+   "cam": "97993@6ae57734_Military Green",
+   "raw": "97993",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Military Green",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Ivory002A.jpg",
+   "bgname": "Ivory 002 A",
+   "fam": "texture:x:0",
+   "ratio": 4.4
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "98430@6ae58846_Dark Chocolate",
+   "raw": "98430",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Dark Chocolate",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kiara_7_late-afternoon_4.jpg",
+   "bgname": "Kiara 7 Late-Afternoon",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.1
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "92720@6ae6cf4b_Sand Dune",
+   "raw": "92720",
+   "breed": "Border Collie",
+   "colour": "Sand Dune",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_MetalPlates007.jpg",
+   "bgname": "Metal Plates 007",
+   "fam": "texture:x:3",
+   "ratio": 6.0
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.27863945578231314,
+ "shot_len": 1.0681179138321995,
+ "variant": "v5",
+ "hook_id": 2
+}
