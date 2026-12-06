@@ -595,7 +595,7 @@
     "music": "mx758",
     "note": "replaces c71 (rule 8 breed window (c71 shared 5 breeds with c69); built 2026-12-05 excl c69/c70 breeds+people, A d1f pit bull, husky A colours; V14 open: back-view person 102046 repeats from c69/c70 (pool empty))"
    },
-   "status": "A as before | B c74 built, needs scheduling (replaces c71)"
+   "status": "A d1f SCHEDULED on all 4 apps (Dec 9 17:00Z). B c74 BLOCKED by VIDEO_RULES 8 (2026-12-06 fill run): 5 breeds shared with c68 (Boxer, Cane Corso, French Bulldog, German Shorthaired Pointer, Golden Retriever), 3 posts back; not scheduled; generator must rebuild."
   },
   {
    "date": "2026-12-10",
@@ -616,7 +616,7 @@
     "music": "mx755",
     "note": "replaces c72 (rule 8 breed window (c72 shared 4 breeds with c70); built 2026-12-05 excl c74 breeds+colours, c70 cameras/people/art; V14 minor: Boston Terrier repeats from c70 (breed pool 8 only; all other c70 breeds excluded), Light Pink twice, back-view people empty)"
    },
-   "status": "A as before | B c75 built, needs scheduling (replaces c72)"
+   "status": "A laugh02_husky SCHEDULED on all 4 apps (Dec 10 17:00Z). B c75 BLOCKED by VIDEO_RULES 8 (2026-12-06 fill run): shares 6 breeds with c69 and Boston Terrier with c70; not scheduled; generator must rebuild."
   },
   {
    "date": "2026-12-11",
@@ -637,7 +637,7 @@
     "music": "mx74",
     "note": "replaces c73 (rule 8 breed window (c73 shared 3 breeds with c71); built 2026-12-05 excl c74/c75 breeds+people+cameras, c75 colours, A d2e colours; V14 minor: shares Dachshund/Doberman with same-day A d2e (pool of 8 breeds), Athletic Heather polo twice)"
    },
-   "status": "A as before | B c76 built, needs scheduling (replaces c73)"
+   "status": "A d2e SCHEDULED on all 4 apps (Dec 11 17:00Z). B c76 BLOCKED by VIDEO_RULES 8 (2026-12-06 fill run): shares 6 breeds with c70 (Australian Shepherd, Doberman, German Shepherd, Rottweiler, Shiba Inu, Siberian Husky); not scheduled; generator must rebuild."
   },
   {
    "date": "2026-12-12",
@@ -657,7 +657,7 @@
     "music": "mx850",
     "note": "English Bulldog lead, seed 7711; excl c75/c76 breeds+cameras, c76 people/colours, same-day A d4e Golden Retriever + black/sand/white; V14 minor: Navy+Heather Navy, Soft Pink+Pink, Dark Heather+Asphalt in reel; next-morning A Dec 13 not built: must avoid Maroon-free? B colours Dark Heather, Navy, Soft Pink, Pink, Heather Navy, Asphalt, Forest Green, Dark Chocolate and breeds English Bulldog, Cane Corso, Poodle, GSP, Chihuahua, Boxer, French Bulldog, Border Collie"
    },
-   "status": "A d4e + B c77 built 2026-12-05, need scheduling"
+   "status": "A d4e SCHEDULED on all 4 apps (Dec 12 18:00Z, 2026-12-06 fill run; plan social/plan_20261206_d4e_d5f_ig_tt.json + _fbpin.json; variation.py check OK). B c77 BLOCKED by VIDEO_RULES 8 (shares 4 breeds with c68 and Standard Poodle with c70); not scheduled."
   },
   {
    "date": "2026-12-13",
@@ -677,7 +677,7 @@
     "music": "mx580",
     "note": "Cavalier lead, seed 7814, excl c76/c77 breeds+cameras+colours, A d5f colours/products (polo/hoodie/dad hat/tanks); V14 minor: breed window relaxed to allow same-day A breeds Beagle (pool of 8 breeds); front-view person used for back slots; Ash/Dark Grey Heather/Ice Grey greys in reel"
    },
-   "status": "A d5f + B c78 built 2026-12-05, need scheduling"
+   "status": "A d5f SCHEDULED on all 4 apps (Dec 13 18:00Z, 2026-12-06 fill run; same plan files; variation.py check OK). B c78 BLOCKED by VIDEO_RULES 8 (6 breeds shared with c69); not scheduled."
   }
  ]
 }

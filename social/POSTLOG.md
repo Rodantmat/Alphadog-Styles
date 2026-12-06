@@ -677,3 +677,12 @@
 - Missed: none. Forced: none. Deleted: none.
 - Gap (open, not due): no Post B scheduled for Dec 9, 10 or 11 PT on any app (see GENLOG WARNING).
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-06T20:24Z Sun Dec 6 12:24 PT Post fill run (scheduled task)
+- Buffer runs: list acct1 47696243484 / acct2 47696245843 (posts, 100 items each); re-list after adds acct1 47697009090 (IG+TikTok) and acct2 47697011404 (FB+Pinterest). All past-due items `sent`; 0 failed, 0 missed; nothing forced, deleted or edited.
+- ADDED on all 4 apps: Post A d4e_golden_retriever_line_art (Dec 12 18:00Z) and Post A d5f_breed_compilation (Dec 13 18:00Z). Plans social/plan_20261206_d4e_d5f_ig_tt.json and social/plan_20261206_d4e_d5f_fbpin.json (commit f05a91c, runs 47696692501 / 47696694940, all RESULT scheduled). Re-list confirms 10 scheduled per channel (Dec 7 04:00Z to Dec 13 18:00Z): channels now FULL.
+- Checks before adding: variation.py check OK for d4e and d5f; music mx808 and mx496 not used before (pick_music log). Post A stays Dec 7 to Dec 13 covered.
+- BLOCKED (not scheduled, VIDEO_RULES 8: no breed twice inside 7 posts), built B reels: c74 (Dec 9 PT, due Dec 10 04:00Z) shares 5 breeds with c68 three posts back (Boxer, Cane Corso, French Bulldog, German Shorthaired Pointer, Golden Retriever); c75 (Dec 10 PT) shares 6 breeds with c69 and Boston Terrier with c70; c76 (Dec 11 PT) shares 6 breeds with c70; c77 (Dec 12 PT) shares breeds with c68 and c70; c78 (Dec 13 PT) shares 6 breeds with c69. Root cause: the Post B breed pool is too small for a 7-post window. Generator must rebuild these with a clean breed window (not reschedule them as they are).
+- OPEN, already scheduled: c70 (Dec 9 04:00Z) shares Boston Terrier, Doberman and Siberian Husky with c68 (Dec 7). Left in place; owner decision still pending.
+- ALERT: no Post B is scheduled after Dec 9 04:00Z (Dec 8 PT). Dec 9, 10, 11, 12 and 13 PT have Post A only (1 of 2 posts per day). Built B stock is blocked, so the B lead is 0 days. Tomorrow (Dec 7) has A and B scheduled, so no tomorrow alert.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: 2 Post A added, 5 Post B blocked (rule 8), ALERT on Post B gap.
