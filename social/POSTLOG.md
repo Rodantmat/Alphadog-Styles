@@ -658,3 +658,12 @@
 - SKIPPED (rule 8, VIDEO_RULES 8: no breed twice inside 7 posts; script exit = do not post): B c71 (Dec 9 PT, due Dec 10 04:00Z) shares 5 breeds with c69 two posts back; B c72 (Dec 10 PT) shares Australian Shepherd, Boston Terrier, Rottweiler, Shiba Inu with c70; B c73 (Dec 11 PT) shares Golden Retriever, French Bulldog, Border Collie with c71. Also merch sprite 102046 recurs in c69, c70, c71 and c72. NOT silently dropped: the generator must rebuild these with a rule-8-clean breed window. postb_variety.py cannot read C2 reels (it reads only social/postb plans), so the check was run from out/postc/*/meta.json.
 - ALERT: no Post B is scheduled after Dec 9 04:00Z (Dec 8 20:00 PT, c70). Dec 9, 10 and 11 PT have Post A only, which breaks the 2-posts-per-day rule. Built stock ends at A Dec 11 and B c73 (blocked). Lead target of 7 days is NOT met. Tomorrow (Dec 6) has A and B scheduled, so no tomorrow alert.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: 2 Post A added, 3 Post B blocked (rule 8), ALERT on Post B gap.
+
+## 2026-12-06T04:54Z Sat Dec 5 20:34 PT Post checker
+- Buffer runs: acct1 47609062885 (IG+TikTok) and acct2 47609061395 (FB+Pinterest) (unsorted 'posts' listing, 100 items each, 0 failed/error). Sorted 'recent' runs 47610151730 (acct1) and 47610153417 (acct2) confirm the newest 100: all past-due items are `sent`.
+- Post A Sat Dec 5 (18:00Z) and Post B Dec 5 (2026-12-06T04:00Z): sent on IG, TikTok, FB, Pinterest.
+- Post A Sun Dec 6 (2026-12-06T18:00Z): scheduled on IG, TikTok, FB, Pinterest (not due yet).
+- Scheduled per channel: 9 (Dec 6 18:00Z to Dec 11 17:00Z). Gap: no Post B after Dec 9 04:00Z (Dec 10 04:00Z onward) on any app, see GENLOG ALERT.
+- Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
+- Helper change: social/buffer.py gained read-only command 'recent' (no effect on other commands).
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
