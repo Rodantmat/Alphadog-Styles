@@ -678,6 +678,19 @@
     "note": "replaces c78 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic"
    },
    "status": "A scheduled (unchanged). B c83 built 2026-12-06 generator run, needs scheduling (replaces c78)"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Mon",
+   "A": {
+    "video": "social/videos/laugh01_chihuahua_cafe.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Hip-hop & Trap",
+    "music": "mx149",
+    "note": "laugh4 new joke 'What does a Chihuahua order at the cafe? / Everything, tiny size.' (JOKES.md #60), laugh track 429, bg pg_shanghai_riverside_2 (real city skyline), Chihuahua merch tee white big face / hoodie black back / tank heather big face / wtank mint big face / foam cap pink trim, looped 12.0 s, caption social/videos/laugh01_chihuahua_cafe.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK"
+   },
+   "B": {},
+   "status": "A laugh01_chihuahua_cafe built 2026-12-06 generator run, needs scheduling; B c84 pending"
   }
  ]
 }
