@@ -278,3 +278,5 @@
 2026-12-07T17:45Z checker finish (Mon Dec 7 09:34 PT run): OK. Nothing missed, forced or deleted. Buffer 'recent' runs 47880701598 (acct1 IG+TikTok, job 146844327869) and 47880706003 (acct2 FB+Pinterest, job 146844337130) completed success, 100 items each read, 0 failed/error.
 2026-12-07T17:45Z WARNING (not yet due, unchanged): no Post B scheduled for Dec 9 PT onward (first gap due 2026-12-10T04:00Z). Scheduled per channel: 8 (Dec 8 04:00Z to Dec 13 18:00Z). Generator/auto-scheduler must add Post B before Dec 10 04:00Z.
 2026-12-07T18:35Z checker run started (Mon Dec 7 10:34 PT slot check; add_repo tool absent, existing clone on main fast-forwarded)
+2026-12-07T18:42Z checker finish (Mon Dec 7 10:34 PT run): OK. Nothing missed, forced or deleted. Buffer 'recent' runs 47893133343 (acct1) and 47893147662 (acct2) success, 0 POSTERROR. Post A Mon Dec 7 all 4 apps sent.
+2026-12-07T18:42Z WARNING (not yet due, unchanged): no Post B scheduled for Dec 9 PT onward (first gap due 2026-12-10T04:00Z). Scheduled per channel: 8. Auto-scheduler must add Post B before Dec 10 04:00Z.

@@ -697,3 +697,10 @@
 - Scheduled per channel: 8 (Dec 8 04:00Z to Dec 13 18:00Z).
 - Gap (open, not due): no Post B for Dec 9 PT onward (first due 2026-12-10T04:00Z) on any app; see GENLOG WARNING.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-07T18:42Z checker (Mon Dec 7 10:34 PT slot check)
+- Checked: Buffer 'posts' + 'recent' runs for acct1 (IG+TikTok) and acct2 (FB+Pinterest), runs 47892514058/47892528728 (posts) and 47893133343/47893147662 (recent), all success; no POSTERROR entries.
+- Slot checked: Post A Mon Dec 7 9:00 PT (due 17:00Z): IG sent, TikTok sent, FB sent, Pinterest sent. Post B Sun Dec 6 20:00 PT (due 04:00Z Dec 7): all 4 sent.
+- Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
+- Scheduled per channel: 8 (Dec 8 04:00Z to Dec 13 18:00Z). Gap (open, not due): no Post B for Dec 9 PT onward (first due 2026-12-10T04:00Z) on any app; see GENLOG WARNING.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
