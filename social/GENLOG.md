@@ -280,3 +280,4 @@
 2026-12-07T18:35Z checker run started (Mon Dec 7 10:34 PT slot check; add_repo tool absent, existing clone on main fast-forwarded)
 2026-12-07T18:42Z checker finish (Mon Dec 7 10:34 PT run): OK. Nothing missed, forced or deleted. Buffer 'recent' runs 47893133343 (acct1) and 47893147662 (acct2) success, 0 POSTERROR. Post A Mon Dec 7 all 4 apps sent.
 2026-12-07T18:42Z WARNING (not yet due, unchanged): no Post B scheduled for Dec 9 PT onward (first gap due 2026-12-10T04:00Z). Scheduled per channel: 8. Auto-scheduler must add Post B before Dec 10 04:00Z.
+2026-12-07T22:48Z generator run started (add_repo tool absent; existing clone on main used)
