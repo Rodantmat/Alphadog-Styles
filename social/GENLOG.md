@@ -275,3 +275,5 @@
 2026-12-07T04:38Z checker run started
 2026-12-07T04:38Z checker run OK (Dec 6 20:00 PT): nothing missed, no forced posts; Post B Dec 9-13 still unscheduled (see POSTLOG).
 2026-12-07T17:35Z checker run started (Sun... Mon Dec 7 09:34 PT slot check: Post A Mon Dec 7 due 17:00Z; add_repo tool absent, existing clone fast-forwarded to origin/main)
+2026-12-07T17:45Z checker finish (Mon Dec 7 09:34 PT run): OK. Nothing missed, forced or deleted. Buffer 'recent' runs 47880701598 (acct1 IG+TikTok, job 146844327869) and 47880706003 (acct2 FB+Pinterest, job 146844337130) completed success, 100 items each read, 0 failed/error.
+2026-12-07T17:45Z WARNING (not yet due, unchanged): no Post B scheduled for Dec 9 PT onward (first gap due 2026-12-10T04:00Z). Scheduled per channel: 8 (Dec 8 04:00Z to Dec 13 18:00Z). Generator/auto-scheduler must add Post B before Dec 10 04:00Z.

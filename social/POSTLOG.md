@@ -687,3 +687,13 @@
 - ALERT: no Post B is scheduled after Dec 9 04:00Z (Dec 8 PT). Dec 9, 10, 11, 12 and 13 PT have Post A only (1 of 2 posts per day). Built B stock is blocked, so the B lead is 0 days. Tomorrow (Dec 7) has A and B scheduled, so no tomorrow alert.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: 2 Post A added, 5 Post B blocked (rule 8), ALERT on Post B gap.
 2026-12-07T04:38Z checker: Dec 6 20:00 PT run (Post B slot) — listed account 1 (run 47750423289) and account 2 (run 47750420448). Result: OK, nothing overdue or failed; Post A Dec 6 (18:00Z) and Post B Dec 6 (Dec 7 04:00Z) sent on all 4 apps (IG, TikTok, FB, Pinterest). 18 scheduled per account (9 per channel, Dec 7 to Dec 13). No forced posts. Note: no Post B is scheduled for Dec 9-13 (blocked by rule 8, see POSTLOG) — generator must fix.
+
+## 2026-12-07T17:45Z Mon Dec 7 10:00 PT Post checker (Post A slot 09:00 PT = 17:00Z, checked ~35 min after)
+- Buffer runs: 'recent' acct1 47880701598 (IG+TikTok, 100 items), acct2 47880706003 (FB+Pinterest, 100 items). All success.
+- Post A Mon Dec 7 (2026-12-07T17:00Z): sent on IG, TikTok, FB, Pinterest (German Shepherd).
+- Post B Sun Dec 6 (2026-12-07T04:00Z): sent on IG, TikTok, FB, Pinterest (French Bulldog).
+- Post A Sun Dec 6 and Post B Sat Dec 5 (earlier): sent, unchanged.
+- Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
+- Scheduled per channel: 8 (Dec 8 04:00Z to Dec 13 18:00Z).
+- Gap (open, not due): no Post B for Dec 9 PT onward (first due 2026-12-10T04:00Z) on any app; see GENLOG WARNING.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
