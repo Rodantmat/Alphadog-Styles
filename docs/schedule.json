@@ -593,7 +593,8 @@
     "slot": "20:00 PT",
     "theme": "Electronic & House",
     "music": "mx775",
-    "note": "replaces c74 (rule 8 breed window); French Bulldog lead, built with b_excl.py (window c69,c70; same-day A d1f + next A husky colours/breeds excluded); 6 fps sheet reviewed"
+    "note": "replaces c74 (rule 8 breed window); French Bulldog lead, built with b_excl.py (window c69,c70; same-day A d1f + next A husky colours/breeds excluded); 6 fps sheet reviewed",
+    "buffer": "NOT SCHEDULED 2026-12-07: postb_variety rule 8 (no breed twice inside 7 posts): shares 5 breeds with c68 (3 posts back). Generator must rebuild with a clean breed window."
    },
    "status": "A scheduled (unchanged). B c79 built 2026-12-06 generator run, needs scheduling (replaces c74)"
   },
@@ -614,7 +615,8 @@
     "slot": "20:00 PT",
     "theme": "Chill & Lo-fi",
     "music": "mx480",
-    "note": "replaces c75 (rule 8 breed window); Cavalier lead; window c70,c79; A husky colours excluded; next-morning A breeds relaxed (strict pool empty, shares Dachshund/Corgi/Labrador with Dec 11 A d2e); V14 minor Ash twice; sheet reviewed"
+    "note": "replaces c75 (rule 8 breed window); Cavalier lead; window c70,c79; A husky colours excluded; next-morning A breeds relaxed (strict pool empty, shares Dachshund/Corgi/Labrador with Dec 11 A d2e); V14 minor Ash twice; sheet reviewed",
+    "buffer": "NOT SCHEDULED 2026-12-07: postb_variety rule 8 (no breed twice inside 7 posts): shares 7 breeds with c69 (3 posts back). Generator must rebuild with a clean breed window."
    },
    "status": "A scheduled (unchanged). B c80 built 2026-12-06 generator run, needs scheduling (replaces c75)"
   },
@@ -635,7 +637,8 @@
     "slot": "20:00 PT",
     "theme": "Feel-good",
     "music": "cc57575",
-    "note": "replaces c76 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic"
+    "note": "replaces c76 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic",
+    "buffer": "NOT SCHEDULED 2026-12-07: postb_variety rule 8 (no breed twice inside 7 posts): shares 7 breeds with c70 (3 posts back). Generator must rebuild with a clean breed window."
    },
    "status": "A scheduled (unchanged). B c81 built 2026-12-06 generator run, needs scheduling (replaces c76)"
   },
@@ -655,7 +658,8 @@
     "slot": "20:00 PT",
     "theme": "Electronic & House",
     "music": "mx110",
-    "note": "replaces c77 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic"
+    "note": "replaces c77 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic",
+    "buffer": "NOT SCHEDULED 2026-12-07: postb_variety rule 8 (no breed twice inside 7 posts): shares 7 breeds with c79 and 5 with c68 (3-6 posts back). Generator must rebuild with a clean breed window."
    },
    "status": "A scheduled (unchanged). B c82 built 2026-12-06 generator run, needs scheduling (replaces c77)"
   },
@@ -675,7 +679,8 @@
     "slot": "20:00 PT",
     "theme": "Feel-good",
     "music": "cc51643",
-    "note": "replaces c78 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic"
+    "note": "replaces c78 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic",
+    "buffer": "NOT SCHEDULED 2026-12-07: postb_variety rule 8 (no breed twice inside 7 posts): shares 7 breeds with c80 (3 posts back) and 6 with c69. Generator must rebuild with a clean breed window."
    },
    "status": "A scheduled (unchanged). B c83 built 2026-12-06 generator run, needs scheduling (replaces c78)"
   },
@@ -687,7 +692,8 @@
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Hip-hop & Trap",
     "music": "mx149",
-    "note": "laugh4 new joke 'What does a Chihuahua order at the cafe? / Everything, tiny size.' (JOKES.md #60), laugh track 429, bg pg_shanghai_riverside_2 (real city skyline), Chihuahua merch tee white big face / hoodie black back / tank heather big face / wtank mint big face / foam cap pink trim, looped 12.0 s, caption social/videos/laugh01_chihuahua_cafe.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK"
+    "note": "laugh4 new joke 'What does a Chihuahua order at the cafe? / Everything, tiny size.' (JOKES.md #60), laugh track 429, bg pg_shanghai_riverside_2 (real city skyline), Chihuahua merch tee white big face / hoodie black back / tank heather big face / wtank mint big face / foam cap pink trim, looped 12.0 s, caption social/videos/laugh01_chihuahua_cafe.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK",
+    "buffer": "SCHEDULED 2026-12-07 on all 4 apps (Dec 14 17:00Z), plan social/plan_20261207_laugh01_chihuahua_ig_tt.json + _fbpin.json; variation.py check OK; music mx149 unused before, theme differs from Dec 13"
    },
    "B": {
     "id": "c84",
@@ -695,7 +701,8 @@
     "slot": "20:00 PT",
     "theme": "Electronic & House",
     "music": "mx772",
-    "note": "Rottweiler lead; built with b_excl.py strict (window c82,c83; same-day A chihuahua excluded; same-day A colours excluded); first build (seed 701) rejected: Poodle design cut off at frame edge in hook shot; V14 minor: Navy+Heather Navy and two dark greys inside reel, small hoodie emblem in hook frame"
+    "note": "Rottweiler lead; built with b_excl.py strict (window c82,c83; same-day A chihuahua excluded; same-day A colours excluded); first build (seed 701) rejected: Poodle design cut off at frame edge in hook shot; V14 minor: Navy+Heather Navy and two dark greys inside reel, small hoodie emblem in hook frame",
+    "buffer": "NOT SCHEDULED 2026-12-07: postb_variety rule 8 (no breed twice inside 7 posts): shares 7 breeds with c81 (3 posts back) and 6 with c70. Generator must rebuild with a clean breed window."
    },
    "status": "A laugh01_chihuahua_cafe + B c84 built 2026-12-06 generator run, need scheduling"
   }

@@ -37,7 +37,7 @@ def main(order):
         r=pair(S[order[i-1]],S[order[i]])
         print(order[i-1],"->",order[i],"FAIL: "+"; ".join(r) if r else "ok"); fail+=bool(r)
     for i,k in enumerate(order):
-        for j in range(max(0,i-(2 if re.match(r"c\d+$",k) else 6)),i):
+        for j in range(max(0,i-6),i):  # owner rule 8: no breed twice inside 7 posts (C2 reels too; the old 2-post window let 3-apart repeats through)
             sh=S[k]["br"]&S[order[j]]["br"]
             if sh and i-j>1: print(" window:",order[j],k,"breeds repeat within 7 posts:",",".join(sorted(sh))); fail+=1
     sys.exit(1 if fail else 0)

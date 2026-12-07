@@ -704,3 +704,13 @@
 - Missed: none. Forced: none. Deleted: none. Future scheduled items untouched.
 - Scheduled per channel: 8 (Dec 8 04:00Z to Dec 13 18:00Z). Gap (open, not due): no Post B for Dec 9 PT onward (first due 2026-12-10T04:00Z) on any app; see GENLOG WARNING.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-07T20:31Z Mon Dec 7 Buffer fill run (scheduled task, date-order walk from Dec 8)
+- Verify: Buffer 'recent' runs 47909151866 (acct2 FB+Pinterest) and 47909148511 (acct1 IG+TikTok), success, 100 items each. Every item due up to Dec 7 17:00Z is `sent` on all 4 apps; 0 failed, 0 missed; nothing forced, deleted or edited.
+- ADDED on all 4 apps: Post A laugh01_chihuahua_cafe (Dec 14 17:00Z, laugh4 joke "What does a Chihuahua order at the cafe?", mx149 Hip-hop & Trap, unused elsewhere). variation.py check OK. Plans social/plan_20261207_laugh01_chihuahua_ig_tt.json and social/plan_20261207_laugh01_chihuahua_fbpin.json (runs 47910297418 / 47910302480, all RESULT scheduled).
+- Re-list confirms 9 scheduled per channel (Dec 8 04:00Z to Dec 14 17:00Z), runs 47911261290 (acct1) and 47911265725 (acct2), 0 errors. One slot left per channel.
+- BLOCKED, not scheduled (rule 8: no breed twice inside 7 posts): B c79 (Dec 9 PT) shares 5 breeds with c68; c80 (Dec 10) 7 with c69; c81 (Dec 11) 7 with c70; c82 (Dec 12) 7 with c79; c83 (Dec 13) 7 with c80; c84 (Dec 14) 7 with c81. Generator relaxed same-day Post A breed overlaps in c80-c83 (generator note 2026-12-06).
+- FIXED AT SOURCE: scripts/video/postb_variety.py checked C2 reels against only the previous 2 posts. C2 now gets the 7-post window (rule 8). Rerun flags all six blocks above. Pre-existing c68/c70 overlap (Boston Terrier, Doberman, Siberian Husky) is already scheduled and left in place; owner decision still pending.
+- ALERT: no Post B is scheduled after Dec 8 PT (c70, Dec 9 04:00Z) on any app. Dec 9 to 14 PT have Post A only. Generator must rebuild c79-c84 with clean breed windows. Tomorrow (Dec 8) has A d3e and B c70 scheduled, so no tomorrow alert.
+- Look-alike check: no b01-b14 or m41-m53 reels in the schedule window; none scheduled.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; Post B gap ALERT.
