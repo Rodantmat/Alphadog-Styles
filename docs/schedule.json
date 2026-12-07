@@ -689,8 +689,15 @@
     "music": "mx149",
     "note": "laugh4 new joke 'What does a Chihuahua order at the cafe? / Everything, tiny size.' (JOKES.md #60), laugh track 429, bg pg_shanghai_riverside_2 (real city skyline), Chihuahua merch tee white big face / hoodie black back / tank heather big face / wtank mint big face / foam cap pink trim, looped 12.0 s, caption social/videos/laugh01_chihuahua_cafe.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK"
    },
-   "B": {},
-   "status": "A laugh01_chihuahua_cafe built 2026-12-06 generator run, needs scheduling; B c84 pending"
+   "B": {
+    "id": "c84",
+    "reel": "out/postc/c84/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx772",
+    "note": "Rottweiler lead; built with b_excl.py strict (window c82,c83; same-day A chihuahua excluded; same-day A colours excluded); first build (seed 701) rejected: Poodle design cut off at frame edge in hook shot; V14 minor: Navy+Heather Navy and two dark greys inside reel, small hoodie emblem in hook frame"
+   },
+   "status": "A laugh01_chihuahua_cafe + B c84 built 2026-12-06 generator run, need scheduling"
   }
  ]
 }

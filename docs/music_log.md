@@ -150,3 +150,4 @@
 - 2026-12-12 Post B c82: mx110.mp3 "Departure" - Alejandro Magaña (A. M.) [Electronic & House, style postB]
 - 2026-12-13 Post B c83: cc51643.mp3 "The Beautiful Rain" - Kimy from Black Art [Feel-good, style postB]
 - 2026-12-14 Post A laugh01_chihuahua_cafe: mx149.mp3 "Trip Hop Vibes" - Alejandro Magaña (A. M.) [Hip-hop & Trap, style laugh4]
+- 2026-12-14 Post B c84: mx772.mp3 "Macario" - Mauro Urbina [Electronic & House, style postB]
