@@ -722,3 +722,11 @@
 - Missed: none. Forced: none. Deleted: none.
 - Standing gap (not yet due): no Post B for Dec 9 PT (Dec 10 04:00Z) on any app.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-08T17:38Z Tue Dec 8 09:00 PT checker run (Post A slot check)
+- Checked: Buffer list runs 48120163312 (acct2 FB+Pinterest) and 48120168092 (acct1 IG+TikTok), both success, every item read.
+- Dec 8 Post A (Dec 8 17:00Z, "Which one is yours? Dog line art hoodies, tees and...") sent on IG, TikTok, FB, Pinterest.
+- Dec 7 Post B (Dec 8 04:00Z, Beagle) sent on IG, TikTok, FB, Pinterest.
+- Missed: none. Forced: none. Deleted: none. Plans created: none.
+- Standing gap (not yet due): no Post B for Dec 9 PT (due Dec 10 04:00Z) on any app; no entry for Dec 11 04:00Z either. Scheduled per channel: 7 (Dec 9 04:00Z to Dec 14 18:00Z). Auto-scheduler must add before Dec 10 04:00Z.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
