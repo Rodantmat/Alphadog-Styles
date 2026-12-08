@@ -288,3 +288,4 @@
 2026-12-08T04:39Z WARNING (not yet due, unchanged): no Post B scheduled for Dec 9 PT (due Dec 10 04:00Z) on any app. Scheduled per channel: 8 (Dec 8 17:00Z to Dec 14 17:00Z). Auto-scheduler/generator must add it before Dec 10 04:00Z.
 2026-12-08T17:35Z checker run started (Tue Dec 8 9:00 PT Post A check; add_repo tool absent, existing clone on main pulled)
 2026-12-08T17:38Z checker finish (Tue Dec 8 09:00 PT, Post A check): OK. Buffer list runs 48120163312 and 48120168092 success. Nothing missed, forced or deleted. Dec 8 Post A sent on all 4 apps; Dec 7 Post B (04:00Z) sent on all 4 apps. WARNING (not yet due): no Post B for Dec 9 PT (due Dec 10 04:00Z) scheduled on any app; 7 scheduled per channel.
+2026-12-08T18:35:02Z checker run started (Tue Dec 8 10:34 PT slot check; Post A Dec 8 due 17:00Z; add_repo tool absent, existing clone on main pulled)
