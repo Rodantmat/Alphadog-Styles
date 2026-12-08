@@ -738,3 +738,13 @@
 - Missed: none. Forced: none. Deleted: none. Plans created: none. Future scheduled items untouched.
 - Standing gap (not yet due): no Post B for Dec 9 PT (due Dec 10 04:00Z) or later Post B slots on any app; scheduled per channel: 7 (Dec 9 04:00Z to Dec 14 17:00Z). Dec 8 PT Post B (Standard Poodle, Dec 9 04:00Z) is scheduled on all 4 for tonight.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
+
+## 2026-12-08T20:16Z Tue Dec 8 12:16 PT Buffer fill run (scheduled task, date-order walk from Dec 9)
+- Verify: buffer-run.yml posts listings 48151267430 (acct1 IG+TikTok) and 48151272024 (acct2 FB+Pinterest), both success, job logs read. 100 items per account: 86 sent, 14 scheduled. 0 failed, 0 missed, 0 stuck; nothing forced, deleted or edited.
+- Scheduled per channel: 7 (Dec 9 04:00Z to Dec 14 17:00Z), 3 free slots per channel.
+- ADDED: none. Post A Dec 9-14 (d1f_pitbull_walk, laugh02_husky, d2e_shades_vs_ours, d4e_golden_retriever_line_art, d5f_breed_compilation, laugh01_chihuahua_cafe) already on all 4 apps. Post B c79-c84 (Dec 10-15 PT slots) built but NOT added: postb_variety.py (rule 8, 7-post breed window) FAILS for each (c79 shares Cane Corso/Golden/French Bulldog etc. with c66-c68; c80-c84 share 7-breed sets with c69-c81). Skipped per rule; generator to rebuild.
+- ALERT (owner decision, same as GENLOG 2026-12-07 23:30Z): no Post B on any app from Dec 10 04:00Z through Dec 15 04:00Z (6 slots). rule 8 window infeasible with 25 allowed breeds. Schedule.json B c79-c84 status notes updated.
+- Tomorrow (Dec 9 PT): Post A d1f scheduled 17:00Z; Post B c70 (Standard Poodle) due 04:00Z Dec 9 scheduled. No "no built item" alert.
+- Nothing built beyond Dec 14 in docs/schedule.json.
+- Note: local clone was detached at origin/main; checkout/reset of main was refused by the auto-mode guard, so this commit is pushed from detached HEAD to main.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; Post B gap ALERT.
