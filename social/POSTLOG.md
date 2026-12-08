@@ -714,3 +714,11 @@
 - ALERT: no Post B is scheduled after Dec 8 PT (c70, Dec 9 04:00Z) on any app. Dec 9 to 14 PT have Post A only. Generator must rebuild c79-c84 with clean breed windows. Tomorrow (Dec 8) has A d3e and B c70 scheduled, so no tomorrow alert.
 - Look-alike check: no b01-b14 or m41-m53 reels in the schedule window; none scheduled.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; Post B gap ALERT.
+
+## 2026-12-08T04:39Z Mon Dec 7 20:34 PT checker run (Post B slot check)
+- Checked: Buffer list runs 47987756069 (acct1 IG+TikTok) and 47987758555 (acct2 FB+Pinterest), success, every item read.
+- Dec 7 Post A (Dec 7 17:00Z, laugh01_gsd_poker) sent on IG, TikTok, FB, Pinterest.
+- Dec 7 Post B (c69, Dec 8 04:00Z, Beagle reel per plan_20261203_b66_b69_*) sent on IG, TikTok, FB, Pinterest.
+- Missed: none. Forced: none. Deleted: none.
+- Standing gap (not yet due): no Post B for Dec 9 PT (Dec 10 04:00Z) on any app.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
