@@ -705,6 +705,25 @@
     "buffer": "NOT SCHEDULED: rule 8 breed window (postb_variety.py re-run 2026-12-08, FAIL)"
    },
    "status": "A laugh01_chihuahua_cafe + B c84 built 2026-12-06 generator run, need scheduling | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tue",
+   "A": {
+    "video": "social/videos/d6f_neon_pug.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Electronic & House",
+    "music": "mx137"
+   },
+   "B": {
+    "id": "c85",
+    "reel": "out/postc/c85/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Chill & Lo-fi",
+    "music": "mx571",
+    "note": "Boxer lead; built 2026-12-08 with b_excl.py --no-a-breeds (window c83,c84; same-day A cap Light Blue/Dad Hat/bg excluded); passes pair checks and 2+2 window; 7-post rule 8 flags c82 (distance 3), unavoidable"
+   },
+   "status": "built, needs scheduling (A d6f_neon_pug: neon pug, light blue dad cap 3DB, pt_mossy_brick_0, mx137, looped 9.5 s; B c85)"
   }
  ]
 }

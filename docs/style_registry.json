@@ -796,5 +796,22 @@
   "neon_color": "",
   "name": "laugh01_chihuahua_cafe",
   "type": "laugh4"
+ },
+ {
+  "date": "2026-12-15",
+  "model": "d6",
+  "breeds": [
+   "pug"
+  ],
+  "merch": [
+   "cap_dad/pug/3DB"
+  ],
+  "bg_ids": [],
+  "music": "mx137",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "magenta art + yellow text on real mossy brick wall",
+  "name": "d6f_neon_pug",
+  "type": "d6"
  }
 ]
