@@ -748,3 +748,11 @@
 - Nothing built beyond Dec 14 in docs/schedule.json.
 - Note: local clone was detached at origin/main; checkout/reset of main was refused by the auto-mode guard, so this commit is pushed from detached HEAD to main.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; Post B gap ALERT.
+
+## 2026-12-09T04:39Z Tue Dec 8 20:34 PT checker run (Post B slot check)
+- Checked: Buffer posts runs 48229670027 (acct1 IG+TikTok) and 48229677507 (acct2 FB+Pinterest), both success, job logs 148050030796 and 148050055897 read. 100 items per account: 88 sent, 12 scheduled, 0 failed/error/stuck.
+- Dec 8 Post B (Standard Poodle, Dec 9 04:00Z) sent on IG, TikTok, FB, Pinterest.
+- Dec 8 Post A (Dec 8 17:00Z, "Which one is yours?") sent on IG, TikTok, FB, Pinterest.
+- Missed: none. Forced: none. Deleted: none. Plans created: none. Future scheduled items untouched.
+- Standing gap (not yet due): no Post B for Dec 9 PT (due Dec 10 04:00Z) on any app; scheduled per channel: 6 (Dec 9 17:00Z to Dec 14 17:00Z). Auto-scheduler/generator must add Post B before Dec 10 04:00Z.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK.
