@@ -772,3 +772,13 @@
 - Missed: none. Forced: none. Deleted: none. Plans created: none. Future scheduled items untouched.
 - Standing gap (not yet due): no Post B for Dec 9 PT (due Dec 10 04:00Z) on any app; earliest scheduled is Dec 10 17:00Z. Owner decision on rule 8 / 2+2 window still open; must be resolved before Dec 10 04:00Z.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK (Post A); Post B gap flagged.
+
+## 2026-12-09T20:30Z Wed Dec 9 12:30 PT Buffer fill run (scheduled task, date-order walk from Dec 10)
+- Verify: buffer-run.yml posts listings 48395093639 (acct1 IG+TikTok) and 48395112181 (acct2 FB+Pinterest), both success, job logs 148629219124 / 148629273899 read. Per account 90 sent, 10 scheduled, 0 failed/error/stuck. Every item due up to Dec 9 17:00Z is `sent` on all 4 apps (Dec 9 Post B Standard Poodle 04:00Z and Dec 9 Post A Pit Bull 17:00Z). Missed: none. Forced: none. Deleted: none.
+- ADDED on all 4 apps: Post A d6f_neon_pug (Dec 15 17:00Z, neon pug, mx137 Electronic & House, Pinterest keyword title + breed deep link with UTM). variation.py check OK (registry entry d6f_neon_pug). Plans social/plan_20261209_d6f_neon_pug_ig_tt.json and social/plan_20261209_d6f_neon_pug_fbpin.json, committed deeec50 and pushed to main; runs 48396285085 (acct1) and 48396304993 (acct2), all RESULT scheduled.
+- Re-list confirms (runs 48397112255 acct1, 48397132079 acct2, both success): 12 scheduled per account = 6 per channel (Dec 10 to Dec 15 Post A), 88 sent in the 100-item window. Nothing else edited.
+- BLOCKED, not scheduled (rule 8, postb_variety.py 7-post breed window; consecutive pairs pass): B c79 (Dec 9 PT), c80 (Dec 10), c81 (Dec 11), c82 (Dec 12), c83 (Dec 13), c84 (Dec 14), c85 (Dec 15). Window breaks, e.g. c79-c82 share 7 breeds, c80-c83 share 7, c82-c85 share 7. Same owner decision as RULES_LEDGER 2026-12-08 (2+2 window vs ~25 allowed breeds).
+- ALERT (owner decision, still open, due before Dec 10 04:00Z): no Post B on any app from Dec 9 PT (due Dec 10 04:00Z) through Dec 15 PT. Tomorrow (Dec 10 PT) has Post A laugh02_husky scheduled and Post B c80 built but blocked.
+- Look-alikes: none in the window (no b01-b14 or m41-m53 scheduled or proposed).
+- Fixed at source: nothing this run (no code defect found; the blocker is the owner's rule decision, not a bug).
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; Post B gap ALERT.
