@@ -297,3 +297,4 @@
 2026-12-09T04:39Z WARNING (not yet due, unchanged): still no Post B scheduled for Dec 9 PT (due 2026-12-10T04:00Z) on any app; 6 scheduled per channel (Dec 9 17:00Z to Dec 14 17:00Z). Owner decision on rule 8 / 2+2 window still open (see GENLOG 2026-12-09T00:03Z). Must be resolved before Dec 10 04:00Z.
 2026-12-09T17:36Z checker run started
 2026-12-09T17:41Z checker finish (Wed Dec 9 09:37 PT, Post A check): OK. Buffer runs 48363749465 (acct1) and 48363744680 (acct2) success. Dec 9 Post A sent on all 4 apps. Nothing missed, forced or deleted. WARNING: no Post B scheduled for Dec 9 PT (due Dec 10 04:00Z) on any app; owner decision still open.
+2026-12-09T18:35Z checker run started (Wed Dec 9 10:34 PT slot check; add_repo tool absent, existing clone on main pulled)
