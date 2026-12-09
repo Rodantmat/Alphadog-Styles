@@ -764,3 +764,11 @@
 - Missed: none. Forced: none. Deleted: none. Plans created: none. Future scheduled items untouched.
 - Standing gap (not yet due): still no Post B for Dec 9 PT (due Dec 10 04:00Z) on any app; scheduled per channel: 10 (Dec 10 17:00Z to Dec 14 17:00Z). Owner decision (2+2 window) still open; must be resolved before Dec 10 04:00Z.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK (Post A); Post B Dec 9 gap flagged.
+
+## Checker 2026-12-09T18:42Z (Wed Dec 9 10:34 PT slot check, Post A)
+- Buffer posts runs: acct1 48375726289 (IG+TikTok, job 148559785360) and acct2 48375730115 (FB+Pinterest, job 148559801602), both success. Per account: 90 sent, 10 scheduled, 0 failed/error/stuck.
+- Dec 9 Post A (Dec 9 17:00Z, "Pit Bull lovers") sent on IG, TikTok, FB, Pinterest.
+- Dec 9 Post B (Dec 9 04:00Z, "Standard Poodle") sent on all 4 apps.
+- Missed: none. Forced: none. Deleted: none. Plans created: none. Future scheduled items untouched.
+- Standing gap (not yet due): no Post B for Dec 9 PT (due Dec 10 04:00Z) on any app; earliest scheduled is Dec 10 17:00Z. Owner decision on rule 8 / 2+2 window still open; must be resolved before Dec 10 04:00Z.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: OK (Post A); Post B gap flagged.
