@@ -803,3 +803,10 @@
 - OPEN (minor, not blocking): d5f (Dec 13 A) end card shows beagle and shiba, same days as B c83 (Beagle lead) and c81 (Shiba lead). Flagged for the generator; no rule-8 window breach.
 - Look-alikes: none scheduled (no b01-b14 or m41-m53).
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; capacity full, lead WARNING.
+
+## 2026-12-10T06:01Z Thu Dec 10 21:59 PT urgent-fire check (manual fire payload, owner-delegated)
+- Payload said c79 was due in ~35 min and c80-c85 were unscheduled. Checked live: c79 (Dec 10 04:00Z, forced to 04:44Z) already sent on all 4 apps; c80-c83 already scheduled on all 4 (run 48482785690 / 48482782922 on d89518d1). Nothing to force or re-schedule.
+- postb_variety.py on c79-c85: exit 0 (2+2 window, pairs ok).
+- Fresh listing (runs 48483718384 acct1, 48483721025 acct2, both success): 20 scheduled per account = 10 per channel (FULL), 80 sent in window, 0 failed.
+- Still NOT scheduled: B c84 (Dec 15 04:00Z) and c85 (Dec 16 04:00Z), blocked only by the 10-per-channel cap. Add after the next Post A/B airs.
+- Forced: none. Deleted: none. Result: OK.
