@@ -9,4 +9,4 @@ jobs:
     steps:
       - name: check
         run: |
-          curl -s https://alphadog-store.rodolfoaamattos.workers.dev/api/internal/dbcheck -H "x-admin-token: $ADM" | python3 -m json.tool
+          curl -sS -o /tmp/b.txt -w "HTTP %{http_code}\n" https://alphadog-store.rodolfoaamattos.workers.dev/api/internal/dbcheck -H "x-admin-token: $ADM"; head -c 600 /tmp/b.txt; echo
