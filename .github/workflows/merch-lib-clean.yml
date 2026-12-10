@@ -1,0 +1,26 @@
+name: merch-lib-clean
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install pillow numpy scipy opencv-python-headless -q || pip install pillow numpy scipy -q
+          sudo mkdir -p /home/claude && sudo ln -sfn "$GITHUB_WORKSPACE" /home/claude/alphadog-styles
+          git clone --depth 1 -b prod-assets https://github.com/Rodantmat/Alphadog-Styles.git /tmp/assets
+          cd /tmp/assets && cat merch_lib.zip.part_* > /tmp/merch_lib.zip
+          mkdir -p $GITHUB_WORKSPACE/out && cd $GITHUB_WORKSPACE/out && unzip -qo /tmp/merch_lib.zip
+          cd $GITHUB_WORKSPACE && python3 -u scripts/video/lib_fix.py fix 2>&1 | tail -5
+          python3 -u scripts/video/lib_fix.py audit 2>&1 | tail -8 | tee audit.txt
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out && tar -cf - merch_lib | split -b 1800m -d - /tmp/mlc.tar.part_ && ls -la /tmp/mlc.tar.part_*
+          cd ..
+          gh release delete merchlib-clean -y --cleanup-tag || true
+          gh release create merchlib-clean /tmp/mlc.tar.part_* audit.txt --title merchlib-clean --notes "Cleaned merch_lib (lib_fix fix applied, .clean_v2 marker included). Restore: cat mlc.tar.part_* | tar -x -C out/ ; then run lib_fix.py audit only."
