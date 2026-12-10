@@ -25,3 +25,7 @@ Release `merchlib-clean` (workflow merch-lib-clean) holds merch_lib with lib_fix
   mkdir -p /home/claude/alphadog-styles/out && cd /tmp && for f in $(curl -sL https://api.github.com/repos/Rodantmat/Alphadog-Styles/releases/tags/merchlib-clean | python3 -c "import sys,json;print(' '.join(a['browser_download_url'] for a in json.load(sys.stdin)['assets'] if 'part_' in a['name']))"); do curl -sLO $f; done; cat mlc.tar.part_* | tar -x -C /home/claude/alphadog-styles/out
 Then run ONLY `python3 scripts/video/lib_fix.py audit` (fast, must say fail 0). Do not run the 60-minute `fix` unless the release is missing or audit fails. Rebuild the release with workflow merch-lib-clean whenever lib_fix.py/sprite_clean.py change.
 trans2 cutouts: releases trans2, trans2b (each unzip into the repo ROOT; zips contain out/trans2/...).
+
+## Fresh-workspace dependencies (learned 2026-12-10 generator run)
+Before building: `pip install --break-system-packages cairosvg pymatting rembg librosa` (engine imports them); restore kl_engine + media_extra from prod-assets (PRODUCTION_RUNBOOK); copy the brand logo to /home/claude/passive-income/brand/alphadog_logo.png. The FIRST C2 build audits all 1,465 trans2 cutouts (~45 min) and writes a cache; later builds in the same workspace are fast, so build Post B reels in one run after the first.
+d7 ("which one is yours") has no automated builder: use the fallback in the generator prompt (least-recently-used of d1-d6).
