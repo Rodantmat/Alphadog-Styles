@@ -616,9 +616,9 @@
     "theme": "Chill & Lo-fi",
     "music": "mx480",
     "note": "replaces c75 (rule 8 breed window); Cavalier lead; window c70,c79; A husky colours excluded; next-morning A breeds relaxed (strict pool empty, shares Dachshund/Corgi/Labrador with Dec 11 A d2e); V14 minor Ash twice; sheet reviewed",
-    "buffer": "NOT SCHEDULED: rule 8 breed window (postb_variety.py re-run 2026-12-08, FAIL)"
+    "buffer": "SCHEDULED 2026-12-09 21:52 PT on all 4 apps (IG+TikTok plan social/plan_20261210_postb_c80_c83_ig_tt.json, FB+Pinterest plan social/plan_20261210_postb_c80_c83_fbpin.json; runs 48482785690/48482782922 all scheduled; re-list 48483200623/48483203126 confirms). postb_variety.py pairs ok, 2+2 window"
    },
-   "status": "A scheduled (unchanged). B c80 built 2026-12-06 generator run, needs scheduling (replaces c75) | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
+   "status": "A scheduled (unchanged). B c80 SCHEDULED on all 4 apps 2026-12-09 21:52 PT (due Dec 11 04:00Z); built 2026-12-06 (replaces c75) | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
   },
   {
    "date": "2026-12-11",
@@ -638,9 +638,9 @@
     "theme": "Feel-good",
     "music": "cc57575",
     "note": "replaces c76 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic",
-    "buffer": "NOT SCHEDULED: rule 8 breed window (postb_variety.py re-run 2026-12-08, FAIL)"
+    "buffer": "SCHEDULED 2026-12-09 21:52 PT on all 4 apps (IG+TikTok plan social/plan_20261210_postb_c80_c83_ig_tt.json, FB+Pinterest plan social/plan_20261210_postb_c80_c83_fbpin.json; runs 48482785690/48482782922 all scheduled; re-list 48483200623/48483203126 confirms). postb_variety.py pairs ok, 2+2 window"
    },
-   "status": "A scheduled (unchanged). B c81 built 2026-12-06 generator run, needs scheduling (replaces c76) | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
+   "status": "A scheduled (unchanged). B c81 SCHEDULED on all 4 apps 2026-12-09 21:52 PT (due Dec 12 04:00Z); built 2026-12-06 (replaces c76) | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
   },
   {
    "date": "2026-12-12",
@@ -659,9 +659,9 @@
     "theme": "Electronic & House",
     "music": "mx110",
     "note": "replaces c77 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic",
-    "buffer": "NOT SCHEDULED: rule 8 breed window (postb_variety.py re-run 2026-12-08, FAIL)"
+    "buffer": "SCHEDULED 2026-12-09 21:52 PT on all 4 apps (IG+TikTok plan social/plan_20261210_postb_c80_c83_ig_tt.json, FB+Pinterest plan social/plan_20261210_postb_c80_c83_fbpin.json; runs 48482785690/48482782922 all scheduled; re-list 48483200623/48483203126 confirms). postb_variety.py pairs ok, 2+2 window"
    },
-   "status": "A scheduled (unchanged). B c82 built 2026-12-06 generator run, needs scheduling (replaces c77) | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
+   "status": "A scheduled (unchanged). B c82 SCHEDULED on all 4 apps 2026-12-09 21:52 PT (due Dec 13 04:00Z); built 2026-12-06 (replaces c77) | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
   },
   {
    "date": "2026-12-13",
@@ -680,9 +680,9 @@
     "theme": "Feel-good",
     "music": "cc51643",
     "note": "replaces c78 (rule 8 breed window); built with b_excl.py --no-a-breeds (strict next-A breed exclusion infeasible), window per b_window logic",
-    "buffer": "NOT SCHEDULED: rule 8 breed window (postb_variety.py re-run 2026-12-08, FAIL)"
+    "buffer": "SCHEDULED 2026-12-09 21:52 PT on all 4 apps (IG+TikTok plan social/plan_20261210_postb_c80_c83_ig_tt.json, FB+Pinterest plan social/plan_20261210_postb_c80_c83_fbpin.json; runs 48482785690/48482782922 all scheduled; re-list 48483200623/48483203126 confirms). postb_variety.py pairs ok, 2+2 window"
    },
-   "status": "A scheduled (unchanged). B c83 built 2026-12-06 generator run, needs scheduling (replaces c78) | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
+   "status": "A scheduled (unchanged). B c83 SCHEDULED on all 4 apps 2026-12-09 21:52 PT (due Dec 14 04:00Z); built 2026-12-06 (replaces c78) | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
   },
   {
    "date": "2026-12-14",

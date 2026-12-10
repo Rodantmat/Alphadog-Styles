@@ -791,3 +791,15 @@
 - Re-list after ~7 min: runs 48474156221 (acct1) and 48474158575 (acct2), both success. All 4 forced posts now `sent` (IG 6b1a2d83daef79825d7b1a7f, TikTok 6b1a2d83c0e3979f17c6bd52, FB 6b1a2d83eaf8fcd7aca50352, Pinterest 6b1a2d83263843d08b3f605d).
 - Retries: none needed. Deleted: none. Future scheduled items (Dec 10 17:00Z onward) untouched.
 - Final status per app: IG OK (forced), TikTok OK (forced), FB OK (forced), Pinterest OK (forced). Result: OK.
+
+## 2026-12-10T05:59Z Wed Dec 9 21:5x PT Buffer fill run (scheduled task, date-order walk from Dec 10)
+- Verify: buffer-run posts runs 48482288634 (acct1 IG+TikTok) and 48482291104 (acct2 FB+Pinterest), both success. Each account's 100-item window: 88 sent, 12 scheduled, 0 failed/error/stuck (no misses). Every item due up to now is sent: Dec 9 Post B c79 (forced Dec 10 04:44Z) and Dec 10 04:00Z slots included. Forced: none. Deleted: none.
+- ADDED on all 4 apps (plans social/plan_20261210_postb_c80_c83_ig_tt.json and _fbpin.json, pushed to main as afe068aa; runs 48482782922 acct1 and 48482785690 acct2, all 16 RESULT scheduled): Post B c80 (Dec 11 04:00Z, Cavalier, mx480), c81 (Dec 12 04:00Z, Shiba Inu, cc57575), c82 (Dec 13 04:00Z, English Bulldog, mx110), c83 (Dec 14 04:00Z, Beagle, cc51643). Pinterest: keyword title + pin.json url (per-breed UTM deep link) + pin.json description as text. Checks: postb_variety.py pair checks ok for c79-c85 (2+2 window); music tracks each appear once (no repeat).
+- Re-list confirms (runs 48483200623 acct1, 48483203126 acct2, both success): 20 scheduled per account = 10 per channel (FULL), 80 sent in window. Each of the 4 channels holds Dec 10 17:00Z to Dec 15 17:00Z.
+- NOT SCHEDULED (channel cap of 10 reached): B c84 (Dec 15 04:00Z, Rottweiler lead, mx772) and B c85 (Dec 16 04:00Z, Boxer lead, mx571). Built, both pass pair checks; add when slots free (next run, after Dec 10 posts go out).
+- Post A Dec 10-15 all scheduled (unchanged): laugh02_husky, d2e_shades_vs_ours, d4e_golden_retriever_line_art, d5f_breed_compilation, laugh01_chihuahua_cafe, d6f_neon_pug.
+- ALERT: none for tomorrow (Dec 10 A Husky and B c80 both on Buffer).
+- WARNING: lead is short. No A or B built or scheduled for Dec 16 onward (GENLOG 2026-12-10: Dec 16 d7 not built; lib_fix fix+audit not finished). Generator must build to a 7-day lead.
+- OPEN (minor, not blocking): d5f (Dec 13 A) end card shows beagle and shiba, same days as B c83 (Beagle lead) and c81 (Shiba lead). Flagged for the generator; no rule-8 window breach.
+- Look-alikes: none scheduled (no b01-b14 or m41-m53).
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; capacity full, lead WARNING.
