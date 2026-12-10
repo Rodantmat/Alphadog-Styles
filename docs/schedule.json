@@ -766,6 +766,24 @@
     "note": "Miniature Schnauzer lead; built 2026-12-10 with b_excl.py --no-a-breeds (window c85,c86; same-day A frenchie colours excluded); postb_variety c85-c86-c87 ok; 6 fps sheet reviewed, design visible in every shot; shares Siberian Husky/Bernese/Schnauzer with Dec 16 A d3f (strict pool empty)"
    },
    "status": "A laugh02_frenchie + B c87 built, need scheduling"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fri",
+   "A": {
+    "video": "social/videos/d1g_rottweiler_treat.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Feel-good",
+    "music": "mx754",
+    "note": "d1 gag (d7 hand-built -> fallback d1, least recently used): Rottweiler serious guard dog / hears 'treat' / stands and waves; polo Black 2BK small emblem, tank Heather 4HE back print, foam cap 2FB; bg pg_syferfontein_0d_clear_puresky_5; looped 12.2 s; variation check OK"
+   },
+   "B": {
+    "id": "c88",
+    "reel": "out/postc/c88/reel.mp4",
+    "slot": "20:00 PT",
+    "status": "building"
+   },
+   "status": "A built, needs scheduling; B c88 building"
   }
  ]
 }
