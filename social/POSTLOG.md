@@ -820,3 +820,13 @@
 - WARNING (not overdue, not forced): no Post B c84 (Dec 15 04:00Z) on any app. The channel cap of 10 has room for one, so the filler should add it. Dec 16 B c85 still unbuilt or unscheduled per GENLOG.
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-10T20:2xZ Thu Dec 10 12:2x PT Buffer fill run (scheduled task, date-order walk from Dec 11)
+- Verify: buffer-run posts runs 48637479751 (acct1 IG+TikTok) and 48637485017 (acct2 FB+Pinterest), both success. Each account's window: 40 IG / 42 TikTok and 41 FB / 41 Pinterest sent, 0 failed/error/stuck. Every item due up to now is sent (Dec 10 17:00Z Husky A, Dec 10 04:44Z forced c79). Missed: none. Forced: none. Deleted: none.
+- ADDED: Post B c84 (Dec 15 04:00Z, Rottweiler lead, mx772) on all 4 apps, the one free slot per channel. Plans social/plan_20261210_postb_c84_ig_tt.json and social/plan_20261210_postb_c84_fbpin.json (commit 814d3ccb, pushed). Runs 48638296302 (acct1) and 48638301091 (acct2), all 4 RESULT scheduled. Pinterest: pin.json title, description and per-breed UTM url.
+- Checks before scheduling: contact sheet (2 fps) of out/postc/c84/reel.mp4 reviewed (design visible, nothing cut off, end card reads correctly). postb_variety.py c79..c87 exit 0 (2+2 window). Music mx772 logged once in docs/music_log.md, not reused.
+- Re-list confirms (runs 48639030909 acct1, 48639036574 acct2, both success): 10 scheduled per channel = FULL. Dec 11 04:00Z through Dec 15 17:00Z on all 4 apps.
+- NOT SCHEDULED (channel cap of 10 reached): B c85 (Dec 16 04:00Z, Boxer lead, mx571), A d3f_scenery_mixed (Dec 16 17:00Z), B c86 (Dec 17 04:00Z, Cavalier lead, mx107), A laugh02_frenchie (Dec 17 17:00Z), B c87 (Dec 18 04:00Z, Schnauzer lead, cc58873). All built; add when the Dec 11 and Dec 12 posts go out and slots free.
+- Look-alikes: none scheduled (no b01-b14 or m41-m53).
+- ALERT: none for tomorrow (Dec 11 A d2e shades and B c80 Cavalier both on Buffer). Build lead is fine: A and B built through Dec 17.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; channels full.

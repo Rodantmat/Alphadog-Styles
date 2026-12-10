@@ -702,7 +702,7 @@
     "theme": "Electronic & House",
     "music": "mx772",
     "note": "Rottweiler lead; built with b_excl.py strict (window c82,c83; same-day A chihuahua excluded; same-day A colours excluded); first build (seed 701) rejected: Poodle design cut off at frame edge in hook shot; V14 minor: Navy+Heather Navy and two dark greys inside reel, small hoodie emblem in hook frame",
-    "buffer": "NOT SCHEDULED: rule 8 breed window (postb_variety.py re-run 2026-12-08, FAIL)"
+    "buffer": "SCHEDULED 2026-12-10 ~20:20Z on all 4 apps (Dec 15 04:00Z, plans social/plan_20261210_postb_c84_ig_tt.json + _fbpin.json, runs 48638296302/48638301091 all scheduled; re-list 48639030909/48639036574 confirms; channels now 10/10)"
    },
    "status": "A laugh01_chihuahua_cafe + B c84 built 2026-12-06 generator run, need scheduling | 2026-12-08 run: re-checked with postb_variety.py, still BLOCKED by rule 8 (7-post breed window); NOT scheduled, owner decision pending"
   },
