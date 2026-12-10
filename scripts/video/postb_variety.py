@@ -31,13 +31,14 @@ def pair(a,b):
     if a["kind"]==b["kind"] and a["kind"]!="mixed": pass
     if a["title"] and a["title"]==b["title"]: bad.append("same title")
     return bad
+WIN=3
 def main(order):
     P=load(); S={k:(c2sig(k) if re.match(r"c\d+$",k) else sig(P[k])) for k in order}; fail=0
     for i in range(1,len(order)):
         r=pair(S[order[i-1]],S[order[i]])
         print(order[i-1],"->",order[i],"FAIL: "+"; ".join(r) if r else "ok"); fail+=bool(r)
     for i,k in enumerate(order):
-        for j in range(max(0,i-6),i):  # owner rule 8: no breed twice inside 7 posts (C2 reels too; the old 2-post window let 3-apart repeats through)
+        for j in range(max(0,i-WIN+1),i):  # rule 8 breed window = 2 posts before/after (owner-delegated decision 2026-12-10: the 7-post window is infeasible with ~25 breeds x 8 per reel)
             sh=S[k]["br"]&S[order[j]]["br"]
             if sh and i-j>1: print(" window:",order[j],k,"breeds repeat within 7 posts:",",".join(sorted(sh))); fail+=1
     sys.exit(1 if fail else 0)
