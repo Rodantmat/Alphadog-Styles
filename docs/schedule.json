@@ -726,6 +726,32 @@
     "buffer": "NOT SCHEDULED: rule 8 breed window (postb_variety.py 7-post window, 2026-12-09 re-check); owner decision pending"
    },
    "status": "built, needs scheduling (A d6f_neon_pug: neon pug, light blue dad cap 3DB, pt_mossy_brick_0, mx137, looped 9.5 s; B c85)"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Wed",
+   "A": {
+    "video": "social/videos/d3f_scenery_mixed.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Feel-good",
+    "music": "cc60176",
+    "note": "d3 scenery (fallback for d7 which is hand-built, per generator rule): bernese tee black back, border collie hoodie sand big head, cane corso tank white, great dane wtank tahiti back, GSP polo heather, schnauzer tee soft pink, dachshund hoodie navy back, husky wtank mint; 8 real scenery photos; looped 11.0 s; caption social/videos/d3f_scenery_mixed.caption.txt; variation.py check OK; 6 fps sheet reviewed"
+   },
+   "B": {},
+   "status": "A built, needs scheduling (generator 2026-12-10)"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Thu",
+   "A": {
+    "video": "social/videos/laugh02_frenchie.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Hip-hop & Trap",
+    "music": "mx413",
+    "note": "laugh2 new joke 'How does a Frenchie win an argument? / Snores until you leave.' (JOKES.md #69), laugh track 420, bg pg_meadow_2_6 (real nature), French Bulldog merch tee light blue big face / hoodie grey back / wtank light orange back / dad cap khaki / foam cap pink trim, looped 12.0 s, caption social/videos/laugh02_frenchie.caption.txt; 6 fps sheet reviewed; variation.py check OK"
+   },
+   "B": {},
+   "status": "A built, needs scheduling (generator 2026-12-10)"
   }
  ]
 }
