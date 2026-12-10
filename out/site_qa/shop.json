@@ -1,7 +1,7 @@
 {
  "shard": "shop",
  "base": "https://alphadogstyles.com",
- "secs": 99.2,
+ "secs": 70.0,
  "checks": {
   "shop_filters": [
    30,

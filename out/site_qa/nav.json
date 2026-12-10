@@ -1,7 +1,7 @@
 {
  "shard": "nav",
  "base": "https://alphadogstyles.com",
- "secs": 438.5,
+ "secs": 439.0,
  "checks": {
   "deploy": [
    1,
@@ -24,7 +24,7 @@
    0
   ],
   "links": [
-   975,
+   973,
    0
   ],
   "clicks": [
@@ -44,8 +44,8 @@
    0
   ],
   "home": [
-   12,
-   4
+   15,
+   1
   ],
   "mobile": [
    35,
@@ -59,7 +59,7 @@
    "title": "Untranslated UI strings in es (t() keys with no es entry)",
    "repro": "switch language to es, visit all routes",
    "expected": "0 missing",
-   "actual": "['Line color']",
+   "actual": "['Dog breed line art tees, hoodies, polos and caps for dog dads and dog moms. 33 breeds, front and back prints, made to order and shipped across the US. A gift dog lovers actually want.', 'Line color']",
    "shot": null,
    "count": 1,
    "examples": []
@@ -70,7 +70,7 @@
    "title": "Untranslated UI strings in pt (t() keys with no pt entry)",
    "repro": "switch language to pt, visit all routes",
    "expected": "0 missing",
-   "actual": "['Line color']",
+   "actual": "['Dog breed line art tees, hoodies, polos and caps for dog dads and dog moms. 33 breeds, front and back prints, made to order and shipped across the US. A gift dog lovers actually want.', 'Line color']",
    "shot": null,
    "count": 1,
    "examples": []
@@ -80,24 +80,11 @@
    "area": "home",
    "title": "Home featured card preview doesn't match its link",
    "repro": "home page featured grid",
-   "expected": "#/design?breed=bulldog&theme=line&style=heart&prod=hoodie&color=Black&part=head",
-   "actual": "img/hoodie_black_front.webp art_w/line_heart/bulldog_front.svg",
+   "expected": "#/design?breed=american_pit_bull_terrier&theme=line&style=cool&prod=hoodie&color=Black&part=head",
+   "actual": "img/hoodie_black_front.webp art_w/line_cool/american_pit_bull_terrier_front.svg",
    "shot": "out/site_qa/shots/nav/defect_Home_featured_card_preview_doesn_t_match_its_link.jpg",
-   "count": 4,
-   "examples": [
-    {
-     "repro": "home page featured grid",
-     "actual": "img/cap_mesh_black_front.webp art_w/line_cool/bernese_mountain_dog_back.svg"
-    },
-    {
-     "repro": "home page featured grid",
-     "actual": "img/wtank_solid-midnight-navy_front.webp art_w/line_classic/maltese_front.svg"
-    },
-    {
-     "repro": "home page featured grid",
-     "actual": "img/tee_black_front.webp art_w/line_heart/german_shepherd_back.svg"
-    }
-   ]
+   "count": 1,
+   "examples": []
   }
  ],
  "notes": [
@@ -113,13 +100,13 @@
   "deploy_drift": {
    "index.html": {
     "same": true,
-    "live": "309e07d894",
-    "repo": "309e07d894"
+    "live": "0fa09b3088",
+    "repo": "0fa09b3088"
    },
    "js/app.js": {
     "same": true,
-    "live": "a4e4dcdeea",
-    "repo": "a4e4dcdeea"
+    "live": "bcaceafab1",
+    "repo": "bcaceafab1"
    },
    "js/garment.js": {
     "same": true,
@@ -196,9 +183,11 @@
   "i18n_missing_keys": {
    "en": [],
    "es": [
+    "Dog breed line art tees, hoodies, polos and caps for dog dads and dog moms. 33 breeds, front and back prints, made to order and shipped across the US. A gift dog lovers actually want.",
     "Line color"
    ],
    "pt": [
+    "Dog breed line art tees, hoodies, polos and caps for dog dads and dog moms. 33 breeds, front and back prints, made to order and shipped across the US. A gift dog lovers actually want.",
     "Line color"
    ]
   },
@@ -364,8 +353,7 @@
    "pt": {
     "#/": [
      "English",
-     "Português",
-     "Rottweiler"
+     "Português"
     ],
     "#/shop": [
      "Beagle",
@@ -525,7 +513,7 @@
     ]
    }
   },
-  "links_found": 489,
+  "links_found": 488,
   "header_footer_clicks": 20,
   "social_login_buttons": [
    "/api/auth/oauth/google/start?next=account"

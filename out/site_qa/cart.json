@@ -1,7 +1,7 @@
 {
  "shard": "cart",
  "base": "https://alphadogstyles.com",
- "secs": 306.4,
+ "secs": 303.7,
  "checks": {
   "add_to_cart": [
    45,
@@ -91,7 +91,7 @@
    "title": "Order payload item wrong / would be rejected by backend",
    "repro": "",
    "expected": "",
-   "actual": "{'id': '1793869142952', 'prod': 'tee', 'color': 'Soft Pink', 'size': 'M', 'qty': 3, 'front': {'part': 'head', 'size': 'l', 'breed': 'beagle', 'theme': 'geo', 'style': 'heart', 'ink': '#000000'}, 'back': None}",
+   "actual": "{'id': '1796886313496', 'prod': 'tee', 'color': 'Soft Pink', 'size': 'M', 'qty': 3, 'front': {'part': 'head', 'size': 'l', 'breed': 'beagle', 'theme': 'geo', 'style': 'heart', 'ink': '#000000'}, 'back': None}",
    "shot": null,
    "count": 1,
    "examples": []
@@ -116,7 +116,7 @@
    },
    "items": [
     {
-     "id": "1793869142952",
+     "id": "1796886313496",
      "prod": "tee",
      "color": "Soft Pink",
      "size": "M",
@@ -190,7 +190,7 @@
     },
     "items": [
      {
-      "id": "1793869142952",
+      "id": "1796886313496",
       "prod": "tee",
       "color": "Soft Pink",
       "size": "M",
@@ -230,7 +230,7 @@
     },
     "items": [
      {
-      "id": "1793869142952",
+      "id": "1796886313496",
       "prod": "tee",
       "color": "Soft Pink",
       "size": "M",
@@ -288,7 +288,7 @@
     },
     "items": [
      {
-      "id": "1793869210389",
+      "id": "1796886380842",
       "prod": "hoodie",
       "color": "White",
       "size": "3XL",
@@ -422,7 +422,7 @@
     },
     "items": [
      {
-      "id": "1793869242469",
+      "id": "1796886412882",
       "prod": "tee",
       "color": "White",
       "size": "M",
@@ -463,7 +463,7 @@
    "path": "/api/designs",
    "q": "",
    "body": {
-    "id": "1793869269702",
+    "id": "1796886440048",
     "s": {
      "prod": "hoodie",
      "color": "Sand",
@@ -517,7 +517,7 @@
   },
   {
    "m": "DELETE",
-   "path": "/api/designs/1793869269702",
+   "path": "/api/designs/1796886440048",
    "q": "",
    "body": null,
    "hash": null
@@ -561,7 +561,7 @@
    "path": "/api/designs",
    "q": "",
    "body": {
-    "id": "1793869296970",
+    "id": "1796886467334",
     "s": {
      "prod": "tank",
      "color": "White",

@@ -2,7 +2,7 @@
  "art": {
   "shard": "art",
   "base": "https://alphadogstyles.com",
-  "secs": 20.9,
+  "secs": 61.0,
   "checks": {
    "art_files": [
     1188,
@@ -36,7 +36,7 @@
  "cart": {
   "shard": "cart",
   "base": "https://alphadogstyles.com",
-  "secs": 306.4,
+  "secs": 303.7,
   "checks": {
    "add_to_cart": [
     45,
@@ -126,7 +126,7 @@
     "title": "Order payload item wrong / would be rejected by backend",
     "repro": "",
     "expected": "",
-    "actual": "{'id': '1793869142952', 'prod': 'tee', 'color': 'Soft Pink', 'size': 'M', 'qty': 3, 'front': {'part': 'head', 'size': 'l', 'breed': 'beagle', 'theme': 'geo', 'style': 'heart', 'ink': '#000000'}, 'back': None}",
+    "actual": "{'id': '1796886313496', 'prod': 'tee', 'color': 'Soft Pink', 'size': 'M', 'qty': 3, 'front': {'part': 'head', 'size': 'l', 'breed': 'beagle', 'theme': 'geo', 'style': 'heart', 'ink': '#000000'}, 'back': None}",
     "shot": null,
     "count": 1,
     "examples": []
@@ -187,7 +187,7 @@
      },
      "items": [
       {
-       "id": "1793869142952",
+       "id": "1796886313496",
        "prod": "tee",
        "color": "Soft Pink",
        "size": "M",
@@ -227,7 +227,7 @@
      },
      "items": [
       {
-       "id": "1793869142952",
+       "id": "1796886313496",
        "prod": "tee",
        "color": "Soft Pink",
        "size": "M",
@@ -285,7 +285,7 @@
      },
      "items": [
       {
-       "id": "1793869210389",
+       "id": "1796886380842",
        "prod": "hoodie",
        "color": "White",
        "size": "3XL",
@@ -419,7 +419,7 @@
      },
      "items": [
       {
-       "id": "1793869242469",
+       "id": "1796886412882",
        "prod": "tee",
        "color": "White",
        "size": "M",
@@ -460,7 +460,7 @@
     "path": "/api/designs",
     "q": "",
     "body": {
-     "id": "1793869269702",
+     "id": "1796886440048",
      "s": {
       "prod": "hoodie",
       "color": "Sand",
@@ -514,7 +514,7 @@
    },
    {
     "m": "DELETE",
-    "path": "/api/designs/1793869269702",
+    "path": "/api/designs/1796886440048",
     "q": "",
     "body": null,
     "hash": null
@@ -558,7 +558,7 @@
     "path": "/api/designs",
     "q": "",
     "body": {
-     "id": "1793869296970",
+     "id": "1796886467334",
      "s": {
       "prod": "tank",
       "color": "White",
@@ -587,7 +587,7 @@
  "nav": {
   "shard": "nav",
   "base": "https://alphadogstyles.com",
-  "secs": 438.5,
+  "secs": 439.0,
   "checks": {
    "deploy": [
     1,
@@ -610,7 +610,7 @@
     0
    ],
    "links": [
-    975,
+    973,
     0
    ],
    "clicks": [
@@ -630,8 +630,8 @@
     0
    ],
    "home": [
-    12,
-    4
+    15,
+    1
    ],
    "mobile": [
     35,
@@ -645,7 +645,7 @@
     "title": "Untranslated UI strings in es (t() keys with no es entry)",
     "repro": "switch language to es, visit all routes",
     "expected": "0 missing",
-    "actual": "['Line color']",
+    "actual": "['Dog breed line art tees, hoodies, polos and caps for dog dads and dog moms. 33 breeds, front and back prints, made to order and shipped across the US. A gift dog lovers actually want.', 'Line color']",
     "shot": null,
     "count": 1,
     "examples": []
@@ -656,7 +656,7 @@
     "title": "Untranslated UI strings in pt (t() keys with no pt entry)",
     "repro": "switch language to pt, visit all routes",
     "expected": "0 missing",
-    "actual": "['Line color']",
+    "actual": "['Dog breed line art tees, hoodies, polos and caps for dog dads and dog moms. 33 breeds, front and back prints, made to order and shipped across the US. A gift dog lovers actually want.', 'Line color']",
     "shot": null,
     "count": 1,
     "examples": []
@@ -666,24 +666,11 @@
     "area": "home",
     "title": "Home featured card preview doesn't match its link",
     "repro": "home page featured grid",
-    "expected": "#/design?breed=bulldog&theme=line&style=heart&prod=hoodie&color=Black&part=head",
-    "actual": "img/hoodie_black_front.webp art_w/line_heart/bulldog_front.svg",
+    "expected": "#/design?breed=american_pit_bull_terrier&theme=line&style=cool&prod=hoodie&color=Black&part=head",
+    "actual": "img/hoodie_black_front.webp art_w/line_cool/american_pit_bull_terrier_front.svg",
     "shot": "out/site_qa/shots/nav/defect_Home_featured_card_preview_doesn_t_match_its_link.jpg",
-    "count": 4,
-    "examples": [
-     {
-      "repro": "home page featured grid",
-      "actual": "img/cap_mesh_black_front.webp art_w/line_cool/bernese_mountain_dog_back.svg"
-     },
-     {
-      "repro": "home page featured grid",
-      "actual": "img/wtank_solid-midnight-navy_front.webp art_w/line_classic/maltese_front.svg"
-     },
-     {
-      "repro": "home page featured grid",
-      "actual": "img/tee_black_front.webp art_w/line_heart/german_shepherd_back.svg"
-     }
-    ]
+    "count": 1,
+    "examples": []
    }
   ],
   "notes": [
@@ -888,7 +875,7 @@
  "shop": {
   "shard": "shop",
   "base": "https://alphadogstyles.com",
-  "secs": 99.2,
+  "secs": 70.0,
   "checks": {
    "shop_filters": [
     30,
