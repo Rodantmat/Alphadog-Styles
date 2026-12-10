@@ -155,3 +155,5 @@
 - 2026-12-15 c85: mx571.mp3 "Voxscape" - Eugenio Mininni [Chill & Lo-fi, style postB]
 - 2026-12-16 d3f_scenery_mixed: cc60176.mp3 "Where Did She Go" - flashfreeze [Feel-good, style d3]
 - 2026-12-17 laugh02_frenchie: mx413.mp3 "P.D." - Arulo [Hip-hop & Trap, style laugh2]
+- 2026-12-16 c86: mx107.mp3 "Atoms in Peace" - Alejandro Magaña (A. M.) [Electronic & House, style postB]
+- 2026-12-17 c87: cc58873.mp3 "Mystery Maestro" - OS50 [Funk & Disco, style postB]

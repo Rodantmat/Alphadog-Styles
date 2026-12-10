@@ -737,8 +737,15 @@
     "music": "cc60176",
     "note": "d3 scenery (fallback for d7 which is hand-built, per generator rule): bernese tee black back, border collie hoodie sand big head, cane corso tank white, great dane wtank tahiti back, GSP polo heather, schnauzer tee soft pink, dachshund hoodie navy back, husky wtank mint; 8 real scenery photos; looped 11.0 s; caption social/videos/d3f_scenery_mixed.caption.txt; variation.py check OK; 6 fps sheet reviewed"
    },
-   "B": {},
-   "status": "A built, needs scheduling (generator 2026-12-10)"
+   "B": {
+    "id": "c86",
+    "reel": "out/postc/c86/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx107",
+    "note": "Cavalier King Charles Spaniel lead; built 2026-12-10 with b_excl.py --no-a-breeds (window c84,c85; same-day A d3f colours excluded; strict same-day-A breed exclusion infeasible, <8 shots); shares Border Collie, Great Dane, Dachshund with same-day A d3f; postb_variety c84-c85-c86 ok; 6 fps sheet reviewed, design visible in every shot"
+   },
+   "status": "A d3f_scenery_mixed + B c86 built, need scheduling"
   },
   {
    "date": "2026-12-17",
@@ -750,8 +757,15 @@
     "music": "mx413",
     "note": "laugh2 new joke 'How does a Frenchie win an argument? / Snores until you leave.' (JOKES.md #69), laugh track 420, bg pg_meadow_2_6 (real nature), French Bulldog merch tee light blue big face / hoodie grey back / wtank light orange back / dad cap khaki / foam cap pink trim, looped 12.0 s, caption social/videos/laugh02_frenchie.caption.txt; 6 fps sheet reviewed; variation.py check OK"
    },
-   "B": {},
-   "status": "A built, needs scheduling (generator 2026-12-10)"
+   "B": {
+    "id": "c87",
+    "reel": "out/postc/c87/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Funk & Disco",
+    "music": "cc58873",
+    "note": "Miniature Schnauzer lead; built 2026-12-10 with b_excl.py --no-a-breeds (window c85,c86; same-day A frenchie colours excluded); postb_variety c85-c86-c87 ok; 6 fps sheet reviewed, design visible in every shot; shares Siberian Husky/Bernese/Schnauzer with Dec 16 A d3f (strict pool empty)"
+   },
+   "status": "A laugh02_frenchie + B c87 built, need scheduling"
   }
  ]
 }

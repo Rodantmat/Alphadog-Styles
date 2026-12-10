@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102054@6ae6cc1b_Ash",
+   "raw": "102054",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Ash",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_museum_of_history_11.jpg",
+   "bgname": "Museum of History",
+   "fam": "hdri:outdoor:0",
+   "ratio": 7.7
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "97992@6ae592e0_Dark Heather",
+   "raw": "97992",
+   "breed": "Labrador Retriever",
+   "colour": "Dark Heather",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Ivory002B.jpg",
+   "bgname": "Ivory 002 B",
+   "fam": "texture:x:0",
+   "ratio": 6.6
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "92580@6ae6cab5_Soft Cream",
+   "raw": "92580",
+   "breed": "Dachshund",
+   "colour": "Soft Cream",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_aristea_wreck_9.jpg",
+   "bgname": "Aristea Wreck",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.1
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98425@6ae57429_Military Green",
+   "raw": "98425",
+   "breed": "Beagle",
+   "colour": "Military Green",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Snow002.jpg",
+   "bgname": "Snow 002",
+   "fam": "texture:x:3",
+   "ratio": 5.7
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102059@6ae6cf6c_Ash",
+   "raw": "102059",
+   "breed": "Border Collie",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_dusk_2_puresky_8.jpg",
+   "bgname": "Qwantani Dusk 2 (Pure Sky)",
+   "fam": "hdri:outdoor:4",
+   "ratio": 3.2
+  },
+  {
+   "i": 5,
+   "prod": "Tee A",
+   "cam": "100620@6ae589e4_Dark Chocolate",
+   "raw": "100620",
+   "breed": "Golden Retriever",
+   "colour": "Dark Chocolate",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_kloofendal_48d_partly_cloudy_puresky_5.jpg",
+   "bgname": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.8
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102044@6ae6cdf0_Ash",
+   "raw": "102044",
+   "breed": "Great Dane",
+   "colour": "Ash",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Bark005.jpg",
+   "bgname": "Bark 005",
+   "fam": "texture:x:0",
+   "ratio": 6.2
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102044@6aed2f1a_Red",
+   "raw": "102044",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Red",
+   "design": "",
+   "style": "Other",
+   "kind": "flat",
+   "bg": "pa_Snow004.jpg",
+   "bgname": "Snow 004",
+   "fam": "texture:x:3",
+   "ratio": 5.9
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.5340589569161005,
+ "shot_len": 1.253877551020408,
+ "variant": "v5",
+ "hook_id": 1
+}
