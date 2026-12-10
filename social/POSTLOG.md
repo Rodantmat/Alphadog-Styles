@@ -810,3 +810,4 @@
 - Fresh listing (runs 48483718384 acct1, 48483721025 acct2, both success): 20 scheduled per account = 10 per channel (FULL), 80 sent in window, 0 failed.
 - Still NOT scheduled: B c84 (Dec 15 04:00Z) and c85 (Dec 16 04:00Z), blocked only by the 10-per-channel cap. Add after the next Post A/B airs.
 - Forced: none. Deleted: none. Result: OK.
+- 2026-12-10T17:39:17Z checker (9:38 PT slot): Post A Dec 10 (laugh02 Husky, due 17:00Z) sent on IG, TikTok, FB, Pinterest. Dec 9 B (French Bulldog, forced to 04:44Z) sent on all 4. Scheduled items all future (earliest Dec 11 04:00Z). Forced: none. Deleted: none. Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
