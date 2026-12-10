@@ -19,3 +19,9 @@ Recycled variants (owner 2026-12-05): after restoring music and backgrounds run 
 - Cutouts (trans2): plan docs/trans2_plan.json = 1,465 pictures (was 472), releases `trans2` (+ index.json), `trans2b`, ... (rebuilt 2026-12-06 in 6 parallel shards; >2 GB so split; counts in out/trans2/index.json).
 - Joke bank: social/laugh/JOKES.md now has 79 jokes (19-79 added), one per laugh video, never repeat.
 - If a pool still runs short: recycle (VIDEO_RULES 17), then widen the exclusion window one step and log it.
+
+## Pre-cleaned merch library (2026-12-10)
+Release `merchlib-clean` (workflow merch-lib-clean) holds merch_lib with lib_fix ALREADY applied (5,159 items, audit 0 fail, .clean_v2 marker included). Restore:
+  mkdir -p /home/claude/alphadog-styles/out && cd /tmp && for f in $(curl -sL https://api.github.com/repos/Rodantmat/Alphadog-Styles/releases/tags/merchlib-clean | python3 -c "import sys,json;print(' '.join(a['browser_download_url'] for a in json.load(sys.stdin)['assets'] if 'part_' in a['name']))"); do curl -sLO $f; done; cat mlc.tar.part_* | tar -x -C /home/claude/alphadog-styles/out
+Then run ONLY `python3 scripts/video/lib_fix.py audit` (fast, must say fail 0). Do not run the 60-minute `fix` unless the release is missing or audit fails. Rebuild the release with workflow merch-lib-clean whenever lib_fix.py/sprite_clean.py change.
+trans2 cutouts: releases trans2, trans2b (each unzip into the repo ROOT; zips contain out/trans2/...).
