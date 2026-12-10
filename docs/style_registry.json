@@ -813,5 +813,68 @@
   "neon_color": "magenta art + yellow text on real mossy brick wall",
   "name": "d6f_neon_pug",
   "type": "d6"
+ },
+ {
+  "date": "2026-12-16",
+  "model": "d3",
+  "breeds": [
+   "bernese_mountain_dog",
+   "border_collie",
+   "cane_corso",
+   "great_dane",
+   "german_shorthaired_pointer",
+   "miniature_schnauzer",
+   "dachshund",
+   "siberian_husky"
+  ],
+  "merch": [
+   "tee/bernese_mountain_dog/1BK_back",
+   "hoodie/border_collie/2SA",
+   "tank/cane_corso/4WH",
+   "wtank/great_dane/1TB_back",
+   "polo/german_shorthaired_pointer/4HE",
+   "tee/miniature_schnauzer/6PK",
+   "hoodie/dachshund/1NV_back",
+   "wtank/siberian_husky/2MI"
+  ],
+  "bg_ids": [
+   "pg_autumn_field_puresky_5.jpg",
+   "pg_summer_stage_01_10.jpg",
+   "pg_outdoor_umbrellas_7.jpg",
+   "pg_preller_drive_3.jpg",
+   "pg_the_sky_is_on_fire_10.jpg",
+   "pg_treetop_balcony_2.jpg",
+   "pg_qwantani_dusk_2_puresky_11.jpg",
+   "pg_pretville_street_5.jpg"
+  ],
+  "music": "cc60176",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "",
+  "name": "d3f_scenery_mixed",
+  "type": "d3"
+ },
+ {
+  "date": "2026-12-17",
+  "model": "laugh2",
+  "breeds": [
+   "french_bulldog"
+  ],
+  "merch": [
+   "tee/french_bulldog/2LB",
+   "hoodie/french_bulldog/3GR_back",
+   "wtank/french_bulldog/1LO_back",
+   "cap_dad/french_bulldog/2DK",
+   "cap_foam/french_bulldog/3FP"
+  ],
+  "bg_ids": [
+   "pg_meadow_2_6.jpg"
+  ],
+  "music": "mx413",
+  "joke": "How does a Frenchie win an argument? / Snores until you leave.",
+  "laugh": "420",
+  "neon_color": "",
+  "name": "laugh02_frenchie",
+  "type": "laugh2"
  }
 ]

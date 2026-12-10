@@ -153,3 +153,5 @@
 - 2026-12-14 Post B c84: mx772.mp3 "Macario" - Mauro Urbina [Electronic & House, style postB]
 - 2026-12-15 d6f_neon_pug: mx137.mp3 "Goa Trance Mantra" - Alejandro Magaña (A. M.) [Electronic & House, style d6]
 - 2026-12-15 c85: mx571.mp3 "Voxscape" - Eugenio Mininni [Chill & Lo-fi, style postB]
+- 2026-12-16 d3f_scenery_mixed: cc60176.mp3 "Where Did She Go" - flashfreeze [Feel-good, style d3]
+- 2026-12-17 laugh02_frenchie: mx413.mp3 "P.D." - Arulo [Hip-hop & Trap, style laugh2]

@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-16",
+ "model": "d3",
+ "breeds": [
+  "bernese_mountain_dog",
+  "border_collie",
+  "cane_corso",
+  "great_dane",
+  "german_shorthaired_pointer",
+  "miniature_schnauzer",
+  "dachshund",
+  "siberian_husky"
+ ],
+ "merch": [
+  "tee/bernese_mountain_dog/1BK_back",
+  "hoodie/border_collie/2SA",
+  "tank/cane_corso/4WH",
+  "wtank/great_dane/1TB_back",
+  "polo/german_shorthaired_pointer/4HE",
+  "tee/miniature_schnauzer/6PK",
+  "hoodie/dachshund/1NV_back",
+  "wtank/siberian_husky/2MI"
+ ],
+ "bg": [
+  "pg_autumn_field_puresky_5.jpg",
+  "pg_summer_stage_01_10.jpg",
+  "pg_outdoor_umbrellas_7.jpg",
+  "pg_preller_drive_3.jpg",
+  "pg_the_sky_is_on_fire_10.jpg",
+  "pg_treetop_balcony_2.jpg",
+  "pg_qwantani_dusk_2_puresky_11.jpg",
+  "pg_pretville_street_5.jpg"
+ ],
+ "bg_ids": [
+  "pg_autumn_field_puresky_5.jpg",
+  "pg_summer_stage_01_10.jpg",
+  "pg_outdoor_umbrellas_7.jpg",
+  "pg_preller_drive_3.jpg",
+  "pg_the_sky_is_on_fire_10.jpg",
+  "pg_treetop_balcony_2.jpg",
+  "pg_qwantani_dusk_2_puresky_11.jpg",
+  "pg_pretville_street_5.jpg"
+ ],
+ "music": "cc60176",
+ "joke": "",
+ "laugh": "",
+ "neon_color": "",
+ "name": "d3f_scenery_mixed",
+ "type": "d3"
+}

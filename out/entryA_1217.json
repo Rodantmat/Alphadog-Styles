@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-17",
+ "model": "laugh2",
+ "breeds": [
+  "french_bulldog"
+ ],
+ "merch": [
+  "tee/french_bulldog/2LB",
+  "hoodie/french_bulldog/3GR_back",
+  "wtank/french_bulldog/1LO_back",
+  "cap_dad/french_bulldog/2DK",
+  "cap_foam/french_bulldog/3FP"
+ ],
+ "bg": [
+  "pg_meadow_2_6.jpg"
+ ],
+ "bg_ids": [
+  "pg_meadow_2_6.jpg"
+ ],
+ "music": "mx413",
+ "joke": "How does a Frenchie win an argument? / Snores until you leave.",
+ "laugh": "420",
+ "neon_color": "",
+ "name": "laugh02_frenchie",
+ "type": "laugh2"
+}
