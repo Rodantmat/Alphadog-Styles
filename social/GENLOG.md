@@ -309,3 +309,4 @@
 2026-12-10T09:08Z generator re-fire (manual, supervisor): nothing to build. Dec 16 and Dec 17 A+B were already built this day in the same workspace (d3f_scenery_mixed + c86, laugh02_frenchie + c87; commit a055fe0b), which is the 7-day lead from tomorrow (Dec 11 to Dec 17). No flagged items; assets and audit already OK, no re-restore needed. Dec 18+ will be built by the next run.
 2026-12-10T17:36:03Z checker run started
 2026-12-10T17:39:17Z checker result: OK. Checked buffer-run posts for acct1 (run 48606166189) and acct2 (run 48606188211), both success. Post A Dec 10 17:00Z (Husky laugh02) sent on IG, TikTok, FB, Pinterest. Dec 10 04:44Z forced B (French Bulldog, Dec 9 B) sent on all 4. No failed, error or overdue items. Forced: none. Deleted: none.
+2026-12-10T18:34Z checker run started (Thu Dec 10 10:34 PT slot check; add_repo tool absent, existing clone on main pulled)
