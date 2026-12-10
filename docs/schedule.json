@@ -781,9 +781,11 @@
     "id": "c88",
     "reel": "out/postc/c88/reel.mp4",
     "slot": "20:00 PT",
-    "status": "building"
+    "theme": "Electronic & House",
+    "music": "mx745",
+    "note": "Australian Shepherd lead; variety c86-c88 ok"
    },
-   "status": "A built, needs scheduling; B c88 building"
+   "status": "A + B c88 built, need scheduling"
   }
  ]
 }
