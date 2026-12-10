@@ -782,3 +782,12 @@
 - Look-alikes: none in the window (no b01-b14 or m41-m53 scheduled or proposed).
 - Fixed at source: nothing this run (no code defect found; the blocker is the owner's rule decision, not a bug).
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; Post B gap ALERT.
+
+## Checker 2026-12-10T04:47Z (Wed Dec 9 20:34 PT, Post B check)
+- Buffer list runs: acct1 48473129741 (IG+TikTok), acct2 48473132461 (FB+Pinterest), both success.
+- Dec 9 Post A (Dec 9 17:00Z, Pit Bull) sent on IG, TikTok, FB, Pinterest.
+- Dec 9 Post B (due Dec 10 04:00Z, c79 French Bulldog) was MISSING on all 4 apps. Cause: rule-8 breed window (7-post) blocked scheduling; the owner-delegated 2+2 window (docs/RULES_LEDGER.md 2026-12-10, commit b149a17) allowed it.
+- FORCED: no stuck item existed, so no delete. Plans social/plan_force_20261210_0439_1.json (IG+TikTok) and social/plan_force_20261210_0439_2.json (FB+Pinterest), due 2026-12-10T04:44Z, same caption and reel as out/postc/c79. Dispatches 48473573280 (acct1 plan) and 48473570487 (acct2 plan), both success; each channel returned status scheduled.
+- Re-list after ~7 min: runs 48474156221 (acct1) and 48474158575 (acct2), both success. All 4 forced posts now `sent` (IG 6b1a2d83daef79825d7b1a7f, TikTok 6b1a2d83c0e3979f17c6bd52, FB 6b1a2d83eaf8fcd7aca50352, Pinterest 6b1a2d83263843d08b3f605d).
+- Retries: none needed. Deleted: none. Future scheduled items (Dec 10 17:00Z onward) untouched.
+- Final status per app: IG OK (forced), TikTok OK (forced), FB OK (forced), Pinterest OK (forced). Result: OK.
