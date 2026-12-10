@@ -811,3 +811,12 @@
 - Still NOT scheduled: B c84 (Dec 15 04:00Z) and c85 (Dec 16 04:00Z), blocked only by the 10-per-channel cap. Add after the next Post A/B airs.
 - Forced: none. Deleted: none. Result: OK.
 - 2026-12-10T17:39:17Z checker (9:38 PT slot): Post A Dec 10 (laugh02 Husky, due 17:00Z) sent on IG, TikTok, FB, Pinterest. Dec 9 B (French Bulldog, forced to 04:44Z) sent on all 4. Scheduled items all future (earliest Dec 11 04:00Z). Forced: none. Deleted: none. Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-10T18:41Z Thu Dec 10 10:34 PT checker (scheduled task, Post A check)
+- Verify: buffer-run posts runs 48618003569 (acct1 IG+TikTok) and 48618009945 (acct2 FB+Pinterest), both success. Each account's 100-item window: 82 sent, 18 scheduled, 0 failed/error/stuck.
+- Post A Dec 10 (due 17:00Z, Husky laugh02): sent on IG (6b1471e88f3fff7d72860f96), TikTok (6b1471e8917a597feb558436), FB (6b1471d61c202fc1dc1e272e), Pinterest (6b1471d68f3fff7d728609bd).
+- Dec 10 04:44Z forced B c79 (French Bulldog): sent on IG (6b1a2d83daef79825d7b1a7f), TikTok (6b1a2d83c0e3979f17c6bd52), FB (6b1a2d83eaf8fcd7aca50352), Pinterest (6b1a2d83263843d08b3f605d).
+- Scheduled, all future: Dec 11 04:00Z (B c80) through Dec 15 17:00Z on all 4 apps, 9 per channel. No item overdue.
+- WARNING (not overdue, not forced): no Post B c84 (Dec 15 04:00Z) on any app. The channel cap of 10 has room for one, so the filler should add it. Dec 16 B c85 still unbuilt or unscheduled per GENLOG.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
