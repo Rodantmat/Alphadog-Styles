@@ -838,3 +838,11 @@
 - Scheduled, all future: Dec 11 17:00Z (A) through Dec 15 17:00Z on all 4 apps, 9 per channel. Not due: nothing overdue.
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-11T17:38Z Fri Dec 11 09:34 PT morning checker (scheduled task)
+- Verify: buffer-run posts runs 48837965789 (acct1 IG+TikTok) and 48837978060 (acct2 FB+Pinterest), both success. Each 100-item window: 84 sent, 16 scheduled, 0 failed/error/stuck/overdue.
+- Dec 11 Post B 04:00Z (Cavalier King, c80): sent on IG, TikTok, FB, Pinterest.
+- Dec 11 Post A 17:00Z (Corgi, Dachshund, Labrador and Poodle in shades): sent on IG, TikTok, FB, Pinterest.
+- Scheduled, all future, untouched: Dec 12 through Dec 15 on all 4 apps (8 per channel).
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
