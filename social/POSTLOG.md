@@ -830,3 +830,11 @@
 - Look-alikes: none scheduled (no b01-b14 or m41-m53).
 - ALERT: none for tomorrow (Dec 11 A d2e shades and B c80 Cavalier both on Buffer). Build lead is fine: A and B built through Dec 17.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; channels full.
+
+## 2026-12-11T04:42Z Thu Dec 10 20:34 PT checker (scheduled task, Post B check)
+- Verify: buffer-run posts runs 48714384031 (acct1 IG+TikTok) and 48714393108 (acct2 FB+Pinterest), both success. Each account's 100-item window: 82 sent, 18 scheduled, 0 failed/error/stuck.
+- Post B Dec 11 04:00Z (Cavalier King, c80): sent on IG, TikTok, FB, Pinterest.
+- Post A Dec 10 17:00Z: sent on IG, TikTok, FB, Pinterest. Dec 9 A/B and Dec 10 forced B (French Bulldog c79) all sent.
+- Scheduled, all future: Dec 11 17:00Z (A) through Dec 15 17:00Z on all 4 apps, 9 per channel. Not due: nothing overdue.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
