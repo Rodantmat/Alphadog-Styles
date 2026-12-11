@@ -854,3 +854,14 @@
 - Scheduled, all future, untouched: Dec 12 through Dec 15 on all 4 apps (8 per channel).
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-11T20:28Z Fri Dec 11 12:3x PT Buffer fill run (scheduled task, date-order walk from Dec 12)
+- Verify: buffer-run posts runs 48866442251 (acct1 IG+TikTok) and 48866431521 (acct2 FB+Pinterest), both success. Each 100-item window: 84 sent, 16 scheduled, 0 failed/error/stuck/overdue. Dec 11 A 17:00Z (d2e shades) and B 04:00Z (c80 Cavalier) sent on all 4 apps. Missed: none.
+- ADDED: Post B c85 (Dec 16 04:00Z, Boxer lead, mx571) and Post A d3f_scenery_mixed (Dec 16 17:00Z, scenery tees, cc60176) on all 4 apps. Plans social/plan_20261211_c85_d3f_ig_tt.json and social/plan_20261211_c85_d3f_fbpin.json (commit 65ae9ef, pushed). Runs 48867666005 (acct1) and 48867679191 (acct2): all 8 RESULT scheduled. Pinterest: pin.json title/description/url for c85, registry-style title and utm url for d3f.
+- Checks before scheduling: variation.py check ENTRY_d3f OK; postb_variety.py c80..c86 exit 0; music mx571, mx107, cc60176 each appear once in docs/music_log.md (their own build log), none reused.
+- Re-list confirms (runs 48868369145 acct1, 48868381420 acct2, both success): 10 scheduled per channel = FULL (Dec 12 through Dec 16 on all 4 apps). 40 sent per channel in window, 0 failed.
+- NOT SCHEDULED (channel cap of 10 reached): B c86 (Dec 17 04:00Z, Cavalier), A laugh02_frenchie (Dec 17 17:00Z), B c87 (Dec 18 04:00Z, Schnauzer), A d1g_rottweiler_treat (Dec 18 17:00Z), B c88 (Dec 19 04:00Z, Australian Shepherd). All built; add as slots free after Dec 12 posts go out.
+- Look-alikes: none scheduled (no b01-b14 or m41-m53).
+- ALERT: none. Tomorrow (Dec 12) on Buffer: A d4e golden retriever (18:00Z) and B c81 (Dec 12 04:00Z) scheduled on all 4 apps.
+- Forced: none. Deleted: none. Retries: none. Repo: docs/schedule.json statuses updated for c85, d3f.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; channels full.

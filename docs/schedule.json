@@ -723,9 +723,9 @@
     "theme": "Chill & Lo-fi",
     "music": "mx571",
     "note": "Boxer lead; built 2026-12-08 with b_excl.py --no-a-breeds (window c83,c84; same-day A cap Light Blue/Dad Hat/bg excluded); passes pair checks and 2+2 window; 7-post rule 8 flags c82 (distance 3), unavoidable",
-    "buffer": "NOT SCHEDULED: rule 8 breed window (postb_variety.py 7-post window, 2026-12-09 re-check); owner decision pending"
+    "buffer": "SCHEDULED 2026-12-11 ~20:20Z on all 4 apps (Dec 16 04:00Z, plans social/plan_20261211_c85_d3f_ig_tt.json + _fbpin.json, runs 48867666005/48867679191; re-list 48868369145/48868381420 confirmed). postb_variety.py c80-c86 exit 0"
    },
-   "status": "built, needs scheduling (A d6f_neon_pug: neon pug, light blue dad cap 3DB, pt_mossy_brick_0, mx137, looped 9.5 s; B c85)"
+   "status": "A d6f_neon_pug and B c85 both scheduled on all 4 apps (A Dec 15 17:00Z, B Dec 16 04:00Z)"
   },
   {
    "date": "2026-12-16",
@@ -745,7 +745,7 @@
     "music": "mx107",
     "note": "Cavalier King Charles Spaniel lead; built 2026-12-10 with b_excl.py --no-a-breeds (window c84,c85; same-day A d3f colours excluded; strict same-day-A breed exclusion infeasible, <8 shots); shares Border Collie, Great Dane, Dachshund with same-day A d3f; postb_variety c84-c85-c86 ok; 6 fps sheet reviewed, design visible in every shot"
    },
-   "status": "A d3f_scenery_mixed + B c86 built, need scheduling"
+   "status": "A d3f_scenery_mixed scheduled 2026-12-11 on all 4 apps (Dec 16 17:00Z, plans social/plan_20261211_c85_d3f_*). B c86 built, NOT scheduled: channels full at 10"
   },
   {
    "date": "2026-12-17",
