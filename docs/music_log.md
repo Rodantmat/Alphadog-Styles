@@ -159,3 +159,4 @@
 - 2026-12-17 c87: cc58873.mp3 "Mystery Maestro" - OS50 [Funk & Disco, style postB]
 - 2026-12-18 d1g_rottweiler_treat.mp4: mx754.mp3 "Romantic 03" - Lily J [Feel-good, style d1]
 - 2026-12-18 c88: mx745.mp3 "House Vibez" - Lily J [Electronic & House, style postB]
+- 2026-12-19 d4f_poodle_line_art: mx596.mp3 "Tauro" - Eugenio Mininni [Chill & Lo-fi, style d4]

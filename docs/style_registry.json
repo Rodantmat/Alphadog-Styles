@@ -897,5 +897,29 @@
   "neon_color": "",
   "name": "d1g_rottweiler_treat",
   "type": "d1"
+ },
+ {
+  "date": "2026-12-19",
+  "model": "d4",
+  "breeds": [
+   "poodle"
+  ],
+  "merch": [
+   "hoodie/poodle/1LB_back",
+   "hoodie/poodle/1SA_back",
+   "hoodie/poodle/1WH"
+  ],
+  "bg_ids": [
+   "pa_Marble015.jpg",
+   "pa_RoofingTiles013B.jpg",
+   "pa_Leather009.jpg",
+   "pa_Metal030.jpg"
+  ],
+  "music": "mx596",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "",
+  "name": "d4f_poodle_line_art",
+  "type": "d4"
  }
 ]

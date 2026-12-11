@@ -786,6 +786,19 @@
     "note": "Australian Shepherd lead; variety c86-c88 ok"
    },
    "status": "A + B c88 built, need scheduling"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "A": {
+    "video": "social/videos/d4f_poodle_line_art.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Chill & Lo-fi",
+    "music": "mx596",
+    "note": "d4 line-art hoodies, Poodle (fallback for d7 which is hand-built, per generator rule; d4 least recently used automatable besides d2): hoodie 1LB_back light blue / 1SA_back sand / 1WH white; bgs pa_Marble015 draw, pa_RoofingTiles013B, pa_Leather009, pa_Metal030; looped 12.2 s; caption social/videos/d4f_poodle_line_art.caption.txt; variation.py check OK; contact sheet reviewed; cfg social/cfg/d4f_poodle.json"
+   },
+   "B": {},
+   "status": "A d4f built, needs scheduling"
   }
  ]
 }
