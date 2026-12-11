@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100618@6ae57bb9_Maroon",
+   "raw": "100618",
+   "breed": "Border Collie",
+   "colour": "Maroon",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_qwantani_4.jpg",
+   "bgname": "Qwantani",
+   "fam": "hdri:outdoor:3",
+   "ratio": 5.8
+  },
+  {
+   "i": 1,
+   "prod": "Polo",
+   "cam": "102236@6ae79ec6_Athletic Heather",
+   "raw": "102236",
+   "breed": "Labrador Retriever",
+   "colour": "Athletic Heather",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_WoodFloor005.jpg",
+   "bgname": "Wood Floor 005",
+   "fam": "texture:x:0",
+   "ratio": 7.0
+  },
+  {
+   "i": 2,
+   "prod": "Tee A",
+   "cam": "100619@6ae58a32_Black",
+   "raw": "100619",
+   "breed": "Dachshund",
+   "colour": "Black",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_wooden_studio_16_2.jpg",
+   "bgname": "Wooden Studio 16",
+   "fam": "hdri:studio:3",
+   "ratio": 6.1
+  },
+  {
+   "i": 3,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a032_Khaki",
+   "raw": "135042",
+   "breed": "Beagle",
+   "colour": "Khaki",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_SurfaceImperfections004.jpg",
+   "bgname": "Surface Imperfections 004",
+   "fam": "texture:x:1",
+   "ratio": 7.7
+  },
+  {
+   "i": 4,
+   "prod": "Foam Trucker Hat",
+   "cam": "110570@6ae7a228_none",
+   "raw": "110570",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "none",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_qwantani_sunset_puresky_3.jpg",
+   "bgname": "Qwantani Sunset (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.7
+  },
+  {
+   "i": 5,
+   "prod": "Tee A",
+   "cam": "97992@6ae590f8_Sport Grey",
+   "raw": "97992",
+   "breed": "Great Dane",
+   "colour": "Sport Grey",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Leather015.jpg",
+   "bgname": "Leather 015",
+   "fam": "texture:x:0",
+   "ratio": 9.2
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "92583@6aed2f1d_Forest",
+   "raw": "92583",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Forest",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_qwantani_dawn_puresky_1.jpg",
+   "bgname": "Qwantani Dawn (Pure Sky)",
+   "fam": "hdri:outdoor:4",
+   "ratio": 7.1
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "97992@6ae57d7e_Dark Chocolate",
+   "raw": "97992",
+   "breed": "Golden Retriever",
+   "colour": "Dark Chocolate",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_PaintedBricks004.jpg",
+   "bgname": "Painted Bricks 004",
+   "fam": "texture:x:3",
+   "ratio": 5.5
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.4643990929705194,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 0
+}

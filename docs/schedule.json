@@ -797,8 +797,15 @@
     "music": "mx596",
     "note": "d4 line-art hoodies, Poodle (fallback for d7 which is hand-built, per generator rule; d4 least recently used automatable besides d2): hoodie 1LB_back light blue / 1SA_back sand / 1WH white; bgs pa_Marble015 draw, pa_RoofingTiles013B, pa_Leather009, pa_Metal030; looped 12.2 s; caption social/videos/d4f_poodle_line_art.caption.txt; variation.py check OK; contact sheet reviewed; cfg social/cfg/d4f_poodle.json"
    },
-   "B": {},
-   "status": "A d4f built, needs scheduling"
+   "B": {
+    "id": "c89",
+    "reel": "out/postc/c89/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Funk & Disco",
+    "music": "cc59387",
+    "note": "Border Collie lead; built 2026-12-11 with b_excl.py --no-a-breeds (window c87,c88; same-day A d4f colours Light Blue/Sand/White + product Hoodie + Poodle breeds excluded); postb_variety c87-c88-c89 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot (small chest emblems on 4 shots); V14 minor: Athletic Heather polo + Sport Grey tee (two greys) in one reel, back-view pool empty so some front-view persons"
+   },
+   "status": "A d4f_poodle_line_art + B c89 built, need scheduling"
   }
  ]
 }
