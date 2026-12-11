@@ -17,3 +17,15 @@ Source: Windsor instagram connector, account alphadogstyles. Volumes are tiny (m
 3. Breeds that spiked on reach: Labrador, French Bulldog, Doberman, Boxer, English Bulldog, Pit Bull. Prefer these as the lead breed when rule 8 allows.
 4. Caption: add 3-5 breed hashtags (the spikes had breed tags) and end with a share ask ("send this to a X owner" already used).
 5. Shares and saves are near zero: add a save/share hook line to the end card and caption on Post A.
+
+# TikTok, last 28 days (Windsor tiktok_organic, 49 videos)
+
+| Signal | Finding |
+|---|---|
+| Typical reel | ~30-160 views (avg ~75), reach ~ views, 0-5 likes, full-watch rate 0-6% |
+| Most views | Labrador joke 11-29 (157), Boston car-ride joke 11-13 (125), Bulldozer joke 11-23 (121), Doberman line art 11-22 (111), Corgi walkies joke 11-20 (108), Golden B 11-29 (107) |
+| Followers gained (video_new_followers) | Golden Retriever B 13, Chihuahua B 11-25 11, Great Dane B 9, Chihuahua B... and German Shepherd A 4; all other reels 0-5 |
+| Longest avg watch | Find-your-style B 4.5 s, Husky joke 12-10 4.1 s, Bulldozer joke 4.0 s |
+| Shares / comments | essentially zero |
+
+Takeaways: on TikTok the jokes (Post A) get the most views, and the "lovers, this one is yours" breed Post B reels convert best to followers (Golden, Chihuahua, Great Dane) despite high IG skip rates. Keep both formats; the hook change on Post B should add motion without dropping the breed callout. Windsor trial history is limited to 30 days, so re-pull every ~3 weeks and append here.
