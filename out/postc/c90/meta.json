@@ -1,0 +1,139 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102061@6aed2ef8_Red",
+   "raw": "102061",
+   "breed": "Boston Terrier",
+   "colour": "Red",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_wooden_studio_17_10.jpg",
+   "bgname": "Wooden Studio 17",
+   "fam": "hdri:studio:3",
+   "ratio": 4.7
+  },
+  {
+   "i": 1,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a1ff_Pink",
+   "raw": "135042",
+   "breed": "Doberman Pinscher",
+   "colour": "Pink",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_MetalPlates005.jpg",
+   "bgname": "Metal Plates 005",
+   "fam": "texture:x:3",
+   "ratio": 5.3
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102058@6ae6cae2_Soft Pink",
+   "raw": "102058",
+   "breed": "Standard Poodle",
+   "colour": "Soft Pink",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_winter_lake_01_10.jpg",
+   "bgname": "Winter Lake 01",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.3
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98424@6ae5859e_Charcoal",
+   "raw": "98424",
+   "breed": "Miniature Schnauzer",
+   "colour": "Charcoal",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Ivory002A.jpg",
+   "bgname": "Ivory 002 A",
+   "fam": "texture:x:0",
+   "ratio": 5.3
+  },
+  {
+   "i": 4,
+   "prod": "Tee A",
+   "cam": "100620@6ae57ac2_Sand",
+   "raw": "100620",
+   "breed": "Siberian Husky",
+   "colour": "Sand",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_wooden_studio_17_6.jpg",
+   "bgname": "Wooden Studio 17",
+   "fam": "hdri:studio:3",
+   "ratio": 11.4
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "102046@6ae6cb6c_Ash",
+   "raw": "102046",
+   "breed": "Rottweiler",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pa_MetalPlates007.jpg",
+   "bgname": "Metal Plates 007",
+   "fam": "texture:x:3",
+   "ratio": 7.7
+  },
+  {
+   "i": 6,
+   "prod": "Polo",
+   "cam": "102926@6ae7a322_White",
+   "raw": "102926",
+   "breed": "Bernese Mountain Dog",
+   "colour": "White",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_scythian_tombs_puresky_8.jpg",
+   "bgname": "Scythian Tombs (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.1
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.30185941043083897,
+ "shot_len": 0.9752380952380952,
+ "variant": "v5",
+ "hook_id": 0
+}

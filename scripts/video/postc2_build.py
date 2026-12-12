@@ -88,6 +88,7 @@ def pin_json(b,variant,prods,vid=None):
     if variant=="v5" and b!="dog": url=f"https://alphadogstyles.com/?utm_source=pinterest&utm_medium=social&utm_campaign={vid or 'pin'}#/design?breed={'_'.join(b.lower().split())}"   # unique URL per pin (Pinterest fresh-pin guidance) that opens the shop on THAT breed; the store reads #/design?breed=<slug>
     return dict(title=t,description=d,url=url)
 def build(vid,seed,music,variant="v5"):
+    global N                                                                          # 2026-12-12 fix at source: exclusion windows can leave only 7 distinct breeds; N follows the real shot count instead of crashing after the 45-min audit
     if variant in ("v1","v2","v3","v4") and not os.environ.get("C2_KEEP_VARIANT"): variant="v5"   # 2026-11-20: the generator prompt still passes v2; every Post B is now the breed-led v5 unless C2_KEEP_VARIANT=1 (A/B tests)
     rnd=random.Random(seed); od=f"out/postc/{vid}"; os.makedirs(od,exist_ok=True)
     pool=P1.pool(); cat=BM.Catalog(); allpool=list(pool); REDO=bool(os.environ.get('C2_REDO')); OLD=json.load(open(f'{od}/meta.json')) if REDO else None
@@ -166,6 +167,7 @@ def build(vid,seed,music,variant="v5"):
             g=C.garment_rgb(im,k); fr.append(dict(it=it,k=k,view=it.get("side"),prod=it["prod"],lum=BM.relL(g),rgb=g))
         seq=fr
     else: seq=order(fr,rnd)
+    N=len(seq)
     taken=set(taken0); fams=[]; shots=[]; meta=[]
     if os.environ.get("C2_DRY"):                                                       # selection-only dry run (2026-11-21): print the pick so seeds can be scored before the 3-minute render
         import collections

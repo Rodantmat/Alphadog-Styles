@@ -161,3 +161,5 @@
 - 2026-12-18 c88: mx745.mp3 "House Vibez" - Lily J [Electronic & House, style postB]
 - 2026-12-19 d4f_poodle_line_art: mx596.mp3 "Tauro" - Eugenio Mininni [Chill & Lo-fi, style d4]
 - 2026-12-19 c89: cc59387.mp3 "Movies" - OS50 [Funk & Disco, style postB]
+- 2026-12-20 d2g_shades_vs_ours: mx675.mp3 "Violin Uplift" - Francisco Alvear [Pop & Party, style d2]
+- 2026-12-20 c90: mx164.mp3 "Ode to Synths" - Alejandro Magaña (A. M.) [Electronic & House, style postB]

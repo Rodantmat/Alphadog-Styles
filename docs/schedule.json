@@ -806,6 +806,26 @@
     "note": "Border Collie lead; built 2026-12-11 with b_excl.py --no-a-breeds (window c87,c88; same-day A d4f colours Light Blue/Sand/White + product Hoodie + Poodle breeds excluded); postb_variety c87-c88-c89 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot (small chest emblems on 4 shots); V14 minor: Athletic Heather polo + Sport Grey tee (two greys) in one reel, back-view pool empty so some front-view persons"
    },
    "status": "A d4f_poodle_line_art + B c89 built, need scheduling"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "A": {
+    "video": "social/videos/d2g_shades_vs_ours.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Pop & Party",
+    "music": "mx675",
+    "note": "d2 shades vs ours (fallback for d7 which is hand-built; d2 least recently used automatable, not d4 of Dec 19): Shiba Inu tee Soft Cream big face / Yorkie polo Black emblem / German Shepherd tank Heather back / Golden wtank Tahiti Blue big face (+ end card Boxer wtank Light Orange back, Aussie dad hat, Beagle tee Navy back); bg pa_Plastic003; looped 9.7 s; caption social/videos/d2g_shades_vs_ours.caption.txt; builder engine/vidS2g.py; variation.py check OK; 6 fps sheet reviewed"
+   },
+   "B": {
+    "id": "c90",
+    "reel": "out/postc/c90/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx164",
+    "note": "Boston Terrier lead; built 2026-12-12 with b_excl.py + same-day A breeds (Shiba, Yorkie, GSD, Golden) and colours (Cream, Tahiti Blue, Navy...) excluded, window c88,c89; postb_variety c88-c89-c90 ok; 7 shots (exclusion windows left only 7 distinct breeds; builder N now follows real shot count); 10.1 s; 6 fps sheet reviewed, design visible in every shot; V14 minor: Pink dad hat + Soft Pink tee in one reel"
+   },
+   "status": "A d2g_shades_vs_ours + B c90 built, need scheduling"
   }
  ]
 }
