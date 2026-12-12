@@ -865,3 +865,11 @@
 - ALERT: none. Tomorrow (Dec 12) on Buffer: A d4e golden retriever (18:00Z) and B c81 (Dec 12 04:00Z) scheduled on all 4 apps.
 - Forced: none. Deleted: none. Retries: none. Repo: docs/schedule.json statuses updated for c85, d3f.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; channels full.
+
+## 2026-12-12T04:40Z Fri Dec 11 20:34 PT checker (Post B slot check, scheduled task)
+- Verify: buffer-run posts runs 48931609227 (acct1 IG+TikTok) and 48931610731 (acct2 FB+Pinterest), both success. Each 100-item window: 82 sent, 18 scheduled, 0 failed/error/stuck/overdue.
+- Dec 12 Post B 04:00Z (Shiba Inu lovers): sent on IG, TikTok, FB, Pinterest.
+- Dec 11 Post A 17:00Z (Corgi, Dachshund, Labrador and Poodle in shades): sent on IG, TikTok, FB, Pinterest.
+- Scheduled, all future, untouched: Dec 12 18:00Z (A, Golden Retriever) through Dec 16 17:00Z on all 4 apps.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
