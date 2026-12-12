@@ -745,7 +745,7 @@
     "music": "mx107",
     "note": "Cavalier King Charles Spaniel lead; built 2026-12-10 with b_excl.py --no-a-breeds (window c84,c85; same-day A d3f colours excluded; strict same-day-A breed exclusion infeasible, <8 shots); shares Border Collie, Great Dane, Dachshund with same-day A d3f; postb_variety c84-c85-c86 ok; 6 fps sheet reviewed, design visible in every shot"
    },
-   "status": "A d3f_scenery_mixed scheduled 2026-12-11 on all 4 apps (Dec 16 17:00Z, plans social/plan_20261211_c85_d3f_*). B c86 built, NOT scheduled: channels full at 10"
+   "status": "A d3f_scenery_mixed scheduled 2026-12-11 on all 4 apps (Dec 16 17:00Z, plans social/plan_20261211_c85_d3f_*). B c86 SCHEDULED 2026-12-12 on all 4 apps (Dec 17 04:00Z, plans social/plan_20261212_c86_frenchie_ig_tt.json + _fbpin.json, runs 49021345719/49021353134, re-list 49021638613/49021630893)"
   },
   {
    "date": "2026-12-17",
@@ -765,7 +765,7 @@
     "music": "cc58873",
     "note": "Miniature Schnauzer lead; built 2026-12-10 with b_excl.py --no-a-breeds (window c85,c86; same-day A frenchie colours excluded); postb_variety c85-c86-c87 ok; 6 fps sheet reviewed, design visible in every shot; shares Siberian Husky/Bernese/Schnauzer with Dec 16 A d3f (strict pool empty)"
    },
-   "status": "A laugh02_frenchie + B c87 built, need scheduling"
+   "status": "A laugh02_frenchie SCHEDULED 2026-12-12 on all 4 apps (Dec 17 17:00Z, same plans). B c87 built, NOT scheduled: channels full at 10 (Dec 18 04:00Z)"
   },
   {
    "date": "2026-12-18",

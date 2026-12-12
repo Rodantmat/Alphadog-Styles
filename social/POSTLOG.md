@@ -890,3 +890,14 @@
 - Scheduled, all future, untouched: Dec 13 04:00Z through Dec 16 17:00Z on all 4 apps (8 per channel, 2 free slots).
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-12T20:2x Z Sat Dec 12 12:2x PT Buffer fill run (scheduled task, date-order walk from Dec 13)
+- Verify: buffer-run posts runs 49020925956 (acct1 IG+TikTok) and 49020931076 (acct2 FB+Pinterest), both success. Each 100-item window: 80-84 sent, 16-20 scheduled, 0 failed/error/stuck/overdue. Past slots (Dec 12 04:00Z B, Dec 12 18:00Z A) sent on all 4 apps. Missed: none.
+- ADDED: Post B c86 (Dec 17 04:00Z, Cavalier King Charles Spaniel lead, mx107) and Post A laugh02_frenchie (Dec 17 17:00Z, laugh2, joke 'Snores until you leave', mx413) on all 4 apps. Plans social/plan_20261212_c86_frenchie_ig_tt.json and social/plan_20261212_c86_frenchie_fbpin.json (commit a5453210, pushed). Runs 49021345719 (acct1) and 49021353134 (acct2): all 8 RESULT scheduled.
+- Checks before scheduling: variation.py check laugh02_frenchie OK; postb_variety.py c84..c88 exit 0; mx107 and mx413 each appear only in their own music_log line, not reused. Colours: frenchie (Light Blue, Sport Grey, Light Orange, Dad Hat Khaki, Foam Pink Trim) vs c86 (Ash, Dark Chocolate, Dark Heather, Military Green, Red, Soft Cream): no shared colour. Products: both use tees and hoodies (shared type, noted, not a colour or design clash).
+- Re-list confirms (runs 49021638613 acct2, 49021630893 acct1): 10 scheduled per channel = FULL (Dec 13 04:00Z through Dec 17 17:00Z on all 4 apps).
+- NOT SCHEDULED (channel cap of 10 reached): B c87 (Dec 18 04:00Z, Miniature Schnauzer, cc58873), A d1g_rottweiler_treat (Dec 18 17:00Z, mx754), B c88 (Dec 19 04:00Z, Australian Shepherd, mx745), A d4f_poodle_line_art (Dec 19 17:00Z, mx596), B c89 (Dec 20 04:00Z, Border Collie, cc59387). All built; add as slots free after the Dec 13 and Dec 14 posts go out. c89 still carries the open V14 minor item (two greys in one reel): check before scheduling.
+- Look-alikes: none scheduled (no b01-b14 or m41-m53).
+- ALERT: none. Tomorrow (Dec 13) on Buffer: A d5f breed compilation (18:00Z) and B c83 (Dec 14 04:00Z). Built lead runs through Dec 19 A and Dec 20 B.
+- Forced: none. Deleted: none. Retries: none. Repo: docs/schedule.json statuses updated for c86 and laugh02_frenchie.
+- Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK. Result: posting OK; channels full.
