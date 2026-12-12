@@ -882,3 +882,11 @@
 - Scheduled, all future, untouched: Dec 12 18:00Z (A, Golden Retriever) on all 4 apps, through Dec 16 17:00Z.
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-12T18:40Z Sat Dec 12 10:34 PT checker (weekend Post A slot check, scheduled task)
+- Verify: buffer-run posts runs 49010899386 (acct1 IG+TikTok) and 49010896545 (acct2 FB+Pinterest), both success. Each 100-item window read: 0 failed/error/stuck/overdue.
+- Dec 12 Post A 18:00Z (Golden Retriever): sent on IG, TikTok, FB, Pinterest.
+- Dec 12 Post B 04:00Z (Shiba Inu lovers): sent on IG, TikTok, FB, Pinterest.
+- Scheduled, all future, untouched: Dec 13 04:00Z through Dec 16 17:00Z on all 4 apps (8 per channel, 2 free slots).
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
