@@ -763,9 +763,10 @@
     "slot": "20:00 PT",
     "theme": "Funk & Disco",
     "music": "cc58873",
-    "note": "Miniature Schnauzer lead; built 2026-12-10 with b_excl.py --no-a-breeds (window c85,c86; same-day A frenchie colours excluded); postb_variety c85-c86-c87 ok; 6 fps sheet reviewed, design visible in every shot; shares Siberian Husky/Bernese/Schnauzer with Dec 16 A d3f (strict pool empty)"
+    "note": "Miniature Schnauzer lead; built 2026-12-10 with b_excl.py --no-a-breeds (window c85,c86; same-day A frenchie colours excluded); postb_variety c85-c86-c87 ok; 6 fps sheet reviewed, design visible in every shot; shares Siberian Husky/Bernese/Schnauzer with Dec 16 A d3f (strict pool empty)",
+    "buffer": "SCHEDULED 2026-12-13 on all 4 apps (Dec 18 04:00Z, plans social/plan_20261213_c87_d1g_ig_tt.json + _fbpin.json; runs 49158577583/49158579692; re-list 49158923046/49158925138 confirms)"
    },
-   "status": "A laugh02_frenchie SCHEDULED 2026-12-12 on all 4 apps (Dec 17 17:00Z, same plans). B c87 built, NOT scheduled: channels full at 10 (Dec 18 04:00Z)"
+   "status": "A laugh02_frenchie SCHEDULED 2026-12-12 on all 4 apps (Dec 17 17:00Z). B c87 SCHEDULED 2026-12-13 on all 4 apps (Dec 18 04:00Z)"
   },
   {
    "date": "2026-12-18",
@@ -775,7 +776,8 @@
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Feel-good",
     "music": "mx754",
-    "note": "d1 gag (d7 hand-built -> fallback d1, least recently used): Rottweiler serious guard dog / hears 'treat' / stands and waves; polo Black 2BK small emblem, tank Heather 4HE back print, foam cap 2FB; bg pg_syferfontein_0d_clear_puresky_5; looped 12.2 s; variation check OK"
+    "note": "d1 gag (d7 hand-built -> fallback d1, least recently used): Rottweiler serious guard dog / hears 'treat' / stands and waves; polo Black 2BK small emblem, tank Heather 4HE back print, foam cap 2FB; bg pg_syferfontein_0d_clear_puresky_5; looped 12.2 s; variation check OK",
+    "buffer_status": "scheduled 2026-12-13 on all 4 apps (Dec 18 17:00Z, same plans; variation.py check OK; 6-fps and feed-crop frame review 2026-12-13 OK; product note: foam cap also in Dec 17 laugh02_frenchie, different colour and design, allowed for 3-item videos)"
    },
    "B": {
     "id": "c88",
@@ -785,7 +787,7 @@
     "music": "mx745",
     "note": "Australian Shepherd lead; variety c86-c88 ok"
    },
-   "status": "A + B c88 built, need scheduling"
+   "status": "A d1g_rottweiler_treat SCHEDULED 2026-12-13 on all 4 apps (Dec 18 17:00Z). B c88 built, NOT scheduled: channels full at 10 (Dec 19 04:00Z)"
   },
   {
    "date": "2026-12-19",
