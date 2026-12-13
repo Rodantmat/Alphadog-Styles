@@ -910,3 +910,11 @@
 - Scheduled, all future, untouched: Dec 14 through Dec 17 17:00Z on all 4 apps.
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (for the Dec 13 04:00Z slot). Result: OK.
+
+## 2026-12-13T18:39Z Sun Dec 13 10:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Verify: buffer-run posts runs 49147788301 (acct1 IG+TikTok, job 151187419097) and 49147798816 (acct2 FB+Pinterest, job 151187453149), both success. Each read: acct1 84 sent / 16 scheduled; acct2 84 sent / 16 scheduled; 0 failed, 0 error, 0 stuck, 0 overdue.
+- Post A slot Sun Dec 13 18:00Z (10:00 PT weekend): sent on IG, TikTok, FB, Pinterest.
+- Post B slot Dec 13 04:00Z (Sat 20:00 PT): sent on all 4.
+- Scheduled and future, untouched: Dec 14 04:00Z through Dec 17 17:00Z.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
