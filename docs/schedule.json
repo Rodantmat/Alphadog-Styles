@@ -828,6 +828,26 @@
     "note": "Boston Terrier lead; built 2026-12-12 with b_excl.py + same-day A breeds (Shiba, Yorkie, GSD, Golden) and colours (Cream, Tahiti Blue, Navy...) excluded, window c88,c89; postb_variety c88-c89-c90 ok; 7 shots (exclusion windows left only 7 distinct breeds; builder N now follows real shot count); 10.1 s; 6 fps sheet reviewed, design visible in every shot; V14 minor: Pink dad hat + Soft Pink tee in one reel"
    },
    "status": "A d2g_shades_vs_ours + B c90 built, need scheduling"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Mon",
+   "A": {
+    "video": "social/videos/laugh01_lab_leash.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Hip-hop & Trap",
+    "music": "mx589",
+    "note": "laugh4 new joke 'How does a Lab ask for a walk? / Brings the leash.' (JOKES.md #63), laugh track 430, bg pg_misty_dawn_0 (real dawn scenery), Lab merch tee black big face / hoodie sand back / tank navy emblem / wtank grey big face / foam cap white, 11.3 s, caption social/videos/laugh01_lab_leash.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK"
+   },
+   "B": {
+    "id": "c91",
+    "reel": "out/postc/c91/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Chill & Lo-fi",
+    "music": "mx764",
+    "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot"
+   },
+   "status": "A laugh01_lab_leash + B c91 built 2026-12-13 generator run, need scheduling"
   }
  ]
 }

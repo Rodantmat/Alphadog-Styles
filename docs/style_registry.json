@@ -950,5 +950,26 @@
   "joke": "",
   "laugh": "",
   "neon_color": ""
+ },
+ {
+  "date": "2026-12-21",
+  "model": "laugh4",
+  "type": "laugh4",
+  "name": "laugh01_lab_leash",
+  "breeds": [
+   "labrador_retriever"
+  ],
+  "merch": [
+   "tee/labrador_retriever/2BK",
+   "hoodie/labrador_retriever/3SA_back",
+   "tank/labrador_retriever/3NV",
+   "wtank/labrador_retriever/2HG",
+   "cap_foam/labrador_retriever/2FW"
+  ],
+  "bg_ids": [],
+  "music": "mx589",
+  "joke": "How does a Lab ask for a walk? / Brings the leash.",
+  "laugh": "430",
+  "neon_color": ""
  }
 ]

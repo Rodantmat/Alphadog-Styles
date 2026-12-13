@@ -163,3 +163,5 @@
 - 2026-12-19 c89: cc59387.mp3 "Movies" - OS50 [Funk & Disco, style postB]
 - 2026-12-20 d2g_shades_vs_ours: mx675.mp3 "Violin Uplift" - Francisco Alvear [Pop & Party, style d2]
 - 2026-12-20 c90: mx164.mp3 "Ode to Synths" - Alejandro Magaña (A. M.) [Electronic & House, style postB]
+- 2026-12-21 laugh01_lab_leash: mx589.mp3 "Grabbing" - Eugenio Mininni [Hip-hop & Trap, style laugh4]
+- 2026-12-21 c91: mx764.mp3 "Lo-Fi 02" - Lily J [Chill & Lo-fi, style postB]

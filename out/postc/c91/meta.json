@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "98429@6ae57b88_Maroon",
+   "raw": "98429",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Maroon",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_syferfontein_0d_clear_puresky_4.jpg",
+   "bgname": "Syferfontein 0d Clear (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 7.9
+  },
+  {
+   "i": 1,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a081_Stone",
+   "raw": "135042",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Stone",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Tiles015.jpg",
+   "bgname": "Tiles 015",
+   "fam": "texture:x:3",
+   "ratio": 7.0
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "100682@6ae57684_Light Blue",
+   "raw": "100682",
+   "breed": "Australian Shepherd",
+   "colour": "Light Blue",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_studio_kontrast_01_5.jpg",
+   "bgname": "Studio Kontrast 01",
+   "fam": "hdri:studio:5",
+   "ratio": 7.8
+  },
+  {
+   "i": 3,
+   "prod": "Polo",
+   "cam": "102236@6ae79f52_Athletic Heather",
+   "raw": "102236",
+   "breed": "German Shepherd",
+   "colour": "Athletic Heather",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Net003A.jpg",
+   "bgname": "Net 003 A",
+   "fam": "texture:x:0",
+   "ratio": 10.6
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "98427@6ae57d42_Military Green",
+   "raw": "98427",
+   "breed": "French Bulldog",
+   "colour": "Military Green",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_dusk_2_5.jpg",
+   "bgname": "Qwantani Dusk 2",
+   "fam": "hdri:outdoor:5",
+   "ratio": 3.4
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "92547@6ae6cbd1_Natural",
+   "raw": "92547",
+   "breed": "Cane Corso",
+   "colour": "Natural",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_MetalPlates004.jpg",
+   "bgname": "Metal Plates 004",
+   "fam": "texture:x:3",
+   "ratio": 6.6
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100617@6ae58ad9_Ice Grey",
+   "raw": "100617",
+   "breed": "English Bulldog",
+   "colour": "Ice Grey",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_studio_kontrast_01_6.jpg",
+   "bgname": "Studio Kontrast 01",
+   "fam": "hdri:studio:0",
+   "ratio": 7.8
+  },
+  {
+   "i": 7,
+   "prod": "Hoodie",
+   "cam": "98424@6ae5809b_Dark Chocolate",
+   "raw": "98424",
+   "breed": "Chihuahua",
+   "colour": "Dark Chocolate",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Footsteps002.jpg",
+   "bgname": "Footsteps 002",
+   "fam": "texture:x:0",
+   "ratio": 7.8
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.10448979591836777,
+ "shot_len": 1.1145578231292517,
+ "variant": "v5",
+ "hook_id": 1
+}
