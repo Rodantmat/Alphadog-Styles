@@ -780,12 +780,10 @@
     "buffer_status": "scheduled 2026-12-13 on all 4 apps (Dec 18 17:00Z, same plans; variation.py check OK; 6-fps and feed-crop frame review 2026-12-13 OK; product note: foam cap also in Dec 17 laugh02_frenchie, different colour and design, allowed for 3-item videos)"
    },
    "B": {
-    "id": "c88",
-    "reel": "out/postc/c88/reel.mp4",
+    "id": "c92",
+    "reel": "out/postc/c92/reel.mp4",
     "slot": "20:00 PT",
-    "theme": "Electronic & House",
-    "music": "mx745",
-    "note": "HELD 2026-12-14 (not scheduled): V1 colour clash with the previous Post B c87 (Navy tee vs Heather Navy hoodie, same colour family). Generator must rebuild with C2_NOCOL covering c87 colours, then schedule on the next free slot."
+    "note": "REBUILD IN PROGRESS: replaces c88 (V1 colour clash with c87)"
    },
    "status": "A d1g_rottweiler_treat SCHEDULED 2026-12-13 on all 4 apps (Dec 18 17:00Z). B c88 HELD: colour clash with c87, not scheduled; PT Dec 18 Post B is missing until rebuilt"
   },
@@ -800,12 +798,10 @@
     "note": "Scheduled 2026-12-14 on all 4 apps (Dec 19 18:00Z, Sat 10:00 PT). variation.py check OK; colours Light Blue/Sand/White share nothing with neighbouring Post B c88 (held) or c89; music mx596 used once."
    },
    "B": {
-    "id": "c89",
-    "reel": "out/postc/c89/reel.mp4",
+    "id": "c93",
+    "reel": "out/postc/c93/reel.mp4",
     "slot": "20:00 PT",
-    "theme": "Funk & Disco",
-    "music": "cc59387",
-    "note": "HELD 2026-12-14 (not scheduled): c89 shares Maroon, Athletic Heather and Forest/Forest Green with c87 (two posts earlier, the gap from held c88 makes them back-to-back); rebuild with C2_NOCOL covering c87 colours."
+    "note": "REBUILD IN PROGRESS: replaces c89 (colour clash with c87)"
    },
    "status": "A d4f_poodle_line_art SCHEDULED 2026-12-14 on all 4 apps (Dec 19 18:00Z). B c89 HELD (colour clash, see note); PT Dec 19 Post B missing until rebuilt"
   },
@@ -833,11 +829,12 @@
    "date": "2026-12-21",
    "weekday": "Mon",
    "A": {
-    "video": "social/videos/laugh01_lab_leash.mp4",
+    "video": "social/videos/laugh01_lab_leash_v2.mp4",
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Hip-hop & Trap",
     "music": "mx589",
-    "note": "laugh4 new joke 'How does a Lab ask for a walk? / Brings the leash.' (JOKES.md #63), laugh track 430, bg pg_misty_dawn_0 (real dawn scenery), Lab merch tee black big face / hoodie sand back / tank navy emblem / wtank grey big face / foam cap white, 11.3 s, caption social/videos/laugh01_lab_leash.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK"
+    "note": "laugh4 new joke 'How does a Lab ask for a walk? / Brings the leash.' (JOKES.md #63), laugh track 430, bg pg_misty_dawn_0 (real dawn scenery), Lab merch hoodie sport grey big face / foam cap blue trim / dad hat dark grey / mint wtank back (rebuilt 2026-12-14: replaces laugh01_lab_leash, Black+Navy clash with d2g Dec 20), 11.3 s, caption social/videos/laugh01_lab_leash.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK | replaces laugh01_lab_leash (colour clash with d2g)",
+    "caption": "social/videos/laugh01_lab_leash_v2.caption.txt"
    },
    "B": {
     "id": "c91",
@@ -847,7 +844,26 @@
     "music": "mx764",
     "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot"
    },
-   "status": "A laugh01_lab_leash + B c91 built, NOT scheduled: A shares Black + Navy with d2g (Dec 20); needs a colour change first. Check at the next run."
+   "status": "A rebuilt as laugh01_lab_leash_v2 (colour fix), built, needs scheduling; B c91 built, not scheduled"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tue",
+   "A": {
+    "video": "social/videos/d3g_scenery_mixed.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Chill & Lo-fi",
+    "music": "mx502",
+    "caption": "social/videos/d3g_scenery_mixed.caption.txt",
+    "note": "d3 scenery (fallback for d7 hand-built; LRU d5 infeasible: footage only supports the 6 breeds used Dec 13): corgi hoodie sand back, shih tzu tee forest, great dane wtank tahiti, dachshund polo navy, mini poodle tank white, pomeranian hoodie black back, cavalier wtank light orange back, pug tee asphalt back; 8 real scenery photos; looped 11.0 s; variation.py check OK; 6 fps sheet reviewed"
+   },
+   "B": {
+    "id": "c94",
+    "reel": "out/postc/c94/reel.mp4",
+    "slot": "20:00 PT",
+    "note": "PLANNED 2026-12-14, not yet built"
+   },
+   "status": "A built, needs scheduling"
   }
  ]
 }

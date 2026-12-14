@@ -955,21 +955,60 @@
   "date": "2026-12-21",
   "model": "laugh4",
   "type": "laugh4",
-  "name": "laugh01_lab_leash",
+  "name": "laugh01_lab_leash_v2",
   "breeds": [
    "labrador_retriever"
   ],
   "merch": [
-   "tee/labrador_retriever/2BK",
-   "hoodie/labrador_retriever/3SA_back",
-   "tank/labrador_retriever/3NV",
-   "wtank/labrador_retriever/2HG",
-   "cap_foam/labrador_retriever/2FW"
+   "hoodie/labrador_retriever/5GR",
+   "cap_foam/labrador_retriever/2FB",
+   "cap_dad/labrador_retriever/2DG",
+   "wtank/labrador_retriever/3MI_back"
   ],
   "bg_ids": [],
   "music": "mx589",
   "joke": "How does a Lab ask for a walk? / Brings the leash.",
   "laugh": "430",
+  "neon_color": ""
+ },
+ {
+  "date": "2026-12-22",
+  "model": "d3",
+  "type": "d3",
+  "name": "d3g_scenery_mixed",
+  "breeds": [
+   "pembroke_welsh_corgi",
+   "shih_tzu",
+   "great_dane",
+   "dachshund",
+   "mini_poodle",
+   "pomeranian",
+   "cavalier_king_charles_spaniel",
+   "pug"
+  ],
+  "merch": [
+   "hoodie/pembroke_welsh_corgi/4SA_back",
+   "tee/shih_tzu/1FO",
+   "wtank/great_dane/4TB",
+   "polo/dachshund/3NV",
+   "tank/mini_poodle/5WH",
+   "hoodie/pomeranian/1BK_back",
+   "wtank/cavalier_king_charles_spaniel/1LO_back",
+   "tee/pug/1AP_back"
+  ],
+  "bg_ids": [
+   "pg_cliffside_7.jpg",
+   "pg_modern_buildings_night_11.jpg",
+   "pg_symmetrical_garden_6.jpg",
+   "pg_qwantani_dusk_2_5.jpg",
+   "pg_blue_lagoon_10.jpg",
+   "pg_mealie_road_8.jpg",
+   "pg_limehouse_5.jpg",
+   "pg_autumn_field_puresky_4.jpg"
+  ],
+  "music": "mx502",
+  "joke": "",
+  "laugh": "",
   "neon_color": ""
  }
 ]
