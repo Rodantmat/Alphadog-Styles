@@ -928,3 +928,11 @@
 - ALERT: none. Tomorrow (Dec 14) on Buffer: B c83 (04:00Z) and A laugh01_chihuahua_cafe (17:00Z). Built lead runs through Dec 20 A+B.
 - Repo: push URL changed to github.com/Rodantmat/Alphadog-Styles.git (old URL reports moved). Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG OK, TikTok OK, FB OK, Pinterest OK (new Dec 18 items scheduled, channels full). Result: posting OK; channels full.
+
+## 2026-12-14T05:05Z Sun Dec 13 20:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz): ALERT
+- Verify: buffer-run posts runs 49213441381 (acct1) and 49213449452 (acct2), both success. acct1: 81 sent / 18 scheduled / 1 error. acct2: 82 sent / 18 scheduled / 0 error.
+- Slot Dec 14 04:00Z (Sat Dec 13 20:00 PT Post B, c83 Beagle): TikTok SENT, Facebook SENT, Pinterest SENT. Instagram ERROR (not sent).
+- Instagram errors: (1) "Instagram rejected the media without giving a reason" (item 6b1a3e92563a660e279ebb06, deleted). (2) forced plan social/plan_force_20261214_0442_1.json, due 04:46Z: "Meta outage ... Request failed with status code 500" (item 6b1f74115f81751efe4b384a, deleted). (3) retry social/plan_force_20261214_0455_2.json, due 04:59Z: same Meta 500 error (item 6b1f7727bee0e9daae21b63d, left in error state).
+- Forced: 2 IG plan attempts plus 1 retry, all failed. Retry limit reached, so no further attempts.
+- Final status per app for the Dec 14 04:00Z slot: IG NOT SENT (ALERT), TikTok sent, FB sent, Pinterest sent.
+- Future items untouched: Dec 14 17:00Z Chihuahua A scheduled on all 4 apps.
