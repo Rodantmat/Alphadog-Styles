@@ -940,3 +940,11 @@
 ## 2026-12-14T06:41Z Dec 14 04:00Z Post B c83 Instagram recovery (supervisor session)
 - Instagram copy of c83 (Beagle) errored 4 times (media rejected, then Buffer "Meta outage ... Failed to create media container ... status code 500"). TikTok, FB, Pinterest had sent at 04:00Z.
 - 5th attempt: deleted errored item 6b1f8118cc218f1d97ebe187, plan social/plan_force_20261214_0625_5.json (due 06:28Z, same caption and reel out/postc/c83). Buffer listing at 06:40Z: item 6b1f8c575f81751efe51a027 SENT on Instagram (06:28Z). c83 now sent on all 4 apps. Result: OK (IG delayed 2.5 h by Meta-side 500s).
+
+## 2026-12-14T17:40Z Mon Dec 14 09:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Verify: buffer-run posts runs 49349757144 (acct1 IG+TikTok, job 151867468612) and 49349771710 (acct2 FB+Pinterest, job 151867510774), both success. Each read: 100 items; acct1 42 sent / 8 scheduled; acct2 42 sent / 8 scheduled; 0 failed, 0 error, 0 stuck, 0 overdue.
+- Post A slot Mon Dec 14 17:00Z (9:00 PT, laugh01_chihuahua_cafe): sent on IG, TikTok, FB, Pinterest.
+- Post B slot Dec 14 04:00Z (c83 Beagle): sent on all 4 (Instagram via the 06:28Z recovery, earlier ALERT resolved).
+- Scheduled and future, untouched: Dec 15 04:00Z through Dec 18 17:00Z, 8 per channel.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
