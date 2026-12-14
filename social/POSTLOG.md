@@ -936,3 +936,7 @@
 - Forced: 2 IG plan attempts plus 1 retry, all failed. Retry limit reached, so no further attempts.
 - Final status per app for the Dec 14 04:00Z slot: IG NOT SENT (ALERT), TikTok sent, FB sent, Pinterest sent.
 - Future items untouched: Dec 14 17:00Z Chihuahua A scheduled on all 4 apps.
+
+## 2026-12-14T06:41Z Dec 14 04:00Z Post B c83 Instagram recovery (supervisor session)
+- Instagram copy of c83 (Beagle) errored 4 times (media rejected, then Buffer "Meta outage ... Failed to create media container ... status code 500"). TikTok, FB, Pinterest had sent at 04:00Z.
+- 5th attempt: deleted errored item 6b1f8118cc218f1d97ebe187, plan social/plan_force_20261214_0625_5.json (due 06:28Z, same caption and reel out/postc/c83). Buffer listing at 06:40Z: item 6b1f8c575f81751efe51a027 SENT on Instagram (06:28Z). c83 now sent on all 4 apps. Result: OK (IG delayed 2.5 h by Meta-side 500s).
