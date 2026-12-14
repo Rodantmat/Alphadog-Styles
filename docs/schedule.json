@@ -785,9 +785,9 @@
     "slot": "20:00 PT",
     "theme": "Electronic & House",
     "music": "mx745",
-    "note": "Australian Shepherd lead; variety c86-c88 ok"
+    "note": "HELD 2026-12-14 (not scheduled): V1 colour clash with the previous Post B c87 (Navy tee vs Heather Navy hoodie, same colour family). Generator must rebuild with C2_NOCOL covering c87 colours, then schedule on the next free slot."
    },
-   "status": "A d1g_rottweiler_treat SCHEDULED 2026-12-13 on all 4 apps (Dec 18 17:00Z). B c88 built, NOT scheduled: channels full at 10 (Dec 19 04:00Z)"
+   "status": "A d1g_rottweiler_treat SCHEDULED 2026-12-13 on all 4 apps (Dec 18 17:00Z). B c88 HELD: colour clash with c87, not scheduled; PT Dec 18 Post B is missing until rebuilt"
   },
   {
    "date": "2026-12-19",
@@ -797,7 +797,7 @@
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Chill & Lo-fi",
     "music": "mx596",
-    "note": "d4 line-art hoodies, Poodle (fallback for d7 which is hand-built, per generator rule; d4 least recently used automatable besides d2): hoodie 1LB_back light blue / 1SA_back sand / 1WH white; bgs pa_Marble015 draw, pa_RoofingTiles013B, pa_Leather009, pa_Metal030; looped 12.2 s; caption social/videos/d4f_poodle_line_art.caption.txt; variation.py check OK; contact sheet reviewed; cfg social/cfg/d4f_poodle.json"
+    "note": "Scheduled 2026-12-14 on all 4 apps (Dec 19 18:00Z, Sat 10:00 PT). variation.py check OK; colours Light Blue/Sand/White share nothing with neighbouring Post B c88 (held) or c89; music mx596 used once."
    },
    "B": {
     "id": "c89",
@@ -805,9 +805,9 @@
     "slot": "20:00 PT",
     "theme": "Funk & Disco",
     "music": "cc59387",
-    "note": "Border Collie lead; built 2026-12-11 with b_excl.py --no-a-breeds (window c87,c88; same-day A d4f colours Light Blue/Sand/White + product Hoodie + Poodle breeds excluded); postb_variety c87-c88-c89 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot (small chest emblems on 4 shots); V14 minor: Athletic Heather polo + Sport Grey tee (two greys) in one reel, back-view pool empty so some front-view persons"
+    "note": "HELD 2026-12-14 (not scheduled): c89 shares Maroon, Athletic Heather and Forest/Forest Green with c87 (two posts earlier, the gap from held c88 makes them back-to-back); rebuild with C2_NOCOL covering c87 colours."
    },
-   "status": "A d4f_poodle_line_art + B c89 built, need scheduling"
+   "status": "A d4f_poodle_line_art SCHEDULED 2026-12-14 on all 4 apps (Dec 19 18:00Z). B c89 HELD (colour clash, see note); PT Dec 19 Post B missing until rebuilt"
   },
   {
    "date": "2026-12-20",
@@ -817,7 +817,7 @@
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Pop & Party",
     "music": "mx675",
-    "note": "d2 shades vs ours (fallback for d7 which is hand-built; d2 least recently used automatable, not d4 of Dec 19): Shiba Inu tee Soft Cream big face / Yorkie polo Black emblem / German Shepherd tank Heather back / Golden wtank Tahiti Blue big face (+ end card Boxer wtank Light Orange back, Aussie dad hat, Beagle tee Navy back); bg pa_Plastic003; looped 9.7 s; caption social/videos/d2g_shades_vs_ours.caption.txt; builder engine/vidS2g.py; variation.py check OK; 6 fps sheet reviewed"
+    "note": "Scheduled 2026-12-14 on all 4 apps (Dec 20 18:00Z, Sun 10:00 PT). variation.py check OK (d2 after d4, no shared product/colour family with d4f). Shares Black and Navy with the 2026-12-21 A laugh01_lab_leash: that one needs a colour change before it is scheduled."
    },
    "B": {
     "id": "c90",
@@ -827,7 +827,7 @@
     "music": "mx164",
     "note": "Boston Terrier lead; built 2026-12-12 with b_excl.py + same-day A breeds (Shiba, Yorkie, GSD, Golden) and colours (Cream, Tahiti Blue, Navy...) excluded, window c88,c89; postb_variety c88-c89-c90 ok; 7 shots (exclusion windows left only 7 distinct breeds; builder N now follows real shot count); 10.1 s; 6 fps sheet reviewed, design visible in every shot; V14 minor: Pink dad hat + Soft Pink tee in one reel"
    },
-   "status": "A d2g_shades_vs_ours + B c90 built, need scheduling"
+   "status": "A d2g_shades_vs_ours SCHEDULED 2026-12-14 on all 4 apps (Dec 20 18:00Z). B c90 not yet scheduled (channels full at 10 after this run; next free slot)"
   },
   {
    "date": "2026-12-21",
@@ -847,7 +847,7 @@
     "music": "mx764",
     "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot"
    },
-   "status": "A laugh01_lab_leash + B c91 built 2026-12-13 generator run, need scheduling"
+   "status": "A laugh01_lab_leash + B c91 built, NOT scheduled: A shares Black + Navy with d2g (Dec 20); needs a colour change first. Check at the next run."
   }
  ]
 }
