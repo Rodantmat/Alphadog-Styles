@@ -783,9 +783,11 @@
     "id": "c92",
     "reel": "out/postc/c92/reel.mp4",
     "slot": "20:00 PT",
-    "note": "REBUILD IN PROGRESS: replaces c88 (V1 colour clash with c87)"
+    "note": "replaces c88 (V1 colour clash with c87: Navy tee vs Heather Navy hoodie). English Bulldog lead, seed 9206; built 2026-12-14 with b_excl-style exclusions (window c86,c87,c90; NOCOL c87+A colours); 6 fps sheet reviewed",
+    "theme": "Electronic & House",
+    "music": "mx143"
    },
-   "status": "A d1g_rottweiler_treat SCHEDULED 2026-12-13 on all 4 apps (Dec 18 17:00Z). B c88 HELD: colour clash with c87, not scheduled; PT Dec 18 Post B is missing until rebuilt"
+   "status": "A d1g_rottweiler_treat SCHEDULED 2026-12-13 on all 4 apps (Dec 18 17:00Z) | B c92 built, needs scheduling (replaces c88)"
   },
   {
    "date": "2026-12-19",
@@ -801,9 +803,11 @@
     "id": "c93",
     "reel": "out/postc/c93/reel.mp4",
     "slot": "20:00 PT",
-    "note": "REBUILD IN PROGRESS: replaces c89 (colour clash with c87)"
+    "note": "replaces c89 (colour clash with c87/c92 neighbours). Beagle lead, seed 9314; built 2026-12-14 with b_excl.py --no-a-breeds (pool of fresh breeds empty otherwise) and next-morning-A colours Forest/Forest Green/Heather Navy relaxed (only 8 colours left); 6 fps sheet reviewed",
+    "theme": "Funk & Disco",
+    "music": "mx1130"
    },
-   "status": "A d4f_poodle_line_art SCHEDULED 2026-12-14 on all 4 apps (Dec 19 18:00Z). B c89 HELD (colour clash, see note); PT Dec 19 Post B missing until rebuilt"
+   "status": "A d4f_poodle_line_art SCHEDULED 2026-12-14 on all 4 apps (Dec 19 18:00Z) | B c93 built, needs scheduling (replaces c89)"
   },
   {
    "date": "2026-12-20",
@@ -861,9 +865,11 @@
     "id": "c94",
     "reel": "out/postc/c94/reel.mp4",
     "slot": "20:00 PT",
-    "note": "PLANNED 2026-12-14, not yet built"
+    "note": "Pembroke Welsh Corgi lead, seed 9404; built 2026-12-14 with b_excl.py --no-a-breeds (same-day A d3g uses 8 small/other breeds; otherwise only 6 shots); window c90,c91; 6 fps sheet reviewed",
+    "theme": "Feel-good",
+    "music": "cc29814"
    },
-   "status": "A built, needs scheduling"
+   "status": "A d3g_scenery_mixed + B c94 built, needs scheduling"
   }
  ]
 }

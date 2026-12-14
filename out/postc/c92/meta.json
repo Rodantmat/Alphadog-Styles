@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102060@6ae6cbc9_Soft Cream",
+   "raw": "102060",
+   "breed": "English Bulldog",
+   "colour": "Soft Cream",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_circus_maximus_2_6.jpg",
+   "bgname": "Circus Maximus 2",
+   "fam": "hdri:outdoor:3",
+   "ratio": 5.6
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "97992@6ae58506_Military Green",
+   "raw": "97992",
+   "breed": "Australian Shepherd",
+   "colour": "Military Green",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Porcelain002.jpg",
+   "bgname": "Porcelain 002",
+   "fam": "texture:x:0",
+   "ratio": 6.2
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102062@6ae6cb90_Ash",
+   "raw": "102062",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Ash",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_the_sky_is_on_fire_5.jpg",
+   "bgname": "The Sky Is On Fire",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.0
+  },
+  {
+   "i": 3,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a417_Pink",
+   "raw": "135042",
+   "breed": "Chihuahua",
+   "colour": "Pink",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Marble002.jpg",
+   "bgname": "Marble 002",
+   "fam": "texture:x:3",
+   "ratio": 10.0
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "92579@6ae6c9ea_Natural",
+   "raw": "92579",
+   "breed": "French Bulldog",
+   "colour": "Natural",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_05_8.jpg",
+   "bgname": "Ferndale Studio 05",
+   "fam": "hdri:studio:4",
+   "ratio": 6.1
+  },
+  {
+   "i": 5,
+   "prod": "Hoodie",
+   "cam": "98425@6ae5780b_Dark Chocolate",
+   "raw": "98425",
+   "breed": "Boxer",
+   "colour": "Dark Chocolate",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_ChristmasTreeOrnament020.jpg",
+   "bgname": "Christmas Tree Ornament 020",
+   "fam": "texture:x:4",
+   "ratio": 7.7
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100616@6ae58f97_Sport Grey",
+   "raw": "100616",
+   "breed": "Cane Corso",
+   "colour": "Sport Grey",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_studio_small_06_7.jpg",
+   "bgname": "Studio Small 06",
+   "fam": "hdri:indoor:3",
+   "ratio": 6.2
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "92547@6aed2eec_Dark Grey Heather",
+   "raw": "92547",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Dark Grey Heather",
+   "design": "",
+   "style": "Other",
+   "kind": "flat",
+   "bg": "pa_Ivory001B.jpg",
+   "bgname": "Ivory 001 B",
+   "fam": "texture:x:0",
+   "ratio": 6.4
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.18575963718820893,
+ "shot_len": 1.0681179138321995,
+ "variant": "v5",
+ "hook_id": 2
+}
