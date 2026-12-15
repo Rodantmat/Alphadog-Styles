@@ -783,11 +783,11 @@
     "id": "c92",
     "reel": "out/postc/c92/reel.mp4",
     "slot": "20:00 PT",
-    "note": "replaces c88 (V1 colour clash with c87: Navy tee vs Heather Navy hoodie). English Bulldog lead, seed 9206; built 2026-12-14 with b_excl-style exclusions (window c86,c87,c90; NOCOL c87+A colours); 6 fps sheet reviewed",
+    "note": "replaces c88 (V1 colour clash with c87: Navy tee vs Heather Navy hoodie). English Bulldog lead, seed 9206; built 2026-12-14 with b_excl-style exclusions (window c86,c87,c90; NOCOL c87+A colours); 6 fps sheet reviewed | 2026-12-15: SCHEDULED on all 4 apps (due Dec 19 04:00Z), plan social/plan_20261215_c92_c93_*",
     "theme": "Electronic & House",
     "music": "mx143"
    },
-   "status": "A d1g_rottweiler_treat SCHEDULED 2026-12-13 on all 4 apps (Dec 18 17:00Z) | B c92 built, needs scheduling (replaces c88)"
+   "status": "A d1g_rottweiler_treat SCHEDULED 2026-12-13 on all 4 apps (Dec 18 17:00Z) | B c92 SCHEDULED 2026-12-15 on all 4 apps (Dec 19 04:00Z)"
   },
   {
    "date": "2026-12-19",
@@ -803,11 +803,11 @@
     "id": "c93",
     "reel": "out/postc/c93/reel.mp4",
     "slot": "20:00 PT",
-    "note": "replaces c89 (colour clash with c87/c92 neighbours). Beagle lead, seed 9314; built 2026-12-14 with b_excl.py --no-a-breeds (pool of fresh breeds empty otherwise) and next-morning-A colours Forest/Forest Green/Heather Navy relaxed (only 8 colours left); 6 fps sheet reviewed",
+    "note": "replaces c89 (colour clash with c87/c92 neighbours). Beagle lead, seed 9314; built 2026-12-14 with b_excl.py --no-a-breeds (pool of fresh breeds empty otherwise) and next-morning-A colours Forest/Forest Green/Heather Navy relaxed (only 8 colours left); 6 fps sheet reviewed | 2026-12-15: SCHEDULED on all 4 apps (due Dec 20 04:00Z), plan social/plan_20261215_c92_c93_*",
     "theme": "Funk & Disco",
     "music": "mx1130"
    },
-   "status": "A d4f_poodle_line_art SCHEDULED 2026-12-14 on all 4 apps (Dec 19 18:00Z) | B c93 built, needs scheduling (replaces c89)"
+   "status": "A d4f_poodle_line_art SCHEDULED 2026-12-14 on all 4 apps (Dec 19 18:00Z) | B c93 SCHEDULED 2026-12-15 on all 4 apps (Dec 20 04:00Z)"
   },
   {
    "date": "2026-12-20",

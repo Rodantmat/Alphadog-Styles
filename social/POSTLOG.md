@@ -994,3 +994,13 @@
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
 - Scheduled and future, untouched: 8 per channel, Dec 16 04:00Z through Dec 20 18:00Z.
 - Open gap (not a missed post): no Post B for Dec 19 04:00Z (Dec 18 20:00 PT) or Dec 20 04:00Z (Dec 19 20:00 PT); the 2 free slots per channel can be filled by the auto-scheduler.
+
+## 2026-12-15T20:40Z Tue Dec 15 12:40 PT scheduler (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Verify: buffer-run posts runs 49637690317 (acct2 FB+Pinterest) and 49637693676 (acct1 IG+TikTok), both success. Each read: 100 items; 80 sent / 20 scheduled; 0 failed, 0 error. Every past-due post is sent (last: Dec 15 04:00Z Rottweiler B, Dec 15 17:00Z Pug neon A).
+- Schedule: B c92 (English Bulldog, mx143 Electronic & House, due Dec 19 04:00Z = Dec 18 20:00 PT) and B c93 (Beagle, mx1130 Funk & Disco, due Dec 20 04:00Z = Dec 19 20:00 PT) added on all 4 apps. These were the two open Post B gaps. Plans social/plan_20261215_c92_c93_ig_tt.json (run 49639625907) and social/plan_20261215_c92_c93_fbpin.json (run 49639630001), all 8 RESULT scheduled.
+- Re-list runs 49640834620 (acct2) and 49640830615 (acct1): 10 scheduled per channel (Dec 16 04:00Z through Dec 20 18:00Z), 0 failed. Channels are FULL.
+- Checks before scheduling: postb_variety.py c85 c86 c87 c92 c93 ok; no banned breeds; no breed shared with neighbours; no exact colour shared with neighbours (Military Green vs Forest Green is adjacent-day in the same green family, not in the b_excl family list); mx143 and mx1130 each appear only in their own music_log line; no look-alikes (b01-b14, m41-m53) scheduled.
+- Not scheduled (channels full, built and waiting): B c90 (Dec 21 04:00Z), B c91 (Dec 22 04:00Z), A laugh01_lab_leash_v2 (Dec 21 17:00Z), A d3g_scenery_mixed + B c94 (Dec 22). Auto-scheduler fills them as slots free.
+- Lead: built A and B through Dec 22. Tomorrow (Dec 16) fully scheduled, no ALERT.
+- Forced: none. Deleted: none. Retries: none. Repo push: github.com/Rodantmat/Alphadog-Styles.git (remote redirect warning only).
+- Final status per app: IG sent through Dec 15, scheduled 10 to Dec 20 18:00Z; TikTok same; FB same; Pinterest same. Result: OK.
