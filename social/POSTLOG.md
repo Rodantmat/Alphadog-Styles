@@ -984,3 +984,13 @@
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
 - Scheduled and future, untouched: 8 per channel, Dec 16 04:00Z through Dec 20 18:00Z.
 - Open gap (not a missed post): no Post B scheduled for Dec 19 04:00Z (Dec 18 20:00 PT) or Dec 20 04:00Z (Dec 19 20:00 PT). Channels hold 8 of 10, so the auto-scheduler can fill these now.
+
+## 2026-12-15T18:41Z Tue Dec 15 10:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Verify: buffer-run posts runs 49617054554 (acct1 IG+TikTok, job 152801798476) and 49617070665 (acct2 FB+Pinterest, job 152801853539), both success. Each read: 100 items; 84 sent / 16 scheduled; 0 failed, 0 error, 0 stuck, 0 overdue.
+- Post B slot Dec 15 04:00Z (Dec 14 20:00 PT, Rottweiler c84): sent on IG, TikTok, FB, Pinterest.
+- Post A slot Dec 15 17:00Z (Dec 15 09:00 PT, Pug neon d6f_neon_pug): sent on IG, TikTok, FB, Pinterest.
+- Dec 14 Beagle Instagram (previously in error) shows sent at 2026-12-14T06:28Z.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+- Scheduled and future, untouched: 8 per channel, Dec 16 04:00Z through Dec 20 18:00Z.
+- Open gap (not a missed post): no Post B for Dec 19 04:00Z (Dec 18 20:00 PT) or Dec 20 04:00Z (Dec 19 20:00 PT); the 2 free slots per channel can be filled by the auto-scheduler.
