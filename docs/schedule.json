@@ -870,6 +870,27 @@
     "music": "cc29814"
    },
    "status": "A d3g_scenery_mixed + B c94 built, needs scheduling"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wed",
+   "A": {
+    "video": "social/videos/d6g_neon_doberman.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Electronic & House",
+    "music": "mx58",
+    "caption": "social/videos/d6g_neon_doberman.caption.txt",
+    "note": "d6 neon (fallback for d7 hand-built; LRU d5 infeasible): ONE new breed Doberman, dad cap Stone, violet art + amber text on real dark brick pa_Bricks075B; looped 11.6 s; variation.py check OK; 6 fps sheet reviewed"
+   },
+   "B": {
+    "id": "c95",
+    "reel": "out/postc/c95/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Funk & Disco",
+    "music": "mx860",
+    "note": "Boston Terrier lead, seed 9502, built 2026-12-15 with b_excl.py 12-23 (+Soft Cream/Natural nocol); postb_variety c91 c94 c95 ok; first build (stone dad hat vs A cap) discarded; 8 shots reviewed at 4 fps"
+   },
+   "status": "A d6g_neon_doberman + B c95 built, needs scheduling"
   }
  ]
 }

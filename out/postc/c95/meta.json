@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102054@6ae6ce26_Sand Dune",
+   "raw": "102054",
+   "breed": "Boston Terrier",
+   "colour": "Sand Dune",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_modern_buildings_night_8.jpg",
+   "bgname": "Modern Buildings Night",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.7
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98426@6ae578da_Dark Chocolate",
+   "raw": "98426",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Dark Chocolate",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_ChristmasTreeOrnament020.jpg",
+   "bgname": "Christmas Tree Ornament 020",
+   "fam": "texture:x:4",
+   "ratio": 7.3
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "92583@6ae6bc73_Light Blue",
+   "raw": "92583",
+   "breed": "Rottweiler",
+   "colour": "Light Blue",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_studio_small_05_7.jpg",
+   "bgname": "Studio Small 05",
+   "fam": "hdri:indoor:4",
+   "ratio": 7.3
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "97993@6ae58a5e_Black",
+   "raw": "97993",
+   "breed": "Standard Poodle",
+   "colour": "Black",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_CorrugatedSteel007A.jpg",
+   "bgname": "Corrugated Steel 007 A",
+   "fam": "texture:x:3",
+   "ratio": 6.1
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "111847@6ae58584_White",
+   "raw": "111847",
+   "breed": "Miniature Schnauzer",
+   "colour": "White",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_goegap_4.jpg",
+   "bgname": "Goegap",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.8
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "102046@6aed2ef0_Asphalt",
+   "raw": "102046",
+   "breed": "Boxer",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "folded",
+   "bg": "pa_ChristmasTreeOrnament013.jpg",
+   "bgname": "Christmas Tree Ornament 013",
+   "fam": "texture:x:0",
+   "ratio": 6.2
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100620@6ae57bb9_Military Green",
+   "raw": "100620",
+   "breed": "Border Collie",
+   "colour": "Military Green",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_kloofendal_28d_misty_0.jpg",
+   "bgname": "Kloofendal 28d Misty",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.3
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102044@6aed2f16_Forest",
+   "raw": "102044",
+   "breed": "Siberian Husky",
+   "colour": "Forest",
+   "design": "",
+   "style": "Other",
+   "kind": "flat",
+   "bg": "pa_Tiles005.jpg",
+   "bgname": "Tiles 005",
+   "fam": "texture:x:3",
+   "ratio": 7.4
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.2321995464852688,
+ "shot_len": 1.0216780045351472,
+ "variant": "v5",
+ "hook_id": 1
+}

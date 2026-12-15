@@ -1010,5 +1010,22 @@
   "joke": "",
   "laugh": "",
   "neon_color": ""
+ },
+ {
+  "date": "2026-12-23",
+  "model": "d6",
+  "name": "d6g_neon_doberman",
+  "breeds": [
+   "doberman_pinscher"
+  ],
+  "merch": [
+   "cap_dad/doberman_pinscher/2DS"
+  ],
+  "bg_ids": [],
+  "music": "mx58",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "violet art + amber text on real dark brick wall",
+  "type": "d6"
  }
 ]
