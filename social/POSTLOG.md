@@ -1015,3 +1015,10 @@
 - Future items untouched: Dec 17 04:00Z through Dec 20 18:00Z, 4 apps each.
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-16T18:41Z Wed Dec 16 10:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: Dec 16 Post A 9:00 PT (17:00Z, "Which one is yours?" line-art) sent on IG, TikTok, FB, Pinterest.
+- Listings: runs 49873936422 (acct1 IG+TikTok, job 153691308447) and 49873940736 (acct2 FB+Pinterest, job 153691323526), both success, 100 items each read. Each account: 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue.
+- Future items untouched (scheduled items all after now).
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
