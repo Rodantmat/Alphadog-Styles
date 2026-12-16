@@ -834,13 +834,13 @@
    "date": "2026-12-21",
    "weekday": "Mon",
    "A": {
-    "video": "social/videos/laugh01_lab_leash_v2.mp4",
+    "video": "social/videos/laugh01_lab_leash_v3.mp4",
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Hip-hop & Trap",
     "music": "mx589",
-    "note": "laugh4 new joke 'How does a Lab ask for a walk? / Brings the leash.' (JOKES.md #63), laugh track 430, bg pg_misty_dawn_0 (real dawn scenery), Lab merch hoodie sport grey big face / foam cap blue trim / dad hat dark grey / mint wtank back (rebuilt 2026-12-14: replaces laugh01_lab_leash, Black+Navy clash with d2g Dec 20), 11.3 s, caption social/videos/laugh01_lab_leash.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK | replaces laugh01_lab_leash (colour clash with d2g)",
-    "caption": "social/videos/laugh01_lab_leash_v2.caption.txt",
-    "buffer_status": "HELD 2026-12-16, NOT scheduled: laugh01_lab_leash_v2 repeats product (wtank) + design (Line Art Heart · Emblem + Back) + view (back) of the previous day's Boxer wtank back (d2g, Dec 20). Generator must rebuild with a different wtank design/view for the lab video. Date slot empty until then."
+    "note": "laugh4 joke #63 'How does a Lab ask for a walk? / Brings the leash.', laugh 430, bg pg_misty_dawn_0, Lab merch hoodie sport grey big face / foam cap blue trim / dad cap dark grey / tee light blue BACK print (design 4); 10.8 s; replaces laugh01_lab_leash_v2 (wtank + design 3 back repeated Boxer wtank of Dec 20); 6 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
+    "caption": "social/videos/laugh01_lab_leash_v3.caption.txt",
+    "buffer_status": "built 2026-12-16, needs scheduling"
    },
    "B": {
     "id": "c91",
@@ -851,7 +851,7 @@
     "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
     "buffer": "SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_ig_tt.json + _fbpin.json)"
    },
-   "status": "A laugh01_lab_leash_v2 HELD (rule break, see buffer_status; generator to rebuild) | B c91 SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_*)"
+   "status": "A laugh01_lab_leash_v3 built, needs scheduling | B c91 SCHEDULED"
   },
   {
    "date": "2026-12-22",
