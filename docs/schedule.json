@@ -825,9 +825,10 @@
     "slot": "20:00 PT",
     "theme": "Electronic & House",
     "music": "mx164",
-    "note": "Boston Terrier lead; built 2026-12-12 with b_excl.py + same-day A breeds (Shiba, Yorkie, GSD, Golden) and colours (Cream, Tahiti Blue, Navy...) excluded, window c88,c89; postb_variety c88-c89-c90 ok; 7 shots (exclusion windows left only 7 distinct breeds; builder N now follows real shot count); 10.1 s; 6 fps sheet reviewed, design visible in every shot; V14 minor: Pink dad hat + Soft Pink tee in one reel"
+    "note": "Boston Terrier lead; built 2026-12-12 with b_excl.py + same-day A breeds (Shiba, Yorkie, GSD, Golden) and colours (Cream, Tahiti Blue, Navy...) excluded, window c88,c89; postb_variety c88-c89-c90 ok; 7 shots (exclusion windows left only 7 distinct breeds; builder N now follows real shot count); 10.1 s; 6 fps sheet reviewed, design visible in every shot; V14 minor: Pink dad hat + Soft Pink tee in one reel",
+    "buffer": "SCHEDULED 2026-12-16 on all 4 apps (Dec 21 04:00Z, plans social/plan_20261216_c90_c91_ig_tt.json + _fbpin.json; runs 49895630140/49895614262 all scheduled)"
    },
-   "status": "A d2g_shades_vs_ours SCHEDULED 2026-12-14 on all 4 apps (Dec 20 18:00Z). B c90 not yet scheduled (channels full at 10 after this run; next free slot)"
+   "status": "A d2g_shades_vs_ours SCHEDULED 2026-12-14 on all 4 apps (Dec 20 18:00Z) | B c90 SCHEDULED 2026-12-16 on all 4 apps (Dec 21 04:00Z)"
   },
   {
    "date": "2026-12-21",
@@ -838,7 +839,8 @@
     "theme": "Hip-hop & Trap",
     "music": "mx589",
     "note": "laugh4 new joke 'How does a Lab ask for a walk? / Brings the leash.' (JOKES.md #63), laugh track 430, bg pg_misty_dawn_0 (real dawn scenery), Lab merch hoodie sport grey big face / foam cap blue trim / dad hat dark grey / mint wtank back (rebuilt 2026-12-14: replaces laugh01_lab_leash, Black+Navy clash with d2g Dec 20), 11.3 s, caption social/videos/laugh01_lab_leash.caption.txt; contact sheet 6 fps + final frame reviewed; variation.py check OK | replaces laugh01_lab_leash (colour clash with d2g)",
-    "caption": "social/videos/laugh01_lab_leash_v2.caption.txt"
+    "caption": "social/videos/laugh01_lab_leash_v2.caption.txt",
+    "buffer_status": "HELD 2026-12-16, NOT scheduled: laugh01_lab_leash_v2 repeats product (wtank) + design (Line Art Heart · Emblem + Back) + view (back) of the previous day's Boxer wtank back (d2g, Dec 20). Generator must rebuild with a different wtank design/view for the lab video. Date slot empty until then."
    },
    "B": {
     "id": "c91",
@@ -846,9 +848,10 @@
     "slot": "20:00 PT",
     "theme": "Chill & Lo-fi",
     "music": "mx764",
-    "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot"
+    "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
+    "buffer": "SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_ig_tt.json + _fbpin.json)"
    },
-   "status": "A rebuilt as laugh01_lab_leash_v2 (colour fix), built, needs scheduling; B c91 built, not scheduled"
+   "status": "A laugh01_lab_leash_v2 HELD (rule break, see buffer_status; generator to rebuild) | B c91 SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_*)"
   },
   {
    "date": "2026-12-22",
@@ -869,7 +872,7 @@
     "theme": "Feel-good",
     "music": "cc29814"
    },
-   "status": "A d3g_scenery_mixed + B c94 built, needs scheduling"
+   "status": "A d3g_scenery_mixed + B c94 built, needs scheduling (channels full at 10 after c91 on 2026-12-16)"
   },
   {
    "date": "2026-12-23",
