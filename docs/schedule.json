@@ -894,6 +894,21 @@
     "note": "Boston Terrier lead, seed 9502, built 2026-12-15 with b_excl.py 12-23 (+Soft Cream/Natural nocol); postb_variety c91 c94 c95 ok; first build (stone dad hat vs A cap) discarded; 8 shots reviewed at 4 fps"
    },
    "status": "A d6g_neon_doberman + B c95 built, needs scheduling"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thu",
+   "A": {
+    "video": "social/videos/laugh02_husky.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Feel-good",
+    "music": "mx626",
+    "caption": "social/videos/laugh02_husky.caption.txt",
+    "note": "laugh2 new joke 'What is a Husky's secret talent? / Escaping. Always.' (JOKES.md #62), laugh track 431, bg pg_crystal_falls_11 (real forest stream), Husky merch tee maroon front / hoodie grey back / wtank heather / dad cap light blue / foam cap pink; 11.3 s; 6 fps sheet reviewed; variation.py check OK",
+    "buffer_status": "built 2026-12-16, needs scheduling"
+   },
+   "B": null,
+   "status": "A laugh02_husky built, needs scheduling | B not built yet"
   }
  ]
 }
