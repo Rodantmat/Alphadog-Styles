@@ -907,8 +907,15 @@
     "note": "laugh2 new joke 'What is a Husky's secret talent? / Escaping. Always.' (JOKES.md #62), laugh track 431, bg pg_crystal_falls_11 (real forest stream), Husky merch tee maroon front / hoodie grey back / wtank heather / dad cap light blue / foam cap pink; 11.3 s; 6 fps sheet reviewed; variation.py check OK",
     "buffer_status": "built 2026-12-16, needs scheduling"
    },
-   "B": null,
-   "status": "A laugh02_husky built, needs scheduling | B not built yet"
+   "B": {
+    "id": "c96",
+    "reel": "out/postc/c96/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Chill & Lo-fi",
+    "music": "mx701",
+    "note": "French Bulldog lead, seed 9602, built 2026-12-16 with b_excl.py --no-a-breeds (window c94,c95) + Doberman excluded (first build seed 9601 led Doberman = Dec 23 A neon breed, discarded); postb_variety c94 c95 c96 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot"
+   },
+   "status": "A laugh02_husky built, needs scheduling | B c96 built, needs scheduling"
   }
  ]
 }

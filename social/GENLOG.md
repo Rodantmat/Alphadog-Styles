@@ -366,3 +366,4 @@
 2026-12-16T22:49Z generator run started (Wed Dec 16 scheduled task trig_01CVnnuodyUvTBdra9xPM6yZ; add_repo tool absent, using existing clone on main)
 2026-12-16T23:01Z rebuilt Dec 21 Post A as laugh01_lab_leash_v3 (replaces v2: wtank/design-3 back repeat vs Dec 20 d2g); variation.py check OK, 6 fps sheet reviewed.
 2026-12-16T23:04Z built Dec 24 Post A laugh02_husky (laugh2, joke #62, mx626, bg pg_crystal_falls_11); variation.py check OK, 6 fps sheet reviewed.
+2026-12-16T23:39Z built Dec 24 Post B c96 (French Bulldog lead, mx701 Chill & Lo-fi); postb_variety c94-c95-c96 ok; first build led Doberman (Dec 23 A breed) and was discarded.

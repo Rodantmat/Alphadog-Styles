@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "92580@6ae6ca11_Natural",
+   "raw": "92580",
+   "breed": "French Bulldog",
+   "colour": "Natural",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_the_sky_is_on_fire_9.jpg",
+   "bgname": "The Sky Is On Fire",
+   "fam": "hdri:outdoor:5",
+   "ratio": 3.9
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98424@6ae57dae_Dark Heather",
+   "raw": "98424",
+   "breed": "German Shepherd",
+   "colour": "Dark Heather",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Leather012.jpg",
+   "bgname": "Leather 012",
+   "fam": "texture:x:0",
+   "ratio": 7.1
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102062@6ae6cb90_Ash",
+   "raw": "102062",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Ash",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_05_8.jpg",
+   "bgname": "Ferndale Studio 05",
+   "fam": "hdri:studio:4",
+   "ratio": 6.0
+  },
+  {
+   "i": 3,
+   "prod": "Polo",
+   "cam": "102236@6ae7a1cb_Athletic Heather",
+   "raw": "102236",
+   "breed": "Australian Shepherd",
+   "colour": "Athletic Heather",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Marble002.jpg",
+   "bgname": "Marble 002",
+   "fam": "texture:x:3",
+   "ratio": 9.9
+  },
+  {
+   "i": 4,
+   "prod": "Tee A",
+   "cam": "100617@6ae58cce_Navy",
+   "raw": "100617",
+   "breed": "Chihuahua",
+   "colour": "Navy",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kloppenheim_02_puresky_0.jpg",
+   "bgname": "Kloppenheim 02 (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.8
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "102044@6ae6cbe6_Soft Cream",
+   "raw": "102044",
+   "breed": "Cane Corso",
+   "colour": "Soft Cream",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Net001A.jpg",
+   "bgname": "Net 001 A",
+   "fam": "texture:x:0",
+   "ratio": 7.0
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102046@6aed2ee9_Red",
+   "raw": "102046",
+   "breed": "English Bulldog",
+   "colour": "Red",
+   "design": "",
+   "style": "Other",
+   "kind": "folded",
+   "bg": "pa_Snow003.jpg",
+   "bgname": "Snow 003",
+   "fam": "texture:x:3",
+   "ratio": 5.5
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102061@6aed2eec_Dark Grey Heather",
+   "raw": "102061",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Dark Grey Heather",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_kiara_7_late-afternoon_4.jpg",
+   "bgname": "Kiara 7 Late-Afternoon",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.3
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.25541950113378903,
+ "shot_len": 1.0216780045351472,
+ "variant": "v5",
+ "hook_id": 2
+}
