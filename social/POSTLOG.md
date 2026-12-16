@@ -1008,3 +1008,10 @@
 ## 2026-12-16T04:39Z Tue Dec 15 20:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
 - Checked: Dec 15 20:00 PT Post B (Dec 16 04:00Z, c85 Boxer lead): sent on all 4 apps. Listings: runs 49719561980 (acct1 IG+TikTok, job 153159530167) and 49719564771 (acct2 FB+Pinterest, job 153159537694), both success, 100 items each read. Each account: 82 sent / 18 scheduled / 0 failed / 0 error / 0 overdue (9 scheduled per channel; one slot freed). Forced: none. Deleted: none. Retries: none. Future items untouched (Dec 16 17:00Z Post A through Dec 20 18:00Z). Gaps: none (Dec 19 04:00Z and Dec 20 04:00Z B are now scheduled).
 - Final status per app: IG sent (Boxer B c85), TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-16T17:41Z Wed Dec 16 09:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: Dec 16 Post A 9:00 PT (17:00Z, "Which one is yours?" line-art) sent on IG, TikTok, FB, Pinterest. Dec 16 Post B 20:00 PT of Dec 15 (04:00Z, Boxer) sent on all 4.
+- Listings: runs 49861194486 (acct1 IG+TikTok) and 49861199343 (acct2 FB+Pinterest), both success, 100 items each read. Each account: 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue.
+- Future items untouched: Dec 17 04:00Z through Dec 20 18:00Z, 4 apps each.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
