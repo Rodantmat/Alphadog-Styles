@@ -930,7 +930,17 @@
     "caption": "social/videos/d7e_which_one_boston.caption.txt",
     "note": "d7 'Which one is yours' built with vidW2 (real d7 model, no fallback needed): Boston tee Forest back, Bernese wtank Mint back, Border Collie hoodie Sand big head front, Golden polo White emblem; 4 real photo bgs; 10 s; 6 fps/5 fps sheet reviewed; variation.py check OK",
     "buffer_status": "built 2026-12-17, needs scheduling"
-   }
+   },
+   "B": {
+    "id": "c97",
+    "reel": "out/postc/c97/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx771",
+    "note": "Shiba Inu lead, seed 9702 (first build seed 9701 led Corgi, repeated Light Pink twice and had Doberman = Dec 23 A neon breed; discarded); built 2026-12-17 with b_excl.py 12-25 + Doberman/Corgi excluded; window c95,c96; postb_variety c95 c96 c97 ok; 10.1 s; 5 fps sheet reviewed, design visible in every shot",
+    "buffer": "built 2026-12-17, needs scheduling (due Dec 26 04:00Z)"
+   },
+   "status": "A d7e built, needs scheduling (Dec 25 17:00Z) | B c97 built, needs scheduling (Dec 26 04:00Z)"
   }
  ]
 }

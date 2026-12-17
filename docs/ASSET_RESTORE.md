@@ -29,3 +29,6 @@ trans2 cutouts: releases trans2, trans2b (each unzip into the repo ROOT; zips co
 ## Fresh-workspace dependencies (learned 2026-12-10 generator run)
 Before building: `pip install --break-system-packages cairosvg pymatting rembg librosa` (engine imports them); restore kl_engine + media_extra from prod-assets (PRODUCTION_RUNBOOK); copy the brand logo to /home/claude/passive-income/brand/alphadog_logo.png. The FIRST C2 build audits all 1,465 trans2 cutouts (~45 min) and writes a cache; later builds in the same workspace are fast, so build Post B reels in one run after the first.
 d7 ("which one is yours") has no automated builder: use the fallback in the generator prompt (least-recently-used of d1-d6).
+
+## d7 IS automatable (2026-12-17)
+d7 "which one is yours" builds with `mkdir -p /tmp/s && python3 scripts/video/engine/vidW2.py social/cfg/d7e_which_one.json` (cfg: out, music, ss, cta, 4 scenes with item product/breed/code + bgmatch bg id). Needs >=3 distinct views (use variation.view(): back / front_big_head / front_small_emblem). Use it for d7 days instead of the d1-d6 fallback. Fresh-workspace logo copy: cp refs/alphadog_logo.png /home/claude/passive-income/brand/.

@@ -1,0 +1,120 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "98429@6ae57c36_Dark Chocolate",
+   "raw": "98429",
+   "breed": "Shiba Inu",
+   "colour": "Dark Chocolate",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_scythian_tombs_puresky_5.jpg",
+   "bgname": "Scythian Tombs (Pure Sky)",
+   "fam": "hdri:outdoor:0",
+   "ratio": 7.0
+  },
+  {
+   "i": 1,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a169_Stone",
+   "raw": "135042",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Stone",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_MetalPlates005.jpg",
+   "bgname": "Metal Plates 005",
+   "fam": "texture:x:3",
+   "ratio": 5.3
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "92578@6aed2f0b_Asphalt",
+   "raw": "92578",
+   "breed": "Great Dane",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_pink_sunrise_4.jpg",
+   "bgname": "Pink Sunrise",
+   "fam": "hdri:outdoor:5",
+   "ratio": 5.2
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98425@6ae57429_Military Green",
+   "raw": "98425",
+   "breed": "Beagle",
+   "colour": "Military Green",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Leather018.jpg",
+   "bgname": "Leather 018",
+   "fam": "texture:x:0",
+   "ratio": 4.9
+  },
+  {
+   "i": 4,
+   "prod": "Foam Trucker Hat",
+   "cam": "110570@6ae79f9f_none",
+   "raw": "110570",
+   "breed": "Dachshund",
+   "colour": "none",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kloofendal_48d_partly_cloudy_puresky_11.jpg",
+   "bgname": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 7.2
+  },
+  {
+   "i": 5,
+   "prod": "Hoodie",
+   "cam": "100682@6ae589d0_Sport Grey",
+   "raw": "100682",
+   "breed": "Labrador Retriever",
+   "colour": "Sport Grey",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_studio_small_05_11.jpg",
+   "bgname": "Studio Small 05",
+   "fam": "hdri:indoor:0",
+   "ratio": 6.7
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.4411791383219954,
+ "shot_len": 1.1145578231292517,
+ "variant": "v5",
+ "hook_id": 3
+}
