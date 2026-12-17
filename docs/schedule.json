@@ -834,13 +834,13 @@
    "date": "2026-12-21",
    "weekday": "Mon",
    "A": {
-    "video": "social/videos/laugh01_lab_leash_v3.mp4",
+    "video": "social/videos/laugh01_lab_leash_v4.mp4",
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Hip-hop & Trap",
     "music": "mx589",
-    "note": "laugh4 joke #63 'How does a Lab ask for a walk? / Brings the leash.', laugh 430, bg pg_misty_dawn_0, Lab merch hoodie sport grey big face / foam cap blue trim / dad cap dark grey / tee light blue BACK print (design 4); 10.8 s; replaces laugh01_lab_leash_v2 (wtank + design 3 back repeated Boxer wtank of Dec 20); 6 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
-    "caption": "social/videos/laugh01_lab_leash_v3.caption.txt",
-    "buffer_status": "HELD 2026-12-17 (NOT scheduled): rule V1 colour clash - the lab tee is Light Blue (4LB) and the same-day B c91 (due Dec 22 04:00Z) has a Light Blue hoodie; consecutive posts. variation.py check OK, but the colour rule fails. Generator must rebuild with a non-Light-Blue tee (or change c91 with C2_NOCOL), re-register, then schedule. Dec 21 17:00Z A slot is EMPTY on all 4 apps."
+    "note": "replaces laugh01_lab_leash_v3 (V1 colour clash: Light Blue tee vs same-day B c91 Light Blue hoodie). Tee now Pink back print (design 1); other merch unchanged (hoodie sport grey, foam cap blue trim, dad cap dark grey); same joke #63, laugh 430, bg pg_misty_dawn_0, mx589 (v3 never aired); 6 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
+    "caption": "social/videos/laugh01_lab_leash_v4.caption.txt",
+    "buffer_status": "built 2026-12-17, needs scheduling"
    },
    "B": {
     "id": "c91",

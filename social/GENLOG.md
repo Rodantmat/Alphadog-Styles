@@ -375,3 +375,5 @@
 2026-12-17T18:36Z checker run started (Thu Dec 17 10:35 PT check, Post A 9:00 PT slot = 17:00Z; scheduled task trig_016ysqez1G5AocRMNmP2aEsz; add_repo tool absent, gh REST works, existing clone on main pulled)
 2026-12-17T18:41Z checker FINISH (Thu Dec 17 10:35 PT, Post A 9:00 PT slot = 17:00Z): OK. Buffer runs 50128042150 (acct1 IG+TikTok) and 50128063511 (acct2 FB+Pinterest), both success. Dec 17 Post A 17:00Z (Frenchie) sent on IG, TikTok, FB, Pinterest; Dec 17 Post B 04:00Z (Cavalier) sent on all 4. Forced: none. Deleted: none. Retries: none. Future items untouched (earliest scheduled Dec 18 04:00Z). add_repo tool absent; existing clone used (push URL updated to github.com/Rodantmat/Alphadog-Styles.git).
 2026-12-17T22:50Z generator run started (Dec 17 scheduled task trig_01CVnnuodyUvTBdra9xPM6yZ; add_repo absent, existing clone used)
+2026-12-17T23:02Z restore OK: music 1238, bg 10425, trans 107 png, trans2 1465, merch_lib audit fail 0
+2026-12-17T23:05Z REBUILT Dec 21 A laugh01_lab_leash_v3 -> v4 (tee Light Blue -> Pink back; fixes V1 clash vs c91); variation.py check OK, 6 fps sheet reviewed, mx589 kept (v3 never aired)

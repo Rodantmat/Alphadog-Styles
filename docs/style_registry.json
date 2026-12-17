@@ -61,41 +61,6 @@
   ]
  },
  {
-  "date": "2026-11-19",
-  "type": "laugh2",
-  "name": "laugh02_watchdog_v1",
-  "bg": "sunburst red/orange seed3",
-  "music": "m129",
-  "laugh": "460",
-  "joke": "dog that tells time / watch dog",
-  "merch": [
-   "tee/cavalier_king_charles_spaniel/3PK_back",
-   "hoodie/bernese_mountain_dog/4GR_back",
-   "tank/dachshund/2HE",
-   "wtank/doberman_pinscher/5TB",
-   "cap_foam/german_shepherd/2FP"
-  ]
- },
- {
-  "date": "2026-11-20",
-  "model": "d1",
-  "breeds": [
-   "pembroke_welsh_corgi"
-  ],
-  "merch": [
-   "tee/pembroke_welsh_corgi/1LB_back",
-   "hoodie/pembroke_welsh_corgi/3SA_back",
-   "cap_dad/pembroke_welsh_corgi/2DW"
-  ],
-  "music": "mx837",
-  "joke": "walkies zoomies loading",
-  "name": "d1c_corgi_walkies",
-  "type": "d1",
-  "bg_ids": [
-   "pg_chapmans_drive_1.jpg"
-  ]
- },
- {
   "date": "2026-11-17",
   "model": "d1",
   "breeds": [
@@ -153,25 +118,19 @@
   ]
  },
  {
-  "date": "2026-11-22",
-  "model": "d4",
-  "breeds": [
-   "doberman_pinscher"
-  ],
+  "date": "2026-11-19",
+  "type": "laugh2",
+  "name": "laugh02_watchdog_v1",
+  "bg": "sunburst red/orange seed3",
+  "music": "m129",
+  "laugh": "460",
+  "joke": "dog that tells time / watch dog",
   "merch": [
-   "hoodie/doberman_pinscher/2BK",
-   "hoodie/doberman_pinscher/4LB_back",
-   "hoodie/doberman_pinscher/3SA_back"
-  ],
-  "music": "mx702",
-  "joke": "",
-  "name": "d4c_doberman_line_art",
-  "type": "d4",
-  "bg_ids": [
-   "pt_plastered_wall_02_1.jpg",
-   "pa_Snow014.jpg",
-   "pt_patterned_terracotta_tiling_1.jpg",
-   "pt_rubber_tiles_1.jpg"
+   "tee/cavalier_king_charles_spaniel/3PK_back",
+   "hoodie/bernese_mountain_dog/4GR_back",
+   "tank/dachshund/2HE",
+   "wtank/doberman_pinscher/5TB",
+   "cap_foam/german_shepherd/2FP"
   ]
  },
  {
@@ -195,6 +154,25 @@
   "type": "laugh2",
   "bg_ids": [
    "pg_wooden_studio_17_2.jpg"
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "model": "d1",
+  "breeds": [
+   "pembroke_welsh_corgi"
+  ],
+  "merch": [
+   "tee/pembroke_welsh_corgi/1LB_back",
+   "hoodie/pembroke_welsh_corgi/3SA_back",
+   "cap_dad/pembroke_welsh_corgi/2DW"
+  ],
+  "music": "mx837",
+  "joke": "walkies zoomies loading",
+  "name": "d1c_corgi_walkies",
+  "type": "d1",
+  "bg_ids": [
+   "pg_chapmans_drive_1.jpg"
   ]
  },
  {
@@ -222,6 +200,28 @@
   "type": "d2",
   "bg_ids": [
    "pt_black_painted_planks_0.jpg"
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "model": "d4",
+  "breeds": [
+   "doberman_pinscher"
+  ],
+  "merch": [
+   "hoodie/doberman_pinscher/2BK",
+   "hoodie/doberman_pinscher/4LB_back",
+   "hoodie/doberman_pinscher/3SA_back"
+  ],
+  "music": "mx702",
+  "joke": "",
+  "name": "d4c_doberman_line_art",
+  "type": "d4",
+  "bg_ids": [
+   "pt_plastered_wall_02_1.jpg",
+   "pa_Snow014.jpg",
+   "pt_patterned_terracotta_tiling_1.jpg",
+   "pt_rubber_tiles_1.jpg"
   ]
  },
  {
@@ -955,7 +955,7 @@
   "date": "2026-12-21",
   "model": "laugh4",
   "type": "laugh4",
-  "name": "laugh01_lab_leash_v3",
+  "name": "laugh01_lab_leash_v4",
   "breeds": [
    "labrador_retriever"
   ],
@@ -963,7 +963,7 @@
    "hoodie/labrador_retriever/5GR",
    "cap_foam/labrador_retriever/2FB",
    "cap_dad/labrador_retriever/2DG",
-   "tee/labrador_retriever/4LB_back"
+   "tee/labrador_retriever/1PK_back"
   ],
   "bg_ids": [],
   "music": "mx589",
