@@ -1048,5 +1048,28 @@
   "joke": "What is a Husky's secret talent? / Escaping. Always.",
   "laugh": "431",
   "neon_color": ""
+ },
+ {
+  "date": "2026-12-25",
+  "model": "d7",
+  "type": "d7",
+  "name": "d7e_which_one_boston",
+  "breeds": [
+   "boston_terrier",
+   "bernese_mountain_dog",
+   "border_collie",
+   "golden_retriever"
+  ],
+  "merch": [
+   "tee/boston_terrier/1FO_back",
+   "wtank/bernese_mountain_dog/3MI_back",
+   "hoodie/border_collie/2SA",
+   "polo/golden_retriever/2WH"
+  ],
+  "bg_ids": [],
+  "music": "mx823",
+  "joke": "",
+  "laugh": "",
+  "neon_color": ""
  }
 ]

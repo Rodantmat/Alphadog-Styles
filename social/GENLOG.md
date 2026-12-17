@@ -377,3 +377,4 @@
 2026-12-17T22:50Z generator run started (Dec 17 scheduled task trig_01CVnnuodyUvTBdra9xPM6yZ; add_repo absent, existing clone used)
 2026-12-17T23:02Z restore OK: music 1238, bg 10425, trans 107 png, trans2 1465, merch_lib audit fail 0
 2026-12-17T23:05Z REBUILT Dec 21 A laugh01_lab_leash_v3 -> v4 (tee Light Blue -> Pink back; fixes V1 clash vs c91); variation.py check OK, 6 fps sheet reviewed, mx589 kept (v3 never aired)
+2026-12-17T23:10Z built Dec 25 A d7e_which_one_boston (real d7 via vidW2, mx823 Pop & Party, variation check OK, sheet reviewed). Note: d7 IS automatable via scripts/video/engine/vidW2.py + social/cfg/d7e_which_one.json (hand-built claim is outdated). c97 (Dec 25 B) building.

@@ -918,6 +918,19 @@
     "note": "French Bulldog lead, seed 9602, built 2026-12-16 with b_excl.py --no-a-breeds (window c94,c95) + Doberman excluded (first build seed 9601 led Doberman = Dec 23 A neon breed, discarded); postb_variety c94 c95 c96 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot"
    },
    "status": "A laugh02_husky built, needs scheduling | B c96 built, needs scheduling | channels FULL at 10 per channel (Dec 18 04:00Z to Dec 23 04:00Z) as of 2026-12-17: waiting for a free slot"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fri",
+   "A": {
+    "video": "social/videos/d7e_which_one_boston.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Pop & Party",
+    "music": "mx823",
+    "caption": "social/videos/d7e_which_one_boston.caption.txt",
+    "note": "d7 'Which one is yours' built with vidW2 (real d7 model, no fallback needed): Boston tee Forest back, Bernese wtank Mint back, Border Collie hoodie Sand big head front, Golden polo White emblem; 4 real photo bgs; 10 s; 6 fps/5 fps sheet reviewed; variation.py check OK",
+    "buffer_status": "built 2026-12-17, needs scheduling"
+   }
   }
  ]
 }
