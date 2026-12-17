@@ -369,3 +369,4 @@
 2026-12-16T23:39Z built Dec 24 Post B c96 (French Bulldog lead, mx701 Chill & Lo-fi); postb_variety c94-c95-c96 ok; first build led Doberman (Dec 23 A breed) and was discarded.
 2026-12-16T23:39Z generator FINAL: rebuilt Dec 21 A laugh01_lab_leash_v3 (fixes held v2: wtank/design-3 back repeat); built Dec 24 A laugh02_husky + B c96 (French Bulldog). Lead = 8 days (built through Dec 24). Open flags: none (Dec 21 A, Dec 24 A and B need scheduling by the auto-scheduler). Restore OK (music 1238, merch_lib audit 5159 fail 0). Violations fixed: Dec 21 wtank repeat; c96 first build Doberman vs Dec 23 A. Problems: none; engine files needed kl_engine restore from prod-assets (done).
 2026-12-17T04:36Z checker run started (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Dec 16 20:34 PT slot B c86 due 04:00Z Dec 17)
+2026-12-17T04:39Z checker FINISH: Post B Dec 17 04:00Z sent on all 4 apps; no missed posts, no forced posts. Result OK.

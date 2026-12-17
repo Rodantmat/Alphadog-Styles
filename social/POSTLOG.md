@@ -1033,3 +1033,11 @@
 - Tomorrow (Dec 17) is fully scheduled (A laugh02_frenchie 17:00Z, B c86 04:00Z); no ALERT. Built lead runs to Dec 24, above the 7-day target.
 - Flag for the generator (already-scheduled items, not changed here): Pinterest entries for c92 (Dec 19) and c93 (Dec 20) used the caption as pin text. Rule 16f says pin.json description must be the pin text (title and url were correct). The scheduler for future Post B must use pin.json description.
 - Final status per app: IG sent through Dec 16, 10 scheduled to Dec 22 04:00Z; TikTok same; FB same; Pinterest same. Result: OK, with 1 A held (Dec 21 lab leash v2).
+
+## 2026-12-17T04:39Z Thu Dec 16 20:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: buffer-run posts runs 49976983180 (acct1 IG+TikTok) and 49976985717 (acct2 FB+Pinterest), both success. Slot checked: Post B due Dec 17 04:00Z (Dec 16 20:00 PT).
+- Slot result: B "Cavalier King Charles Spaniel" (plan_20261212_c86_frenchie_*.json; filename label only) SENT on instagram, tiktok, facebook, pinterest.
+- Overdue check: no scheduled/failed/error item with dueAt before now-20min. Last Post A (Dec 16 17:00Z "Which one is yours?") and last B (Dec 16 04:00Z Boxer) sent on all 4.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Future queue (not checker's job): IG/TikTok/FB/Pinterest each 9 scheduled, Dec 17 17:00Z to Dec 22 04:00Z. No Dec 21 17:00Z A yet (channel has room for 1; auto-scheduler's job).
+- Final status per app: IG sent (B Dec 17 04:00Z), TikTok sent, FB sent, Pinterest sent. Result: OK.
