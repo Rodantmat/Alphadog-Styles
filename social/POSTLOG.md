@@ -1050,3 +1050,10 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none.
 - Future items untouched (Dec 18 04:00Z to Dec 20 18:00Z, 4 apps). Dec 21 17:00Z A (lab_leash_v3, in docs/schedule.json) is not in Buffer yet: auto-scheduler's job, not a miss.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-17T18:41Z Thu Dec 17 10:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: Post A Dec 17 9:00 PT (17:00Z, laugh02_frenchie "How does a Frenchie win an argument?") and Post B Dec 17 20:00 PT of Dec 16 (04:00Z, Cavalier King Charles Spaniel).
+- Listings: buffer-run posts runs 50128042150 (acct1 IG+TikTok) and 50128063511 (acct2 FB+Pinterest), both success, 100 items each read. No failed, error, stuck or overdue items.
+- Future items untouched: Dec 18 04:00Z through Dec 22 04:00Z, all 4 apps.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
