@@ -371,3 +371,4 @@
 2026-12-17T04:36Z checker run started (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Dec 16 20:34 PT slot B c86 due 04:00Z Dec 17)
 2026-12-17T04:39Z checker FINISH: Post B Dec 17 04:00Z sent on all 4 apps; no missed posts, no forced posts. Result OK.
 2026-12-17T17:36Z checker run started (Thu Dec 17 09:35 PT, Post A 9:00 PT slot = 17:00Z; scheduled task trig_016ysqez1G5AocRMNmP2aEsz; add_repo tool absent, existing clone on main pulled)
+2026-12-17T17:40Z checker FINISH: Post A Dec 17 17:00Z (Frenchie) and Post B Dec 17 04:00Z sent on all 4 apps; no missed posts, no forced posts. Runs 50115769953 / 50115774790 success. Result OK.

@@ -1041,3 +1041,12 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none.
 - Future queue (not checker's job): IG/TikTok/FB/Pinterest each 9 scheduled, Dec 17 17:00Z to Dec 22 04:00Z. No Dec 21 17:00Z A yet (channel has room for 1; auto-scheduler's job).
 - Final status per app: IG sent (B Dec 17 04:00Z), TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-17T17:40Z Thu Dec 17 09:4x PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: Post A Dec 17 9:00 PT (17:00Z, laugh02_frenchie "How does a Frenchie win an argument?") and Post B Dec 17 20:00 PT of Dec 16 (04:00Z, Cavalier King Charles Spaniel, already checked earlier).
+- Listings: buffer-run posts runs 50115769953 (acct1 IG+TikTok, job 154524396212) and 50115774790 (acct2 FB+Pinterest, job 154524414633), both success, 100 items each read.
+- Each account: 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue. Earliest scheduled item is Dec 18 04:00Z; nothing past due.
+- Dec 17 A (17:00Z) sent on IG, TikTok, FB, Pinterest. Dec 17 B (04:00Z) sent on all 4.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Future items untouched (Dec 18 04:00Z to Dec 20 18:00Z, 4 apps). Dec 21 17:00Z A (lab_leash_v3, in docs/schedule.json) is not in Buffer yet: auto-scheduler's job, not a miss.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
