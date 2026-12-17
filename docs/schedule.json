@@ -840,7 +840,7 @@
     "music": "mx589",
     "note": "laugh4 joke #63 'How does a Lab ask for a walk? / Brings the leash.', laugh 430, bg pg_misty_dawn_0, Lab merch hoodie sport grey big face / foam cap blue trim / dad cap dark grey / tee light blue BACK print (design 4); 10.8 s; replaces laugh01_lab_leash_v2 (wtank + design 3 back repeated Boxer wtank of Dec 20); 6 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
     "caption": "social/videos/laugh01_lab_leash_v3.caption.txt",
-    "buffer_status": "built 2026-12-16, needs scheduling"
+    "buffer_status": "HELD 2026-12-17 (NOT scheduled): rule V1 colour clash - the lab tee is Light Blue (4LB) and the same-day B c91 (due Dec 22 04:00Z) has a Light Blue hoodie; consecutive posts. variation.py check OK, but the colour rule fails. Generator must rebuild with a non-Light-Blue tee (or change c91 with C2_NOCOL), re-register, then schedule. Dec 21 17:00Z A slot is EMPTY on all 4 apps."
    },
    "B": {
     "id": "c91",
@@ -851,7 +851,7 @@
     "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
     "buffer": "SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_ig_tt.json + _fbpin.json)"
    },
-   "status": "A laugh01_lab_leash_v3 built, needs scheduling | B c91 SCHEDULED"
+   "status": "A laugh01_lab_leash_v3 HELD (V1 Light Blue clash with c91; rebuild needed) | B c91 SCHEDULED"
   },
   {
    "date": "2026-12-22",
@@ -862,7 +862,8 @@
     "theme": "Chill & Lo-fi",
     "music": "mx502",
     "caption": "social/videos/d3g_scenery_mixed.caption.txt",
-    "note": "d3 scenery (fallback for d7 hand-built; LRU d5 infeasible: footage only supports the 6 breeds used Dec 13): corgi hoodie sand back, shih tzu tee forest, great dane wtank tahiti, dachshund polo navy, mini poodle tank white, pomeranian hoodie black back, cavalier wtank light orange back, pug tee asphalt back; 8 real scenery photos; looped 11.0 s; variation.py check OK; 6 fps sheet reviewed"
+    "note": "d3 scenery (fallback for d7 hand-built; LRU d5 infeasible: footage only supports the 6 breeds used Dec 13): corgi hoodie sand back, shih tzu tee forest, great dane wtank tahiti, dachshund polo navy, mini poodle tank white, pomeranian hoodie black back, cavalier wtank light orange back, pug tee asphalt back; 8 real scenery photos; looped 11.0 s; variation.py check OK; 6 fps sheet reviewed",
+    "buffer": "SCHEDULED 2026-12-17 on all 4 apps (Dec 22 17:00Z, plans social/plan_20261217_d3g_c94_ig_tt.json run 50148949455 and social/plan_20261217_d3g_c94_fbpin.json run 50148952961, all RESULT scheduled); variation.py check OK; pick_music check OK"
    },
    "B": {
     "id": "c94",
@@ -870,9 +871,10 @@
     "slot": "20:00 PT",
     "note": "Pembroke Welsh Corgi lead, seed 9404; built 2026-12-14 with b_excl.py --no-a-breeds (same-day A d3g uses 8 small/other breeds; otherwise only 6 shots); window c90,c91; 6 fps sheet reviewed",
     "theme": "Feel-good",
-    "music": "cc29814"
+    "music": "cc29814",
+    "buffer": "SCHEDULED 2026-12-17 on all 4 apps (Dec 23 04:00Z, same plans); postb_variety c87 c92 c93 c90 c91 c94 ok; pin.json title and description used for Pinterest"
    },
-   "status": "A d3g_scenery_mixed + B c94 built, needs scheduling (channels full at 10 after c91 on 2026-12-16)"
+   "status": "A d3g_scenery_mixed SCHEDULED 2026-12-17 (Dec 22 17:00Z) | B c94 SCHEDULED 2026-12-17 (Dec 23 04:00Z)"
   },
   {
    "date": "2026-12-23",
@@ -893,7 +895,7 @@
     "music": "mx860",
     "note": "Boston Terrier lead, seed 9502, built 2026-12-15 with b_excl.py 12-23 (+Soft Cream/Natural nocol); postb_variety c91 c94 c95 ok; first build (stone dad hat vs A cap) discarded; 8 shots reviewed at 4 fps"
    },
-   "status": "A d6g_neon_doberman + B c95 built, needs scheduling"
+   "status": "A d6g_neon_doberman + B c95 built, needs scheduling | channels FULL at 10 per channel (Dec 18 04:00Z to Dec 23 04:00Z) as of 2026-12-17: waiting for a free slot"
   },
   {
    "date": "2026-12-24",
@@ -915,7 +917,7 @@
     "music": "mx701",
     "note": "French Bulldog lead, seed 9602, built 2026-12-16 with b_excl.py --no-a-breeds (window c94,c95) + Doberman excluded (first build seed 9601 led Doberman = Dec 23 A neon breed, discarded); postb_variety c94 c95 c96 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot"
    },
-   "status": "A laugh02_husky built, needs scheduling | B c96 built, needs scheduling"
+   "status": "A laugh02_husky built, needs scheduling | B c96 built, needs scheduling | channels FULL at 10 per channel (Dec 18 04:00Z to Dec 23 04:00Z) as of 2026-12-17: waiting for a free slot"
   }
  ]
 }

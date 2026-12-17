@@ -1057,3 +1057,14 @@
 - Future items untouched: Dec 18 04:00Z through Dec 22 04:00Z, all 4 apps.
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent. Result: OK.
+
+## 2026-12-17T20:40Z Thu Dec 17 12:40 PT scheduler (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Verify: buffer-run posts runs 50147492090 (acct1 IG+TikTok) and 50147495696 (acct2 FB+Pinterest), both success, 100 items each read: 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue per account. Latest sent: Dec 17 04:00Z B (Cavalier) and Dec 17 17:00Z A (frenchie) on all 4 apps.
+- SCHEDULED (date order): A d3g_scenery_mixed (Dec 22 17:00Z) and B c94 (Pembroke Welsh Corgi, Dec 23 04:00Z) on all 4 apps. Plans social/plan_20261217_d3g_c94_ig_tt.json (run 50148949455) and social/plan_20261217_d3g_c94_fbpin.json (run 50148952961): all 8 RESULT scheduled. Pinterest for c94 uses pin.json title and description (rule 16f).
+- Re-list runs 50149869326 (acct1) and 50149873677 (acct2): 10 scheduled per channel, Dec 18 04:00Z through Dec 23 04:00Z, 0 failed. Channels are FULL.
+- Checks before scheduling: variation.py check OK (d3g, lab v3); pick_music.py check OK (170 used of 1171); postb_variety.py c87 c92 c93 c90 c91 c94 OK; no colour or product+colour shared between d3g and its neighbours; c94 shares no colour with d3g or c91; mx502 and cc29814 each appear once in music_log; no b01-b14 or m41-m53 look-alikes scheduled.
+- HELD, NOT SCHEDULED (rule V1): A laugh01_lab_leash_v3 (Mon Dec 21 17:00Z, laugh4). Its Light Blue tee (4LB) is the same colour as the same-day B c91 Light Blue hoodie (due Dec 22 04:00Z). variation.py passes, but the colour rule fails. The Dec 21 A slot is EMPTY on all 4 apps. FIX AT SOURCE: generator rebuilds lab v3 with a non-Light-Blue tee (or rebuilds c91 with C2_NOCOL including Light Blue), re-registers it, then schedules it.
+- Not scheduled (channels full, built and waiting): A d6g_neon_doberman (Dec 23 17:00Z), B c95 (Dec 24 04:00Z), A laugh02_husky (Dec 24 17:00Z), B c96 (Dec 25 04:00Z).
+- ALERT: none for tomorrow (Dec 18 A d1g and B c92 are scheduled). Note: d3g (Chill & Lo-fi) follows c91 (Chill & Lo-fi) in the feed; the tracks differ (mx502 vs mx764), flagged for theme rotation.
+- Forced: none. Deleted: none. Retries: none. Repo push: d34b37a on main (plans and docs/schedule.json only).
+- Final status per app: IG, TikTok, FB, Pinterest each 10 scheduled (Dec 18 04:00Z to Dec 23 04:00Z). Result: OK with 1 HELD (Dec 21 A laugh lab leash v3, rule V1 colour clash; generator must rebuild).
