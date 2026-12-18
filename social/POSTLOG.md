@@ -1068,3 +1068,4 @@
 - ALERT: none for tomorrow (Dec 18 A d1g and B c92 are scheduled). Note: d3g (Chill & Lo-fi) follows c91 (Chill & Lo-fi) in the feed; the tracks differ (mx502 vs mx764), flagged for theme rotation.
 - Forced: none. Deleted: none. Retries: none. Repo push: d34b37a on main (plans and docs/schedule.json only).
 - Final status per app: IG, TikTok, FB, Pinterest each 10 scheduled (Dec 18 04:00Z to Dec 23 04:00Z). Result: OK with 1 HELD (Dec 21 A laugh lab leash v3, rule V1 colour clash; generator must rebuild).
+- 2026-12-18T04:39Z checker run Thu Dec 17 20:35 PT (Post B 20:00 PT = Dec 18 04:00Z): Buffer read on both accounts, 82 sent / 18 scheduled / 0 failed / 0 error per account. Dec 18 04:00Z Post B (Miniature Schnauzer c87) sent on IG, TikTok, FB, Pinterest. Forced: none. Deleted: none. Retries: none. Result OK.
