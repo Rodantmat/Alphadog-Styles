@@ -840,7 +840,7 @@
     "music": "mx589",
     "note": "replaces laugh01_lab_leash_v3 (V1 colour clash: Light Blue tee vs same-day B c91 Light Blue hoodie). Tee now Pink back print (design 1); other merch unchanged (hoodie sport grey, foam cap blue trim, dad cap dark grey); same joke #63, laugh 430, bg pg_misty_dawn_0, mx589 (v3 never aired); 6 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
     "caption": "social/videos/laugh01_lab_leash_v4.caption.txt",
-    "buffer_status": "built 2026-12-17, needs scheduling"
+    "buffer_status": "HELD 2026-12-18 (rule colour): Pink-tee v4 still has a Soft Pink back tee (1PK_back) = same colour as the adjacent Dec 20 B c90 Soft Pink tee (c90 posts Dec 21 04:00Z, v4 would post 17:00Z). Not scheduled. Dec 21 17:00Z slot EMPTY on all 4 apps. FIX AT SOURCE: generator rebuilds laugh01 v5 with a non-Soft-Pink back tee, re-registers, re-checks, then schedules."
    },
    "B": {
     "id": "c91",
@@ -851,7 +851,7 @@
     "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
     "buffer": "SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_ig_tt.json + _fbpin.json)"
    },
-   "status": "A laugh01_lab_leash_v3 HELD (V1 Light Blue clash with c91; rebuild needed) | B c91 SCHEDULED"
+   "status": "A HELD (colour clash with c90); B c91 SCHEDULED on all 4 apps (Dec 22 04:00Z)"
   },
   {
    "date": "2026-12-22",
@@ -885,7 +885,8 @@
     "theme": "Electronic & House",
     "music": "mx58",
     "caption": "social/videos/d6g_neon_doberman.caption.txt",
-    "note": "d6 neon (fallback for d7 hand-built; LRU d5 infeasible): ONE new breed Doberman, dad cap Stone, violet art + amber text on real dark brick pa_Bricks075B; looped 11.6 s; variation.py check OK; 6 fps sheet reviewed"
+    "note": "d6 neon (fallback for d7 hand-built; LRU d5 infeasible): ONE new breed Doberman, dad cap Stone, violet art + amber text on real dark brick pa_Bricks075B; looped 11.6 s; variation.py check OK; 6 fps sheet reviewed",
+    "buffer_status": "SCHEDULED 2026-12-18 on all 4 apps (Dec 23 17:00Z), plan social/plan_20261218_d6g_c95_ig_tt.json + _fbpin.json"
    },
    "B": {
     "id": "c95",
@@ -893,9 +894,10 @@
     "slot": "20:00 PT",
     "theme": "Funk & Disco",
     "music": "mx860",
-    "note": "Boston Terrier lead, seed 9502, built 2026-12-15 with b_excl.py 12-23 (+Soft Cream/Natural nocol); postb_variety c91 c94 c95 ok; first build (stone dad hat vs A cap) discarded; 8 shots reviewed at 4 fps"
+    "note": "Boston Terrier lead, seed 9502, built 2026-12-15 with b_excl.py 12-23 (+Soft Cream/Natural nocol); postb_variety c91 c94 c95 ok; first build (stone dad hat vs A cap) discarded; 8 shots reviewed at 4 fps",
+    "buffer_status": "SCHEDULED 2026-12-18 on all 4 apps (Dec 24 04:00Z), same plan files"
    },
-   "status": "A d6g_neon_doberman + B c95 built, needs scheduling | channels FULL at 10 per channel (Dec 18 04:00Z to Dec 23 04:00Z) as of 2026-12-17: waiting for a free slot"
+   "status": "A d6g and B c95 SCHEDULED 2026-12-18 on all 4 apps"
   },
   {
    "date": "2026-12-24",
