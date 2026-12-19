@@ -177,3 +177,5 @@
 - 2026-12-25 c97: mx771.mp3 "Kickin' Heart" - Mauro Urbina [Electronic & House, style postB]
 - 2026-12-26 d4g_cane_corso_line_art.mp4: mx644.mp3 "Upbeat Jazz" - Francisco Alvear [Chill & Lo-fi, style d4]
 - 2026-12-26 c98: mx842.mp3 "Ahead of Time" - Michael Ramir C. [Funk & Disco, style postB]
+- 2026-12-27 d1h_gsd_belly_rub: mx77.mp3 "Running Out of Time" - Ahjay Stelino [Feel-good, style d1]
+- 2026-12-27 c99: mx763.mp3 "Lo-Fi 01" - Lily J [Electronic & House, style postB]

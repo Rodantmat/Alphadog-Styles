@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100623@6ae593ae_White",
+   "raw": "100623",
+   "breed": "German Shorthaired Pointer",
+   "colour": "White",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_kloofendal_48d_partly_cloudy_puresky_7.jpg",
+   "bgname": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.7
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98432@6ae57ea2_Military Green",
+   "raw": "98432",
+   "breed": "English Bulldog",
+   "colour": "Military Green",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Candy003.jpg",
+   "bgname": "Candy 003",
+   "fam": "texture:x:0",
+   "ratio": 4.0
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102058@6ae6cae2_Soft Pink",
+   "raw": "102058",
+   "breed": "Standard Poodle",
+   "colour": "Soft Pink",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_the_sky_is_on_fire_5.jpg",
+   "bgname": "The Sky Is On Fire",
+   "fam": "hdri:outdoor:0",
+   "ratio": 3.0
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "100615@6ae58e06_Dark Heather",
+   "raw": "100615",
+   "breed": "French Bulldog",
+   "colour": "Dark Heather",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Tiles025.jpg",
+   "bgname": "Tiles 025",
+   "fam": "texture:x:3",
+   "ratio": 7.1
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "111848@6ae58ba4_Ash",
+   "raw": "111848",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Ash",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_nowhere_road_10.jpg",
+   "bgname": "Nowhere Road",
+   "fam": "hdri:outdoor:3",
+   "ratio": 7.3
+  },
+  {
+   "i": 5,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a121_Pink",
+   "raw": "135042",
+   "breed": "Cane Corso",
+   "colour": "Pink",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_RoofingTiles013C.jpg",
+   "bgname": "Roofing Tiles 013 C",
+   "fam": "texture:x:0",
+   "ratio": 6.5
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "102061@6aed2f03_Asphalt",
+   "raw": "102061",
+   "breed": "Australian Shepherd",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_wooden_studio_17_5.jpg",
+   "bgname": "Wooden Studio 17",
+   "fam": "hdri:studio:3",
+   "ratio": 4.5
+  },
+  {
+   "i": 7,
+   "prod": "Foam Trucker Hat",
+   "cam": "109489@6ae7a47e_none",
+   "raw": "109489",
+   "breed": "Siberian Husky",
+   "colour": "none",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_PaintedBricks001.jpg",
+   "bgname": "Painted Bricks 001",
+   "fam": "texture:x:3",
+   "ratio": 6.8
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.30185941043083675,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 1
+}

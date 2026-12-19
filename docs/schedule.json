@@ -834,13 +834,13 @@
    "date": "2026-12-21",
    "weekday": "Mon",
    "A": {
-    "video": "social/videos/laugh01_lab_leash_v4.mp4",
+    "video": "social/videos/laugh01_lab_leash_v5.mp4",
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Hip-hop & Trap",
     "music": "mx589",
-    "note": "replaces laugh01_lab_leash_v3 (V1 colour clash: Light Blue tee vs same-day B c91 Light Blue hoodie). Tee now Pink back print (design 1); other merch unchanged (hoodie sport grey, foam cap blue trim, dad cap dark grey); same joke #63, laugh 430, bg pg_misty_dawn_0, mx589 (v3 never aired); 6 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
-    "caption": "social/videos/laugh01_lab_leash_v4.caption.txt",
-    "buffer_status": "HELD 2026-12-18 (rule colour): Pink-tee v4 still has a Soft Pink back tee (1PK_back) = same colour as the adjacent Dec 20 B c90 Soft Pink tee (c90 posts Dec 21 04:00Z, v4 would post 17:00Z). Not scheduled. Dec 21 17:00Z slot EMPTY on all 4 apps. FIX AT SOURCE: generator rebuilds laugh01 v5 with a non-Soft-Pink back tee, re-registers, re-checks, then schedules."
+    "note": "replaces laugh01_lab_leash_v4 (HELD: Soft Pink back tee = same colour as adjacent c90 Soft Pink tee). Tee now Soft Cream (1CR_back); other merch, joke #63, laugh 430, bg pg_misty_dawn_0, mx589 unchanged; 2 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
+    "caption": "social/videos/laugh01_lab_leash_v5.caption.txt",
+    "buffer_status": "built 2026-12-19, needs scheduling"
    },
    "B": {
     "id": "c91",
@@ -851,7 +851,7 @@
     "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
     "buffer": "SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_ig_tt.json + _fbpin.json)"
    },
-   "status": "A HELD (colour clash with c90); B c91 SCHEDULED on all 4 apps (Dec 22 04:00Z)"
+   "status": "A laugh01_lab_leash_v5 built, needs scheduling | B c91 SCHEDULED on all 4 apps (Dec 22 04:00Z)"
   },
   {
    "date": "2026-12-22",
@@ -966,6 +966,29 @@
     "buffer": "built 2026-12-18, needs scheduling (due Dec 27 04:00Z)"
    },
    "status": "A d4g built, needs scheduling | B c98 built, needs scheduling"
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Sun",
+   "A": {
+    "video": "social/videos/d1h_gsd_belly_rub.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Feel-good",
+    "music": "mx77",
+    "caption": "social/videos/d1h_gsd_belly_rub.caption.txt",
+    "note": "d1 gag (brief named d5: infeasible, footage; fallback d1 LRU): German Shepherd tough guy rolls over for belly rub; navy hoodie, black polo, spruce dad cap; bg pg_kloofendal_48d_partly_cloudy_puresky_4; variation.py check OK; sheet reviewed",
+    "buffer_status": "built 2026-12-19, needs scheduling"
+   },
+   "B": {
+    "id": "c99",
+    "reel": "out/postc/c99/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx763",
+    "note": "German Shorthaired Pointer lead, seed 9901; b_excl + b_window (c97,c98); postb_variety c97 c98 c99 ok; 6 fps sheet reviewed, designs visible, no fringe. Minor: Military Green hoodie vs A spruce cap (same-day)",
+    "buffer": "built 2026-12-19, needs scheduling"
+   },
+   "status": "A d1h built, needs scheduling | B c99 built, needs scheduling"
   }
  ]
 }
