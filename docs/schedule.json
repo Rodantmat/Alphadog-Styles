@@ -834,13 +834,13 @@
    "date": "2026-12-21",
    "weekday": "Mon",
    "A": {
-    "video": "social/videos/laugh01_lab_leash_v5.mp4",
+    "video": "social/videos/laugh01_lab_leash_v6.mp4",
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Hip-hop & Trap",
     "music": "mx589",
-    "note": "replaces laugh01_lab_leash_v4 (HELD: Soft Pink back tee = same colour as adjacent c90 Soft Pink tee). Tee now Soft Cream (1CR_back); other merch, joke #63, laugh 430, bg pg_misty_dawn_0, mx589 unchanged; 2 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
-    "caption": "social/videos/laugh01_lab_leash_v5.caption.txt",
-    "buffer_status": "built 2026-12-19, needs scheduling"
+    "note": "replaces laugh01_lab_leash_v5/v4 (held: Soft Pink vs c90; v5 Soft Cream also clashed with d2g Cream tee and c91 Natural). Checked against ALL neighbours (d2g Dec 20, c90, c91, d3g Dec 22): every Lab tee colour is taken by a neighbour, so the tee is replaced by a Mint racerback wtank back print design 4 (Mint and design 4 back used by none of them; d2g wtank is Light Orange design 3, d3g wtank Tahiti/Light Orange). Hoodie Sport Grey, foam cap blue, dad cap dark grey unchanged; joke #63, laugh 430, mx589; 6 fps sheet reviewed; variation.py check OK",
+    "caption": "social/videos/laugh01_lab_leash_v6.caption.txt",
+    "buffer_status": "built 2026-12-19, needs scheduling (replaces held v4)"
    },
    "B": {
     "id": "c91",
@@ -851,7 +851,7 @@
     "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
     "buffer": "SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_ig_tt.json + _fbpin.json)"
    },
-   "status": "A laugh01_lab_leash_v5 built, needs scheduling | B c91 SCHEDULED on all 4 apps (Dec 22 04:00Z)"
+   "status": "A laugh01_lab_leash_v6 built, needs scheduling | B c91 SCHEDULED on all 4 apps (Dec 22 04:00Z)"
   },
   {
    "date": "2026-12-22",
