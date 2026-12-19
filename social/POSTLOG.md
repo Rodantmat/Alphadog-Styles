@@ -1094,3 +1094,14 @@
 - Not in Buffer yet, not a miss: Mon Dec 21 17:00Z A (laugh01_lab_leash_v6, rebuilt Dec 19 07:49Z, needs scheduling).
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (Dec 19 B). Result: OK.
 2026-12-19T18:39:56Z checker run Sat Dec 19 10:34 PT: all 4 apps sent Post A Poodle (18:00Z) and Post B (04:00Z). Forced none. Buffer acct1 84 sent/16 scheduled, acct2 same. Result OK.
+
+## 2026-12-19T20:40Z Sat Dec 19 12:40 PT scheduler (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Verify: buffer-run posts runs 50534507131 (acct1 IG+TikTok) and 50534508884 (acct2 FB+Pinterest), both success. Every past-due item is sent on all 4 apps (last: Dec 19 04:00Z English Bulldog, Dec 19 18:00Z Poodle). Missed: none. Failed: none. Forced: none. Deleted: none.
+- SCHEDULED (date order): A laugh01_lab_leash_v6 (Mon Dec 21 17:00Z, laugh4, joke #63, mx589) and B c96 (French Bulldog lead, Dec 25 04:00Z, mx701) on all 4 apps. Plans social/plan_20261219_labv6_c96_ig_tt.json (run 50535071080: 4 RESULT scheduled) and social/plan_20261219_labv6_c96_fbpin.json (run 50535072654: 4 RESULT scheduled). c96 Pinterest uses its pin.json title, description and url; lab Pinterest uses a Labrador breed deep link with UTM (rule 16j).
+- Checks before scheduling: variation.py check OK (lab v6, husky); pick_music.py check OK (176 used of 1171); postb_variety.py c87 c92 c93 c90 c91 c94 c95 c96 OK; no b01-b14 or m41-m53 scheduled.
+- HELD, NOT SCHEDULED (rule V1 colour): A laugh02_husky (Thu Dec 24 17:00Z, laugh2, mx626). Its Light Blue dad cap (2DB) is the same colour as the Light Blue tee of c95 (Dec 24 04:00Z, adjacent in the feed), and its Heather Grey wtank is close to c96's Dark Heather hoodie. The Dec 24 17:00Z A slot is EMPTY on all 4 apps. FIX AT SOURCE: generator rebuilds husky with a non-Light-Blue cap and a non-heather wtank, re-registers it, then schedules it.
+- Re-list runs 50535491555 (acct1) and 50535489934 (acct2): 10 scheduled per channel, Dec 20 04:00Z through Dec 25 04:00Z (gap at Dec 24 17:00Z). Channels FULL.
+- Built, waiting for a free slot: A d7e_which_one_boston (Dec 25 17:00Z), B c97 (Dec 26 04:00Z), A d4g_cane_corso_line_art (Dec 26 18:00Z), B c98 (Dec 27 04:00Z), A d1h_gsd_belly_rub (Dec 27 18:00Z), B c99 (Dec 28 04:00Z).
+- ALERT: none. Tomorrow (Dec 20 PT) is fully scheduled (A d2g 18:00Z, B c90 Dec 21 04:00Z). The built lead runs to Dec 28.
+- Result: OK, with 1 HELD (Dec 24 A husky, colour clash; generator must rebuild; slot empty until then).
+- Repo: plans commit 9fe1f5c8 on main; schedule.json and POSTLOG in the following commit.

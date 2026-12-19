@@ -840,7 +840,7 @@
     "music": "mx589",
     "note": "replaces laugh01_lab_leash_v5/v4 (held: Soft Pink vs c90; v5 Soft Cream also clashed with d2g Cream tee and c91 Natural). Checked against ALL neighbours (d2g Dec 20, c90, c91, d3g Dec 22): every Lab tee colour is taken by a neighbour, so the tee is replaced by a Mint racerback wtank back print design 4 (Mint and design 4 back used by none of them; d2g wtank is Light Orange design 3, d3g wtank Tahiti/Light Orange). Hoodie Sport Grey, foam cap blue, dad cap dark grey unchanged; joke #63, laugh 430, mx589; 6 fps sheet reviewed; variation.py check OK",
     "caption": "social/videos/laugh01_lab_leash_v6.caption.txt",
-    "buffer_status": "built 2026-12-19, needs scheduling (replaces held v4)"
+    "buffer_status": "SCHEDULED 2026-12-19 on all 4 apps (Mon Dec 21 17:00Z), plans social/plan_20261219_labv6_c96_ig_tt.json + _fbpin.json (runs 50535071080/50535072654 all scheduled; re-list 50535491555/50535489934 confirms). variation.py check OK; pick_music OK"
    },
    "B": {
     "id": "c91",
@@ -851,7 +851,7 @@
     "note": "American Pit Bull Terrier lead; built 2026-12-13 with b_excl.py strict (window c89,c90; same-day A Lab colours Black/Navy/Sand/White + foam cap excluded); postb_variety c89-c90-c91 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
     "buffer": "SCHEDULED 2026-12-16 on all 4 apps (Dec 22 04:00Z, plans social/plan_20261216_c90_c91_ig_tt.json + _fbpin.json)"
    },
-   "status": "A laugh01_lab_leash_v6 built, needs scheduling | B c91 SCHEDULED on all 4 apps (Dec 22 04:00Z)"
+   "status": "A laugh01_lab_leash_v6 SCHEDULED on all 4 apps (Dec 21 17:00Z) | B c91 SCHEDULED on all 4 apps (Dec 22 04:00Z)"
   },
   {
    "date": "2026-12-22",
@@ -909,7 +909,7 @@
     "music": "mx626",
     "caption": "social/videos/laugh02_husky.caption.txt",
     "note": "laugh2 new joke 'What is a Husky's secret talent? / Escaping. Always.' (JOKES.md #62), laugh track 431, bg pg_crystal_falls_11 (real forest stream), Husky merch tee maroon front / hoodie grey back / wtank heather / dad cap light blue / foam cap pink; 11.3 s; 6 fps sheet reviewed; variation.py check OK",
-    "buffer_status": "built 2026-12-16, needs scheduling"
+    "buffer_status": "HELD, NOT SCHEDULED 2026-12-19 (rule V1 colour clash): Light Blue dad cap (2DB) = Light Blue tee of c95 (Dec 24 04:00Z, adjacent in feed); Heather Grey wtank close to c96 Dark Heather hoodie. Dec 24 17:00Z A slot EMPTY on all 4 apps. Generator must rebuild with a non-Light-Blue cap and non-heather wtank, re-register, then schedule."
    },
    "B": {
     "id": "c96",
@@ -917,9 +917,10 @@
     "slot": "20:00 PT",
     "theme": "Chill & Lo-fi",
     "music": "mx701",
-    "note": "French Bulldog lead, seed 9602, built 2026-12-16 with b_excl.py --no-a-breeds (window c94,c95) + Doberman excluded (first build seed 9601 led Doberman = Dec 23 A neon breed, discarded); postb_variety c94 c95 c96 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot"
+    "note": "French Bulldog lead, seed 9602, built 2026-12-16 with b_excl.py --no-a-breeds (window c94,c95) + Doberman excluded (first build seed 9601 led Doberman = Dec 23 A neon breed, discarded); postb_variety c94 c95 c96 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
+    "buffer": "SCHEDULED 2026-12-19 on all 4 apps (Thu Dec 25 04:00Z), plans social/plan_20261219_labv6_c96_ig_tt.json + _fbpin.json (runs 50535071080/50535072654; re-list confirms). postb_variety c87..c96 OK; pin.json title/description/url used for Pinterest"
    },
-   "status": "A laugh02_husky built, needs scheduling | B c96 built, needs scheduling | channels FULL at 10 per channel (Dec 18 04:00Z to Dec 23 04:00Z) as of 2026-12-17: waiting for a free slot"
+   "status": "A laugh02_husky HELD (colour clash, slot EMPTY Dec 24 17:00Z) | B c96 SCHEDULED on all 4 apps (Dec 25 04:00Z). Channels FULL at 10 per channel (Dec 20 04:00Z to Dec 25 04:00Z) as of 2026-12-19"
   },
   {
    "date": "2026-12-25",
