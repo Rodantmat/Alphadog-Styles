@@ -1083,3 +1083,13 @@
 - Forced: none. Deleted: none. Retries: none. Repo: plans commit 256aa25 on main; schedule.json and POSTLOG in the following commit.
 - Final status per app: IG, TikTok, FB, Pinterest each 10 scheduled (Dec 19 04:00Z to Dec 24 04:00Z). Result: OK, with 1 HELD (Dec 21 A lab v4, colour clash; generator must rebuild).
 2026-12-19T04:50Z checker (Fri Dec 18 20:35 PT, Post B slot 04:00Z): sent on all 4 apps: IG/TikTok/FB/Pinterest English Bulldog (Dec 19 04:00Z). Dec 18 A 17:00Z Rottweiler sent on all 4. 0 failed, 0 error. Forced none. Buffer runs 50444180636 / 50444178859. Next due Dec 19 18:00Z Poodle (not yet due).
+
+## 2026-12-19T17:41Z Sat Dec 19 09:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: Post B Dec 19 20:00 PT of Dec 18 (04:00Z, English Bulldog). Post A Dec 19 is weekend 10:00 PT (18:00Z, Poodle): not yet due at this run, so not a miss.
+- Listings: buffer-run posts runs 50518185352 (acct1 IG+TikTok, job 155877349338) and 50518187161 (acct2 FB+Pinterest, job 155877355240), both success.
+- Each account: IG 41 sent / 9 scheduled, TikTok 41 sent / 9 scheduled, FB 40 sent / 9 scheduled, Pinterest 42 sent / 9 scheduled. 0 failed, 0 error, 0 overdue.
+- Dec 18 A 17:00Z (Rottweiler) and Dec 19 B 04:00Z (English Bulldog) sent on IG, TikTok, FB, Pinterest.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Future items untouched: Dec 19 18:00Z (Poodle A) through Dec 24 04:00Z (9 per channel).
+- Not in Buffer yet, not a miss: Mon Dec 21 17:00Z A (laugh01_lab_leash_v6, rebuilt Dec 19 07:49Z, needs scheduling).
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (Dec 19 B). Result: OK.
