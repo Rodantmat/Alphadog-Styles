@@ -1009,27 +1009,6 @@
   "type": "d6"
  },
  {
-  "date": "2026-12-24",
-  "model": "laugh2",
-  "type": "laugh2",
-  "name": "laugh02_husky",
-  "breeds": [
-   "siberian_husky"
-  ],
-  "merch": [
-   "tee/siberian_husky/2MR",
-   "hoodie/siberian_husky/4GR_back",
-   "wtank/siberian_husky/1HG",
-   "cap_dad/siberian_husky/2DB",
-   "cap_foam/siberian_husky/3FP"
-  ],
-  "bg_ids": [],
-  "music": "mx626",
-  "joke": "What is a Husky's secret talent? / Escaping. Always.",
-  "laugh": "431",
-  "neon_color": ""
- },
- {
   "date": "2026-12-25",
   "model": "d7",
   "type": "d7",
@@ -1108,6 +1087,25 @@
   "music": "mx589",
   "joke": "How does a Lab ask for a walk? / Brings the leash.",
   "laugh": "430",
+  "neon_color": ""
+ },
+ {
+  "date": "2026-12-24",
+  "model": "laugh2",
+  "type": "laugh2",
+  "name": "laugh02_husky_v2",
+  "breeds": [
+   "siberian_husky"
+  ],
+  "merch": [
+   "tee/siberian_husky/2MR",
+   "cap_dad/siberian_husky/2DK",
+   "cap_foam/siberian_husky/2FP"
+  ],
+  "bg_ids": [],
+  "music": "mx626",
+  "joke": "What is a Husky's secret talent? / Escaping. Always.",
+  "laugh": "431",
   "neon_color": ""
  }
 ]

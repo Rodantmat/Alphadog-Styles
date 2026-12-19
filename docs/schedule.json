@@ -903,13 +903,13 @@
    "date": "2026-12-24",
    "weekday": "Thu",
    "A": {
-    "video": "social/videos/laugh02_husky.mp4",
+    "video": "social/videos/laugh02_husky_v2.mp4",
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Feel-good",
     "music": "mx626",
-    "caption": "social/videos/laugh02_husky.caption.txt",
-    "note": "laugh2 new joke 'What is a Husky's secret talent? / Escaping. Always.' (JOKES.md #62), laugh track 431, bg pg_crystal_falls_11 (real forest stream), Husky merch tee maroon front / hoodie grey back / wtank heather / dad cap light blue / foam cap pink; 11.3 s; 6 fps sheet reviewed; variation.py check OK",
-    "buffer_status": "HELD, NOT SCHEDULED 2026-12-19 (rule V1 colour clash): Light Blue dad cap (2DB) = Light Blue tee of c95 (Dec 24 04:00Z, adjacent in feed); Heather Grey wtank close to c96 Dark Heather hoodie. Dec 24 17:00Z A slot EMPTY on all 4 apps. Generator must rebuild with a non-Light-Blue cap and non-heather wtank, re-register, then schedule."
+    "caption": "social/videos/laugh02_husky_v2.caption.txt",
+    "note": "replaces laugh02_husky (HELD: Light Blue dad cap = c95 Light Blue tee; Heather Grey wtank near c96 Dark Heather). v2 = Maroon tee (design 2), Khaki dad cap, Pink-trim foam cap, 3-item layout (every hoodie/wtank/tank/polo colour of this breed is used by c95/c96/d7e); checked vs c95, c96, d6g, d7e; joke #62, laugh 431, bg pg_crystal_falls_11, mx626 unchanged; 6 fps sheet reviewed, designs visible, no fringe; variation.py check OK",
+    "buffer_status": "built 2026-12-19, needs scheduling (replaces held laugh02_husky)"
    },
    "B": {
     "id": "c96",
@@ -920,7 +920,7 @@
     "note": "French Bulldog lead, seed 9602, built 2026-12-16 with b_excl.py --no-a-breeds (window c94,c95) + Doberman excluded (first build seed 9601 led Doberman = Dec 23 A neon breed, discarded); postb_variety c94 c95 c96 ok; 10.1 s; 6 fps sheet reviewed, design visible in every shot",
     "buffer": "SCHEDULED 2026-12-19 on all 4 apps (Thu Dec 25 04:00Z), plans social/plan_20261219_labv6_c96_ig_tt.json + _fbpin.json (runs 50535071080/50535072654; re-list confirms). postb_variety c87..c96 OK; pin.json title/description/url used for Pinterest"
    },
-   "status": "A laugh02_husky HELD (colour clash, slot EMPTY Dec 24 17:00Z) | B c96 SCHEDULED on all 4 apps (Dec 25 04:00Z). Channels FULL at 10 per channel (Dec 20 04:00Z to Dec 25 04:00Z) as of 2026-12-19"
+   "status": "A laugh02_husky_v2 built, needs scheduling (replaces held husky) | B c96 SCHEDULED on all 4 apps (Dec 25 04:00Z)"
   },
   {
    "date": "2026-12-25",

@@ -87,6 +87,7 @@ def shadow(im,blur=22,off=16,op=0.45):
 # merch
 MERCH=[]
 POSM=[(300,760,390,-6),(700,770,390,5),(700,1190,380,-4),(270,1190,390,4),(530,975,310,2)]
+if len(J['merch'])==3: POSM=[(300,800,420,-5),(700,810,420,5),(500,1200,440,2)]  # 3-item layout (2026-12-19: fewer items when neighbour colours leave no clean 4th)
 sys.path.insert(0,R+'scripts/video');import merch_lib as ML
 def ensure(k):
     o=R+'out/merch_lib/'+k+'.webp'
