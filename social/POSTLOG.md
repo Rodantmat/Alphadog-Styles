@@ -1082,3 +1082,4 @@
 - ALERT: none. Tomorrow (Dec 19) is fully scheduled (A Poodle 18:00Z, B c92 04:00Z). Built lead runs to Dec 26, above the 7-day target.
 - Forced: none. Deleted: none. Retries: none. Repo: plans commit 256aa25 on main; schedule.json and POSTLOG in the following commit.
 - Final status per app: IG, TikTok, FB, Pinterest each 10 scheduled (Dec 19 04:00Z to Dec 24 04:00Z). Result: OK, with 1 HELD (Dec 21 A lab v4, colour clash; generator must rebuild).
+2026-12-19T04:50Z checker (Fri Dec 18 20:35 PT, Post B slot 04:00Z): sent on all 4 apps: IG/TikTok/FB/Pinterest English Bulldog (Dec 19 04:00Z). Dec 18 A 17:00Z Rottweiler sent on all 4. 0 failed, 0 error. Forced none. Buffer runs 50444180636 / 50444178859. Next due Dec 19 18:00Z Poodle (not yet due).
