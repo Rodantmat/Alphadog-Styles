@@ -175,3 +175,5 @@
 - 2026-12-24 c96: mx701.mp3 "Pop 08" - Grigoriy Nuzhny [Chill & Lo-fi, style postB]
 - 2026-12-25 d7e_which_one_boston: mx823.mp3 "Be Happy 2" - Michael Ramir C. [Pop & Party, style d7]
 - 2026-12-25 c97: mx771.mp3 "Kickin' Heart" - Mauro Urbina [Electronic & House, style postB]
+- 2026-12-26 d4g_cane_corso_line_art.mp4: mx644.mp3 "Upbeat Jazz" - Francisco Alvear [Chill & Lo-fi, style d4]
+- 2026-12-26 c98: mx842.mp3 "Ahead of Time" - Michael Ramir C. [Funk & Disco, style postB]

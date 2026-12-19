@@ -1071,5 +1071,24 @@
   "joke": "",
   "laugh": "",
   "neon_color": ""
+ },
+ {
+  "date": "2026-12-26",
+  "model": "d4",
+  "breeds": [
+   "cane_corso"
+  ],
+  "merch": [
+   "hoodie/cane_corso/1PK_back",
+   "hoodie/cane_corso/2WH",
+   "hoodie/cane_corso/4SA_back"
+  ],
+  "bg_ids": [],
+  "music": "mx644",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "",
+  "name": "d4g_cane_corso_line_art",
+  "type": "d4"
  }
 ]
