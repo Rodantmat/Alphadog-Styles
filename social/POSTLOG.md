@@ -1114,3 +1114,12 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none.
 - Future items untouched: Dec 20 18:00Z Post A (d2g_shades_vs_ours) through Dec 25 04:00Z, 9 per channel.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (Dec 20 B). Result: OK.
+
+## 2026-12-20T17:40Z Sun Dec 20 09:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: last due slot Sun Dec 19 20:00 PT (Dec 20 04:00Z, Beagle lovers). Dec 19 10:00 PT A (18:00Z, Poodle) also re-confirmed. Dec 20 10:00 PT A (18:00Z) not yet due at 09:36 PT, so not a miss.
+- Listings: buffer-run posts runs 50657642558 (acct1) and 50657640632 (acct2), both success. Each channel 41 sent / 9 scheduled / 0 failed / 0 error / 0 overdue.
+- Dec 19 Post A 18:00Z (Poodle) sent on IG, TikTok, FB, Pinterest.
+- Dec 19 Post B 04:00Z of Dec 20 (Beagle) sent on IG, TikTok, FB, Pinterest.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Future items untouched: Dec 20 18:00Z A scheduled on all 4; Mon Dec 21 17:00Z A (Lab, laugh01_lab_leash_v6) scheduled on all 4; through Dec 25 04:00Z.
+- Final status per app: IG sent (Dec 19 A and B), TikTok sent (Dec 19 A and B), FB sent (Dec 19 A and B), Pinterest sent (Dec 19 A and B). Result: OK.
