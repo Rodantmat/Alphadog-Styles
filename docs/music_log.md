@@ -181,3 +181,5 @@
 - 2026-12-27 c99: mx763.mp3 "Lo-Fi 01" - Lily J [Electronic & House, style postB]
 - 2026-12-28 laugh01_pitbull_karaoke: mx46.mp3 "Getting Ready" - Ahjay Stelino [Hip-hop & Trap, style laugh4]
 - 2026-12-29 d2h_shades_vs_ours: mx636.mp3 "Knobs" - Eugenio Mininni [Pop & Party, style d2]
+- 2026-12-28 c100: mx927.mp3 "This Our Year! (Happy New Year!)" - Michael Ramir C. [Funk & Disco, style postB]
+- 2026-12-29 c101: mx815.mp3 "My Little Prince" - Michael Ramir C. [Feel-good, style postB]

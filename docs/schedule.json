@@ -1004,9 +1004,15 @@
     "buffer_status": "built 2026-12-20, needs scheduling"
    },
    "B": {
-    "id": "c100"
+    "id": "c100",
+    "reel": "out/postc/c100/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Funk & Disco",
+    "music": "mx927",
+    "note": "Shiba Inu lead, seed 1004; b_excl --no-a-breeds + C2_NOBREED of A breeds (pit bull, lab, frenchie, pom, shih tzu, BC, beagle); postb_variety c97-c100 ok; 6 fps sheet reviewed, designs visible. V14: only 6 shots (pool tight), greys x3 (Ice Grey/Athletic Heather/Sport Grey), Forest+Forest Green, small chest emblems on Sport Grey tee",
+    "buffer": "built 2026-12-20, needs scheduling"
    },
-   "status": "A laugh01_pitbull_karaoke built 2026-12-20; B c100 pending"
+   "status": "A laugh01_pitbull_karaoke + B c100 built 2026-12-20, need scheduling"
   },
   {
    "date": "2026-12-29",
@@ -1021,9 +1027,15 @@
     "buffer_status": "built 2026-12-20, needs scheduling"
    },
    "B": {
-    "id": "c101"
+    "id": "c101",
+    "reel": "out/postc/c101/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Feel-good",
+    "music": "mx815",
+    "note": "Boston Terrier lead, seed 1011; b_excl + A breeds excluded (incl. pit bull of Dec 28 A); postb_variety c99-c101 ok; 6 fps sheet reviewed. V14: small chest emblems on dark tees/hat/hoodie, Asphalt+Dark Grey Heather+Charcoal greys",
+    "buffer": "built 2026-12-20, needs scheduling"
    },
-   "status": "A d2h built; B c101 pending"
+   "status": "A d2h_shades_vs_ours + B c101 built 2026-12-20, need scheduling"
   }
  ]
 }
