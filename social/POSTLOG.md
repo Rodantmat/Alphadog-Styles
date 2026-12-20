@@ -1132,3 +1132,17 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none.
 - Future items untouched: Dec 21 04:00Z Boston Terrier and later, 9 per channel.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (Dec 20 A). Result: OK.
+
+## 2026-12-20T20:28Z Sun Dec 20 12:28 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked: buffer-run posts runs 50674447369 (acct2 FB+Pinterest) and 50674444761 (acct1 IG+TikTok), both success. Each channel 42 sent / 8 scheduled / 0 failed / 0 error / 0 overdue before filling.
+- Past due: Dec 20 Post B 04:00Z (Beagle c90... Beagle lovers) and Dec 20 Post A 18:00Z (Shiba/Yorkie/GSD/Golden) sent on all 4. No misses, nothing recreated.
+- SCHEDULED (plans social/plan_20261220_husky_v2_d7e_ig_tt.json on acct1, social/plan_20261220_husky_v2_d7e_fbpin.json on acct2; runs 50675118698 / 50675116480, both success, 8 RESULT scheduled):
+  - Dec 24 17:00Z A laugh02_husky_v2 (Siberian Husky, mx626, Feel-good) on IG, TikTok, FB, Pinterest. This is the slot held since Dec 19.
+  - Dec 25 17:00Z A d7e_which_one_boston (Boston Terrier / Bernese / Border Collie / Golden, mx823, Pop & Party) on IG, TikTok, FB, Pinterest.
+- Checks before scheduling: variation.py check OK for both; pick_music.py check OK (176 used of 1171, no repeat); themes differ from neighbours (c95 Funk, c96 Chill, c97 Electronic); colours: husky (Maroon tee, Khaki dad cap, foam cap) shares no colour name with c95/c96; d7e (Forest, Mint, Sand, White) shares none with c96/c97.
+- Re-list runs 50675517509 (acct2) and 50675515535 (acct1), both success: each channel 40 sent / 10 scheduled / 0 failed / 0 error. Channels now FULL (10/10) through Dec 25 17:00Z.
+- Not scheduled (channels full): Dec 26 04:00Z B c97 (built), Dec 26 18:00Z A d4g_cane_corso_line_art (built), Dec 27 04:00Z B c98 (built), Dec 27 18:00Z A d1h_gsd_belly_rub (built), Dec 28 04:00Z B c99 (built). They go in as slots free up (first at the Dec 25 04:00Z... slot clears when c96 goes out).
+- Flags: ALERT none (tomorrow Dec 21 fully scheduled, built lead runs to Dec 28). No b01-b14 or m41-m53 reels scheduled or built into the queue. Informational only: husky_v2 (Dec 24 17:00Z) has the Siberian Husky shot of c95 (Dec 24 04:00Z) one slot earlier, a breed overlap across A and B that the rules do not block; no colour, product or music repeat.
+- Forced: none. Deleted: none. Retries: none.
+- REPORT: OK. Dec 20 A and B sent on all 4 (no misses). Scheduled husky_v2 (Dec 24) and d7e (Dec 25) A on all 4. Channels full at 10/10. Built and waiting: c97, d4g, c98, d1h, c99.
+- Repo: plans commit 017604f2 on main; schedule.json and POSTLOG in the following commit.
