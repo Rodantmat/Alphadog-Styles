@@ -1123,3 +1123,12 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none.
 - Future items untouched: Dec 20 18:00Z A scheduled on all 4; Mon Dec 21 17:00Z A (Lab, laugh01_lab_leash_v6) scheduled on all 4; through Dec 25 04:00Z.
 - Final status per app: IG sent (Dec 19 A and B), TikTok sent (Dec 19 A and B), FB sent (Dec 19 A and B), Pinterest sent (Dec 19 A and B). Result: OK.
+
+## 2026-12-20T18:57Z Sun Dec 20 10:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: Post A Sun Dec 20 10:00 PT (18:00Z, Shiba/Yorkie/German Shepherd/Golden Retriever mix). Post B Dec 20 20:00 PT not yet due, so not a miss.
+- Listings: buffer-run posts runs 50664066078 (acct1 IG+TikTok, success) and 50666056228 (acct2 FB+Pinterest, success; earlier run 50664077196 stayed queued, re-dispatched).
+- Each channel: 41 sent / 9 scheduled / 0 failed / 0 error / 0 overdue.
+- Dec 20 Post A 18:00Z sent on IG, TikTok, FB, Pinterest. Dec 20 Post B 04:00Z (Beagle) sent on all 4.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Future items untouched: Dec 21 04:00Z Boston Terrier and later, 9 per channel.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (Dec 20 A). Result: OK.
