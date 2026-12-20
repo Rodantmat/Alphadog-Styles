@@ -990,6 +990,40 @@
     "buffer": "built 2026-12-19, needs scheduling"
    },
    "status": "A d1h built, needs scheduling | B c99 built, needs scheduling"
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Mon",
+   "A": {
+    "video": "social/videos/laugh01_pitbull_karaoke.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Hip-hop & Trap",
+    "music": "mx46",
+    "caption": "social/videos/laugh01_pitbull_karaoke.caption.txt",
+    "note": "laugh4 new joke 'How does a Pit Bull do karaoke? / Loud and loving.' (JOKES.md #73), laugh track 425, bg pg_pond_bridge_night_3 (real dusk park), Pit Bull merch hoodie Sand big face / foam cap blue trim heart / tee Red back / wtank Light Orange back; looped 11.5 s; variation.py check OK; 6 fps sheet reviewed",
+    "buffer_status": "built 2026-12-20, needs scheduling"
+   },
+   "B": {
+    "id": "c100"
+   },
+   "status": "A laugh01_pitbull_karaoke built 2026-12-20; B c100 pending"
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tue",
+   "A": {
+    "video": "social/videos/d2h_shades_vs_ours.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Pop & Party",
+    "music": "mx636",
+    "caption": "social/videos/d2h_shades_vs_ours.caption.txt",
+    "note": "d2 shades vs ours (brief named d5: infeasible, footage; fallback d2 = LRU automatable). Pomeranian/Shih Tzu/Border Collie/French Bulldog + end card Great Dane/Beagle/Lab; bg pa_CorrugatedSteel007A; looped 9.7 s; variation.py check OK; 6 fps sheet reviewed",
+    "buffer_status": "built 2026-12-20, needs scheduling"
+   },
+   "B": {
+    "id": "c101"
+   },
+   "status": "A d2h built; B c101 pending"
   }
  ]
 }

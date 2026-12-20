@@ -1107,5 +1107,54 @@
   "joke": "What is a Husky's secret talent? / Escaping. Always.",
   "laugh": "431",
   "neon_color": ""
+ },
+ {
+  "date": "2026-12-28",
+  "model": "laugh4",
+  "type": "laugh4",
+  "name": "laugh01_pitbull_karaoke",
+  "breeds": [
+   "american_pit_bull_terrier"
+  ],
+  "merch": [
+   "hoodie/american_pit_bull_terrier/2SA",
+   "cap_foam/american_pit_bull_terrier/3FB",
+   "tee/american_pit_bull_terrier/1RD_back",
+   "wtank/american_pit_bull_terrier/4LO_back"
+  ],
+  "bg_ids": [],
+  "music": "mx46",
+  "joke": "How does a Pit Bull do karaoke? / Loud and loving.",
+  "laugh": "425",
+  "neon_color": ""
+ },
+ {
+  "date": "2026-12-29",
+  "model": "d2",
+  "type": "d2",
+  "name": "d2h_shades_vs_ours",
+  "breeds": [
+   "pomeranian",
+   "shih_tzu",
+   "border_collie",
+   "french_bulldog",
+   "great_dane",
+   "beagle",
+   "labrador_retriever"
+  ],
+  "merch": [
+   "tee/pomeranian/2MR",
+   "wtank/shih_tzu/3MI_back",
+   "cap_dad/border_collie/2DS",
+   "hoodie/french_bulldog/5LB",
+   "wtank/great_dane/5HG",
+   "cap_dad/beagle/2DK",
+   "tee/labrador_retriever/2CR"
+  ],
+  "bg_ids": [],
+  "music": "mx636",
+  "joke": "",
+  "laugh": "",
+  "neon_color": ""
  }
 ]

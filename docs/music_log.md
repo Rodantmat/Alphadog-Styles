@@ -179,3 +179,5 @@
 - 2026-12-26 c98: mx842.mp3 "Ahead of Time" - Michael Ramir C. [Funk & Disco, style postB]
 - 2026-12-27 d1h_gsd_belly_rub: mx77.mp3 "Running Out of Time" - Ahjay Stelino [Feel-good, style d1]
 - 2026-12-27 c99: mx763.mp3 "Lo-Fi 01" - Lily J [Electronic & House, style postB]
+- 2026-12-28 laugh01_pitbull_karaoke: mx46.mp3 "Getting Ready" - Ahjay Stelino [Hip-hop & Trap, style laugh4]
+- 2026-12-29 d2h_shades_vs_ours: mx636.mp3 "Knobs" - Eugenio Mininni [Pop & Party, style d2]
