@@ -1105,3 +1105,12 @@
 - ALERT: none. Tomorrow (Dec 20 PT) is fully scheduled (A d2g 18:00Z, B c90 Dec 21 04:00Z). The built lead runs to Dec 28.
 - Result: OK, with 1 HELD (Dec 24 A husky, colour clash; generator must rebuild; slot empty until then).
 - Repo: plans commit 9fe1f5c8 on main; schedule.json and POSTLOG in the following commit.
+
+## 2026-12-20T04:40Z Sun Dec 19 20:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: Post B Sun Dec 19 20:00 PT (Dec 20 04:00Z, Beagle lead c93, schedule.json 2026-12-19 B). Post A Sun Dec 20 10:00 PT (18:00Z) not yet due, so not a miss.
+- Listings: buffer-run posts runs 50581563635 and 50581562173, both success. Each returned 100 rows (50 per channel-pair), all scheduled items visible.
+- Each channel: IG 41 sent / 9 scheduled, TikTok 41 sent / 9 scheduled, FB 41 sent / 9 scheduled, Pinterest 41 sent / 9 scheduled. 0 failed, 0 error, 0 overdue.
+- Dec 20 Post B 04:00Z (Beagle lovers, c93) sent on IG, TikTok, FB, Pinterest.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Future items untouched: Dec 20 18:00Z Post A (d2g_shades_vs_ours) through Dec 25 04:00Z, 9 per channel.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (Dec 20 B). Result: OK.
