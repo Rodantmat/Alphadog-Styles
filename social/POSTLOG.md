@@ -1147,3 +1147,12 @@
 - REPORT: OK. Dec 20 A and B sent on all 4 (no misses). Scheduled husky_v2 (Dec 24) and d7e (Dec 25) A on all 4. Channels full at 10/10. Built and waiting: c97, d4g, c98, d1h, c99.
 - Repo: plans commit 017604f2 on main; schedule.json and POSTLOG in the following commit.
 - 2026-12-21 04:41Z checker (Sun Dec 20 20:35 PT, Post B slot): checked Buffer runs 50729213501 and 50729211128. Each channel 41 sent / 9 scheduled / 0 failed / 0 error / 0 overdue. Dec 21 Post B 04:00Z (c90 Boston lead) sent on IG, TikTok, FB, Pinterest. Dec 20 Post A 18:00Z sent on all 4. Forced: none. Deleted: none.
+
+## 2026-12-21T17:41Z Mon Dec 21 09:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: Post A Mon Dec 21 09:00 PT (17:00Z, Lab, laugh01_lab_leash_v6). Post B Dec 21 20:00 PT not yet due, so not a miss.
+- Listings: buffer-run posts runs 50859637024 (acct1 IG+TikTok, success) and 50859623284 (acct2 FB+Pinterest, success).
+- Each account: 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue.
+- Dec 21 Post A 17:00Z sent on IG, TikTok, FB, Pinterest. Dec 21 Post B 04:00Z (Boston Terrier) sent on all 4.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Future items untouched: earliest scheduled Dec 22 04:00Z; 16 per account through Dec 25 17:00Z.
+- Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (Dec 21 A and B). Result: OK.
