@@ -49,6 +49,9 @@ def check(e,r=None):
         if len(ms)==1 and sc: v.append(f"merch colour repeated vs previous video: {sorted(sc)}")
         sd={re.sub(r'\D.*','',x["code"])[:1] for x in pm}&{re.sub(r'\D.*','',x["code"])[:1] for x in ms}
         if len(ms)==1 and sd: v.append("merch design repeated vs previous video")
+        # 2026-12-21 fix at source: an exact design+colour code (e.g. 2WH) worn in the previous video must not return on ANY item count (V1: never same colour/design back-to-back). Found when d4g (Dec 26) repeated the Dec 25 d7e golden polo 2WH.
+        sx={x["code"] for x in pm}&{x["code"] for x in ms}
+        if sx: v.append(f"merch design+colour {sorted(sx)} repeated vs previous video (back-to-back, rule V1)")
     # background (60 days)
     cut=(d-datetime.timedelta(days=M["cooldowns"]["background_days"])).isoformat()
     usedbg={b for x in r if x.get("date","")>=cut and x.get("date","")<e["date"] for b in (x.get("bg_ids") or [])}

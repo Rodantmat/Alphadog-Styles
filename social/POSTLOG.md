@@ -1164,3 +1164,15 @@
 - Dec 21 Post B 20:00 PT (Dec 22 04:00Z) not yet due, so not a miss.
 - Forced: none. Deleted: none. Plans: none. Retries: none.
 - Final status per app: IG sent, TikTok sent, FB sent, Pinterest sent (Dec 21 A and B). Result: OK.
+
+## 2026-12-21T20:29Z Mon Dec 21 buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked: listing runs 50889230129 (acct1 IG+TikTok) and 50889225850 (acct2 FB+Pinterest), both success. Before filling: each channel 8 scheduled, 0 failed, 0 error, 0 overdue.
+- Past due: Dec 19 18:00Z Poodle, Dec 20 04:00Z Beagle, Dec 20 18:00Z Shiba/Yorkie/GSD/Golden, Dec 21 04:00Z Boston Terrier, Dec 21 17:00Z Lab v6 all sent on IG, TikTok, FB, Pinterest. No misses, nothing recreated.
+- SCHEDULED: c97 Post B (Dec 26 04:00Z, Shiba Inu lead, mx771, Electronic & House) on all 4 via social/plan_20261221_c97_ig_tt.json (run 50890065098 success) and social/plan_20261221_c97_fbpin.json (run 50890069186 success). Re-list runs 50891170358 / 50891166577 confirm both channels at 9 scheduled.
+- Checks before scheduling: postb_variety.py c93 c90 c91 c94 c95 c96 c97 OK; c97 colours (Dark Chocolate, Stone, Asphalt, Military Green, Sport Grey) and breeds share nothing with same-day A d7e; pick_music.py check OK.
+- HELD (not scheduled): Dec 26 Post A d4g_cane_corso_line_art. Breaks rule V1: hoodie 2WH (White, design 2) repeats the Dec 25 d7e golden polo 2WH back-to-back. Fixed at source: variation.py now flags this. Generator must rebuild the Sat Dec 26 10:00 PT slot as a new version.
+- Built and waiting: Dec 27 B c98, Dec 27 A d1h_gsd_belly_rub, Dec 28 B c99, Dec 28 A laugh01_pitbull_karaoke, Dec 29 B c100, Dec 29 A d2h_shades_vs_ours, Dec 30 B c101. Next free slot per channel: 1 (9/10).
+- Flags: ALERT none (tomorrow Dec 22 is fully scheduled through Dec 25). No b01-b14 or m41-m53 reels scheduled or queued.
+- Forced: none. Deleted: none. Retries: none.
+- Final status per app: Dec 21 A and B sent on all 4. Dec 26 B (c97) scheduled on all 4. Dec 26 A missing until rebuilt. Result: PARTIAL (one A slot held for rule V1).
+- Repo: variation.py fix, schedule.json, RULES_LEDGER, plan_20261221_c97 files, this log.

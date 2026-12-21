@@ -941,7 +941,7 @@
     "theme": "Electronic & House",
     "music": "mx771",
     "note": "Shiba Inu lead, seed 9702 (first build seed 9701 led Corgi, repeated Light Pink twice and had Doberman = Dec 23 A neon breed; discarded); built 2026-12-17 with b_excl.py 12-25 + Doberman/Corgi excluded; window c95,c96; postb_variety c95 c96 c97 ok; 10.1 s; 5 fps sheet reviewed, design visible in every shot",
-    "buffer": "built 2026-12-17, needs scheduling (due Dec 26 04:00Z)"
+    "buffer": "SCHEDULED 2026-12-21 on all 4 apps (Dec 26 04:00Z, Shiba Inu lead), plans social/plan_20261221_c97_ig_tt.json (run 50890065098) + social/plan_20261221_c97_fbpin.json (run 50890069186); re-list 50891170358/50891166577 confirms 9 per channel"
    },
    "status": "A d7e SCHEDULED on all 4 apps (Dec 25 17:00Z) | B c97 built, needs scheduling (due Dec 26 04:00Z; channels FULL at 10)"
   },
@@ -955,7 +955,7 @@
     "music": "mx644",
     "caption": "social/videos/d4g_cane_corso_line_art.caption.txt",
     "note": "d4 line-art hoodies, Cane Corso (brief named d5: footage only covers a few breeds, so fallback to d4, LRU automatable). Hoodies Light Pink back, White front, Sand back; first sheet showed black hoodie design invisible -> swapped to White; variation.py check OK; sheet reviewed",
-    "buffer_status": "built 2026-12-18, needs scheduling"
+    "buffer_status": "HELD 2026-12-21 (rule V1, NOT scheduled): hoodie/cane_corso/2WH (White design 2) repeats the Dec 25 A d7e golden polo 2WH back-to-back; variation.py check now flags this (fixed at source). REBUILD FIRST: new colour/design for this slot as a NEW version with a new name, check against d7e and the next A d1h, then schedule."
    },
    "B": {
     "id": "c98",
