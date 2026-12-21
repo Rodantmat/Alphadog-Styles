@@ -1,0 +1,15 @@
+name: amazon-traffic
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - env:
+          AMZ_LWA_CLIENT_ID: ${{ secrets.AMZ_CLIENT || secrets.AMZ_LWA_CLIENT_ID }}
+          AMZ_LWA_CLIENT_SECRET: ${{ secrets.AMZ_SECRET || secrets.AMZ_LWA_CLIENT_SECRET }}
+          AMZ_LWA_REFRESH_TOKEN: ${{ secrets.AMZ_REFRESH || secrets.AMZ_LWA_REFRESH_TOKEN }}
+        run: python3 scripts/amazon_traffic.py
