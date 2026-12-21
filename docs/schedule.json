@@ -1036,6 +1036,21 @@
     "buffer": "built 2026-12-20, needs scheduling"
    },
    "status": "A d2h_shades_vs_ours + B c101 built 2026-12-20, need scheduling"
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Wed",
+   "A": {
+    "video": "social/videos/d3h_scenery_mixed.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Chill & Lo-fi",
+    "music": "mx85",
+    "caption": "social/videos/d3h_scenery_mixed.caption.txt",
+    "note": "d3 scenery (brief named d5: infeasible, footage; fallback d3 = LRU automatable via vidD3c.py): bulldog tee Red back, poodle wtank Light Orange back, aussie tee Natural big face, yorkie wtank Tahiti back, havanese hoodie Sand back, bichon tank White big face, pointer wtank Midnight Navy back, maltese polo White emblem; 8 real scenery photos (bgmatch scenery); looped 11.0 s; 3 views; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe. Minor: White shares family with c101 dad cap",
+    "buffer_status": "built 2026-12-21, needs scheduling"
+   },
+   "B": {},
+   "status": "A d3h built, needs scheduling | B missing (build c102)"
   }
  ]
 }

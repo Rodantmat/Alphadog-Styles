@@ -1156,5 +1156,36 @@
   "joke": "",
   "laugh": "",
   "neon_color": ""
+ },
+ {
+  "date": "2026-12-30",
+  "model": "d3",
+  "type": "d3",
+  "name": "d3h_scenery_mixed",
+  "breeds": [
+   "bulldog",
+   "poodle",
+   "australian_shepherd",
+   "yorkshire_terrier",
+   "havanese",
+   "bichon_frise",
+   "german_shorthaired_pointer",
+   "maltese"
+  ],
+  "merch": [
+   "tee/bulldog/1RD_back",
+   "wtank/poodle/1LO_back",
+   "tee/australian_shepherd/5NA",
+   "wtank/yorkshire_terrier/1TB_back",
+   "hoodie/havanese/1SA_back",
+   "tank/bichon_frise/5WH",
+   "wtank/german_shorthaired_pointer/1NV_back",
+   "polo/maltese/3WH"
+  ],
+  "bg_ids": [],
+  "music": "mx85",
+  "joke": "",
+  "laugh": "",
+  "neon_color": ""
  }
 ]
