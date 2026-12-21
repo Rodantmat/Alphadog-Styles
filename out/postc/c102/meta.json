@@ -1,0 +1,139 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "98428@6ae57afb_Dark Chocolate",
+   "raw": "98428",
+   "breed": "Siberian Husky",
+   "colour": "Dark Chocolate",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_syferfontein_6d_clear_puresky_1_v2.jpg",
+   "bgname": "Syferfontein 6d Clear (Pure Sky) (variant 2)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 7.4
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "102045@6ae6ccc7_Light Blue",
+   "raw": "102045",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Light Blue",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Wood051_v3.jpg",
+   "bgname": "Wood 051 (variant 3)",
+   "fam": "texture:x:0",
+   "ratio": 6.7
+  },
+  {
+   "i": 2,
+   "prod": "Hoodie",
+   "cam": "111847@6ae57435_Maroon",
+   "raw": "111847",
+   "breed": "Beagle",
+   "colour": "Maroon",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_belfast_sunset_puresky_1_v1.jpg",
+   "bgname": "Belfast Sunset (Pure Sky) (variant 1)",
+   "fam": "hdri:outdoor:5",
+   "ratio": 6.0
+  },
+  {
+   "i": 3,
+   "prod": "Polo",
+   "cam": "102236@6ae7a129_Athletic Heather",
+   "raw": "102236",
+   "breed": "Cane Corso",
+   "colour": "Athletic Heather",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_CorrugatedSteel006C.jpg",
+   "bgname": "Corrugated Steel 006 C",
+   "fam": "texture:x:1",
+   "ratio": 7.0
+  },
+  {
+   "i": 4,
+   "prod": "Hoodie",
+   "cam": "111848@6ae589cb_Sport Grey",
+   "raw": "111848",
+   "breed": "Labrador Retriever",
+   "colour": "Sport Grey",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_wooden_studio_08_0_v2.jpg",
+   "bgname": "Wooden Studio 08 (variant 2)",
+   "fam": "hdri:studio:3",
+   "ratio": 7.0
+  },
+  {
+   "i": 5,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a4f1_Khaki",
+   "raw": "135042",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Khaki",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Fingerprints003.jpg",
+   "bgname": "Fingerprints 003",
+   "fam": "texture:x:2",
+   "ratio": 7.4
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100616@6ae5813c_Ice Grey",
+   "raw": "100616",
+   "breed": "Border Collie",
+   "colour": "Ice Grey",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_schadowplatz_3_v3.jpg",
+   "bgname": "Schadowplatz (variant 3)",
+   "fam": "hdri:outdoor:0",
+   "ratio": 6.4
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.255419501133788,
+ "shot_len": 1.0216780045351472,
+ "variant": "v5",
+ "hook_id": 2
+}
