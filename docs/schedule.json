@@ -949,13 +949,13 @@
    "date": "2026-12-26",
    "weekday": "Sat",
    "A": {
-    "video": "social/videos/d4g_cane_corso_line_art.mp4",
+    "video": "social/videos/d4g_cane_corso_line_art_v2.mp4",
     "slot": "09:00 PT weekdays / 10:00 PT weekends",
     "theme": "Chill & Lo-fi",
     "music": "mx644",
-    "caption": "social/videos/d4g_cane_corso_line_art.caption.txt",
-    "note": "d4 line-art hoodies, Cane Corso (brief named d5: footage only covers a few breeds, so fallback to d4, LRU automatable). Hoodies Light Pink back, White front, Sand back; first sheet showed black hoodie design invisible -> swapped to White; variation.py check OK; sheet reviewed",
-    "buffer_status": "HELD 2026-12-21 (rule V1, NOT scheduled): hoodie/cane_corso/2WH (White design 2) repeats the Dec 25 A d7e golden polo 2WH back-to-back; variation.py check now flags this (fixed at source). REBUILD FIRST: new colour/design for this slot as a NEW version with a new name, check against d7e and the next A d1h, then schedule."
+    "caption": "social/videos/d4g_cane_corso_line_art_v2.caption.txt",
+    "note": "replaces d4g_cane_corso_line_art (HELD rule V1: 2WH white design 2 = d7e golden polo 2WH). v2: Cane Corso hoodies Light Blue back design 1, Sand back design 4, Black back design 3 (no 2WH; no design+colour code shared with d7e 2SA/2WH/1FO/3MI, d1h 2NV/2BK/2DR, c97 Dark Chocolate/Military Green/Sport Grey, c98 tees only). Minor: c98 has a Light Blue tee (Bernese), c99 a Pink cap (Cane Corso) so no pink used; mx644 unchanged (old version never posted); new bgs pa_Paper006/Fingerprints001/PaintedBricks001/Footsteps002; looped 12.2 s; 6 fps sheet reviewed, design visible on every hoodie, no fringe; variation.py check OK",
+    "buffer_status": "rebuilt 2026-12-21, needs scheduling"
    },
    "B": {
     "id": "c98",
@@ -966,7 +966,7 @@
     "note": "Border Collie lead, seed 9803 (9801/9802 discarded: Soft Pink/Pink/White/bg clashes with same-day A); excludes A colours+bg+Hoodie; postb_variety c96 c97 c98 ok; 10.1 s; 6 fps sheet reviewed, designs visible, no fringe. Minor: Soft Cream tee vs A Sand hoodie.",
     "buffer": "built 2026-12-18, needs scheduling (due Dec 27 04:00Z)"
    },
-   "status": "A d4g built, needs scheduling | B c98 built, needs scheduling"
+   "status": "A d4g_v2 built, needs scheduling | B c98 built, needs scheduling"
   },
   {
    "date": "2026-12-27",
