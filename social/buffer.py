@@ -39,6 +39,12 @@ elif c == "recent":
     for e in (gql(q, {"o": org()}).get("posts") or {}).get("edges") or []:
         n = e["node"]; print("POST", n["id"], n["status"], n["dueAt"], n["channelService"], repr((n["text"] or "")[:50]))
         if n.get("error"): print("POSTERROR", n["id"], json.dumps(n["error"])[:700])
+elif c == "metrics":
+    # read-only: per-post metrics of the newest 100 sent posts
+    q = 'query($o:OrganizationId!){posts(input:{organizationId:$o,sort:[{field:dueAt,direction:desc}]},first:100){edges{node{id status dueAt channelService text metrics{name type value}}}}}'
+    for e in (gql(q, {"o": org()}).get("posts") or {}).get("edges") or []:
+        n = e["node"]
+        if n["status"]=="sent": print("MET", n["dueAt"][:16], n["channelService"], json.dumps({m["type"]:m["value"] for m in (n.get("metrics") or [])}), repr((n["text"] or "")[:40]))
 elif c == "delete":
     ids=sys.argv[2:]
     if ids==["ALL"]:
