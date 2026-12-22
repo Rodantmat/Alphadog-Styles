@@ -955,7 +955,7 @@
     "music": "mx644",
     "caption": "social/videos/d4g_cane_corso_line_art_v2.caption.txt",
     "note": "replaces d4g_cane_corso_line_art (HELD rule V1: 2WH white design 2 = d7e golden polo 2WH). v2: Cane Corso hoodies Light Blue back design 1, Sand back design 4, Black back design 3 (no 2WH; no design+colour code shared with d7e 2SA/2WH/1FO/3MI, d1h 2NV/2BK/2DR, c97 Dark Chocolate/Military Green/Sport Grey, c98 tees only). Minor: c98 has a Light Blue tee (Bernese), c99 a Pink cap (Cane Corso) so no pink used; mx644 unchanged (old version never posted); new bgs pa_Paper006/Fingerprints001/PaintedBricks001/Footsteps002; looped 12.2 s; 6 fps sheet reviewed, design visible on every hoodie, no fringe; variation.py check OK",
-    "buffer_status": "rebuilt 2026-12-21, needs scheduling"
+    "buffer_status": "HELD 2026-12-22 (NOT scheduled): rule V1 clash. Light Blue hoodie (1LB back, design 1) is back-to-back with c98 Light Blue tee (Bernese Mountain Dog, Dec 27 04:00Z). c98 was built 2026-12-18, before this v2 rebuild (2026-12-21), and this rebuild introduced the clash. Generator must rebuild the Sat Dec 26 10:00 PT slot with a colour not used by c98 (Athletic Heather, Heather Navy, Soft Cream, Khaki, Forest Green, Maroon, Light Blue). Slot Dec 26 18:00Z is EMPTY on Buffer."
    },
    "B": {
     "id": "c98",
@@ -964,9 +964,9 @@
     "theme": "Funk & Disco",
     "music": "mx842",
     "note": "Border Collie lead, seed 9803 (9801/9802 discarded: Soft Pink/Pink/White/bg clashes with same-day A); excludes A colours+bg+Hoodie; postb_variety c96 c97 c98 ok; 10.1 s; 6 fps sheet reviewed, designs visible, no fringe. Minor: Soft Cream tee vs A Sand hoodie.",
-    "buffer": "built 2026-12-18, needs scheduling (due Dec 27 04:00Z)"
+    "buffer": "SCHEDULED 2026-12-22 on all 4 apps (Dec 27 04:00Z), plans social/plan_20261222_c98_d1h_c99_ig_tt.json (run 51159992180) and social/plan_20261222_c98_d1h_c99_fbpin.json (run 51160008276); re-list runs 51161193582 / 51161203286 confirm 10 per channel. Minor (not held): Heather Navy tee vs next-day Navy hoodie 2NV (d1h)."
    },
-   "status": "A d4g_v2 built, needs scheduling | B c98 built, needs scheduling"
+   "status": "A d4g_cane_corso_line_art_v2 HELD 2026-12-22 (V1 Light Blue clash with c98; needs rebuild) | B c98 SCHEDULED 2026-12-22 on all 4 apps (Dec 27 04:00Z)"
   },
   {
    "date": "2026-12-27",
@@ -978,7 +978,7 @@
     "music": "mx77",
     "caption": "social/videos/d1h_gsd_belly_rub.caption.txt",
     "note": "d1 gag (brief named d5: infeasible, footage; fallback d1 LRU): German Shepherd tough guy rolls over for belly rub; navy hoodie, black polo, spruce dad cap; bg pg_kloofendal_48d_partly_cloudy_puresky_4; variation.py check OK; sheet reviewed",
-    "buffer_status": "built 2026-12-19, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-22 on all 4 apps (Sun Dec 27 18:00Z), same plan files. variation.py check OK; music mx77 used once. Minor (not held): spruce dad cap vs c99 Military Green hoodie."
    },
    "B": {
     "id": "c99",
@@ -987,9 +987,9 @@
     "theme": "Electronic & House",
     "music": "mx763",
     "note": "German Shorthaired Pointer lead, seed 9901; b_excl + b_window (c97,c98); postb_variety c97 c98 c99 ok; 6 fps sheet reviewed, designs visible, no fringe. Minor: Military Green hoodie vs A spruce cap (same-day)",
-    "buffer": "built 2026-12-19, needs scheduling"
+    "buffer": "SCHEDULED 2026-12-22 on all 4 apps (Dec 28 04:00Z), same plan files; postb_variety c97-c99 ok; music mx763 used once."
    },
-   "status": "A d1h built, needs scheduling | B c99 built, needs scheduling"
+   "status": "A d1h SCHEDULED 2026-12-22 on all 4 apps (Dec 27 18:00Z) | B c99 SCHEDULED 2026-12-22 on all 4 apps (Dec 28 04:00Z)"
   },
   {
    "date": "2026-12-28",
@@ -1047,7 +1047,7 @@
     "music": "mx85",
     "caption": "social/videos/d3h_scenery_mixed.caption.txt",
     "note": "d3 scenery (brief named d5: infeasible, footage; fallback d3 = LRU automatable via vidD3c.py): bulldog tee Red back, poodle wtank Light Orange back, aussie tee Natural big face, yorkie wtank Tahiti back, havanese hoodie Sand back, bichon tank White big face, pointer wtank Midnight Navy back, maltese polo White emblem; 8 real scenery photos (bgmatch scenery); looped 11.0 s; 3 views; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe. Minor: White shares family with c101 dad cap",
-    "buffer_status": "built 2026-12-21, needs scheduling"
+    "buffer_status": "NOT SCHEDULED. Fails rule V1 (new check, 2026-12-22): White merch also worn in c101 (Dec 29 Post B), white item(s): Dad Hat (Doberman Pinscher). Rebuild before scheduling. The earlier 'minor' note is no longer accepted."
    },
    "B": {
     "id": "c102",

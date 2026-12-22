@@ -1192,3 +1192,22 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none.
 - Watch: Sat Dec 26 A (10:00 PT = 18:00Z) not yet in Buffer. Left to the auto-scheduler.
 - Final status per app: Dec 22 A and Dec 21 B sent on all 4 apps. Result: OK.
+
+## 2026-12-22T20:32Z Tue Dec 22 12:32 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked: listings before filling, acct1 IG+TikTok run 51158821075 and acct2 FB+Pinterest run 51158832732 (both success). Each channel 7 scheduled / 0 failed / 0 error / 0 overdue.
+- Past due: Dec 21 B (04:00Z, American Pit Bull Terrier) and Dec 22 A (17:00Z, d3g Which one is yours) sent on all 4. No misses, nothing recreated.
+- SCHEDULED (channels now 10/10 through Dec 28 04:00Z):
+  - Dec 27 04:00Z B c98 (Border Collie, Funk & Disco, mx842) on IG, TikTok, FB, Pinterest.
+  - Dec 27 18:00Z A d1h_gsd_belly_rub (German Shepherd, Feel-good, mx77) on IG, TikTok, FB, Pinterest.
+  - Dec 28 04:00Z B c99 (German Shorthaired Pointer, Electronic & House, mx763) on IG, TikTok, FB, Pinterest.
+  - Plans: social/plan_20261222_c98_d1h_c99_ig_tt.json (run 51159992180, 6 RESULT scheduled) and social/plan_20261222_c98_d1h_c99_fbpin.json (run 51160008276, 6 RESULT scheduled). Re-list runs 51161193582 / 51161203286 confirm 10 scheduled per channel.
+- HELD (not scheduled): Sat Dec 26 A d4g_cane_corso_line_art_v2 (18:00Z slot now EMPTY on Buffer). Rule V1 clash: Light Blue hoodie (1LB back) back-to-back with c98 Light Blue tee. c98 was built Dec 18, before this v2 rebuild (Dec 21), so the rebuild introduced the clash. Generator must rebuild the Dec 26 slot.
+- Checks before scheduling: variation.py check OK for d1h and d4g (d4g fails under the new neighbour check, see below); postb_variety c96..c102 ok; music mx77 / mx763 / mx842 used once each (no repeat); colours checked against both neighbours in the feed.
+- Minor, not held: c98 Heather Navy tee vs d1h Navy hoodie (not an exact colour name); d1h spruce dad cap vs c99 Military Green hoodie (flagged by the builder).
+- FIXED AT SOURCE: scripts/video/variation.py check only compared Post A with earlier Post A entries, so it missed Post B neighbours. It now also compares Post A colour names with the Post B reels posted on either side of it (out/postc/*/meta.json via docs/schedule.json). Tested: d4g_v2 fails (light blue); d1h, pitbull (Dec 28), d2h (Dec 29) pass; d7e and husky v2 still pass.
+- NEW FLAG: d3h_scenery_mixed (Dec 30 A, built, not scheduled) now FAILS V1: White Doberman dad hat repeats the white in c101 (Dec 29 B). The old 'minor' note no longer stands. Rebuild before scheduling.
+- Historic (already posted, untouched): the new check finds 21 older Post A entries (Nov 12 to Dec 18) that share an exact colour name with an adjacent Post B reel, mostly White, Black, Athletic Heather or Light Blue. The owner should decide whether the strict reading of V1 applies to posted history.
+- Built and waiting: pitbull Dec 28 A + c100 Dec 28 B (Dec 29 04:00Z), d2h Dec 29 A + c101 Dec 29 B, d3h (fails V1) + c102 Dec 30 B.
+- Forced: none. Deleted: none. Retries: none. ALERT: none for tomorrow (Dec 23 A d6g and B c94/c95 already on Buffer).
+- Final status per app: Dec 21 B and Dec 22 A sent on all 4. Dec 27 B c98, Dec 27 A d1h, Dec 28 B c99 scheduled on all 4. Dec 26 A HELD (empty slot). Result: PARTIAL (one Saturday A slot held for V1).
+- Repo: plan files commit 1ea1423 on main; variation.py, schedule.json, RULES_LEDGER V1 row and this log in the following commit.

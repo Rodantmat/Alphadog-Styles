@@ -16,7 +16,7 @@ Last audit: 2026-11-10.
 ## Video / post
 | ID | Rule | Where enforced | Status |
 |---|---|---|---|
-| V1 | Never same colour / merch type / design back-to-back | postc2_build.order() cost | ENFORCED (verify per build) |
+| V1 | Never same colour / merch type / design back-to-back | postc2_build.order() cost (Post B, C2_NOCOL/C2_NOPROD); variation.py check (Post A vs earlier Post A, exact design+colour code; since 2026-12-22 also exact colour name vs the Post B reels on either side of it, in the feed) | ENFORCED (verify per build). 2026-12-22 fix at source: the Post A check did not compare with Post B, so d4g_v2 Light Blue repeated c98 Light Blue tee. Historic overlaps (Nov 12 to Dec 18 Post A/B pairs) are already posted and left untouched |
 | V2 | Every shot must show the dog design clearly; no cut-off, no tag-only | docs/cutout_blocklist.json via postc_build.pool() | ENFORCED (75 cutouts reviewed by eye) |
 | V3 | One image per frame, never split/stacked; 40% people (4 different); fades; never repeat person/merch/design/breed | postc2_build | ENFORCED |
 | V4 | Text never over merch; hook top, CTA bottom | postc2_build add_text positions | CHECKED by frame review |

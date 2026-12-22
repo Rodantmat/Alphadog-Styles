@@ -17,6 +17,27 @@ def is_self(x,e):
     """2026-11-30 fix at source: an entry already committed to the registry (variation.py commit / pick_music commit) must not clash with ITS OWN registration (scheduler re-check produced false 'music already used' / 'neon breed already had its week')."""
     if x.get("date")!=e.get("date") or (x.get("model") or x.get("type"))!=e.get("model"): return False
     return (x.get("name")==e["name"]) if e.get("name") else (x.get("music")==e.get("music"))
+def _colour_name(s):
+    return re.sub(r"^(Dad Hat|Foam Trucker Hat|Foam Trucker|Foam Hat)\s+","",s).strip().lower()
+def a_colours(e):
+    """colour names of this Post A's merch, from the catalog (caps lose their 'Dad Hat' prefix)"""
+    cat={x["file"]:x for x in CAT}; out=set()
+    for m in e.get("merch",[]):
+        p=parse(m); c=cat.get(f"{p['product']}/{p['breed']}/{p['code']}.webp")
+        if c and c.get("colour"): out.add(_colour_name(c["colour"]))
+    return out
+def b_neighbour_colours(date):
+    """colours worn in the Post B reels that sit on either side of this Post A in the feed: Post B of the day before (posted 04:00Z the same day) and Post B of this day (posted next morning 04:00Z)"""
+    sch={x["date"]:x for x in json.load(open("docs/schedule.json",encoding="utf-8"))["days"]}
+    d=datetime.date.fromisoformat(date); out=set()
+    for dd in (d-datetime.timedelta(days=1), d):
+        pid=((sch.get(dd.isoformat()) or {}).get("B") or {}).get("id")
+        mp=f"out/postc/{pid}/meta.json" if pid else None
+        if mp and os.path.exists(mp):
+            for m in json.load(open(mp,encoding="utf-8")).get("meta",[]):
+                c=_colour_name(m.get("colour") or "")
+                if c and c!="none": out.add(c)
+    return out
 def check(e,r=None):
     r=r if r is not None else reg(); r=[x for x in r if not is_self(x,e)]; v=[]; d=datetime.date.fromisoformat(e["date"]); past=[x for x in r if x.get("date","")<e["date"] and x.get("model") or x.get("type")]
     past=sorted([x for x in r if x.get("date","")<e["date"]],key=lambda x:x["date"]); prev=past[-1] if past else None
@@ -73,6 +94,9 @@ def check(e,r=None):
         if not j: v.append("joke videos need a joke")
         if j and any((x.get("joke") or "").lower().strip()==j for x in r): v.append("joke already used")
         if e.get("laugh") and any(x.get("laugh")==e["laugh"] for x in r): v.append("laugh track already used")
+    # 2026-12-22 fix at source: Post A was only compared with earlier Post A entries, so a colour worn in the Post B reel on either side of it could repeat back-to-back (d4g_v2 Light Blue hoodie vs c98 Light Blue tee, Dec 26-27). Exact colour name, as C2_NOCOL does for the same day.
+    both=a_colours(e)&b_neighbour_colours(e["date"])
+    if both: v.append(f"colour {sorted(both)} also worn in the Post B reel next to this Post A (rule V1, back-to-back)")
     return v
 def brief(date):
     r=reg(); d=datetime.date.fromisoformat(date); dow=d.strftime("%a")
