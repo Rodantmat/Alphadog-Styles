@@ -87,3 +87,4 @@ Bank extension (2026-12-05, owner: expand every library) - same rules, one per l
 77. Why is the Bulldog so calm? | Too comfy to care. | english_bulldog
 78. How does a Doberman say thanks? | With a loyal stare. | doberman_pinscher
 79. What does a Rottweiler dream of? | Belly rubs. | rottweiler
+80. What is a Pug's New Year's resolution? | Same nap, new year. | pug

@@ -1141,51 +1141,82 @@
  {
   "date": "2026-12-26",
   "model": "d4",
-  "type": "d4",
-  "name": "d4g_cane_corso_line_art_v2",
+  "name": "d4g_cane_corso_line_art_v3",
   "breeds": [
    "cane_corso"
   ],
   "merch": [
-   "hoodie/cane_corso/1LB_back",
-   "hoodie/cane_corso/4SA_back",
+   "hoodie/cane_corso/4AS_back",
+   "hoodie/cane_corso/1PK_back",
    "hoodie/cane_corso/3BK_back"
   ],
-  "bg_ids": [],
   "music": "mx644",
   "joke": "",
   "laugh": "",
-  "neon_color": ""
+  "neon_color": "",
+  "type": "d4",
+  "bg_ids": [
+   "pa_MetalWalkway005.jpg",
+   "pa_PaintedBricks003.jpg",
+   "pa_Pipe001.jpg"
+  ]
  },
  {
   "date": "2026-12-30",
   "model": "d3",
-  "type": "d3",
-  "name": "d3h_scenery_mixed",
+  "name": "d3h_scenery_mixed_v2",
   "breeds": [
    "bulldog",
    "poodle",
    "australian_shepherd",
    "yorkshire_terrier",
+   "cavalier_king_charles_spaniel",
    "havanese",
-   "bichon_frise",
-   "german_shorthaired_pointer",
-   "maltese"
+   "dachshund"
   ],
   "merch": [
    "tee/bulldog/1RD_back",
    "wtank/poodle/1LO_back",
    "tee/australian_shepherd/5NA",
    "wtank/yorkshire_terrier/1TB_back",
+   "tee/cavalier_king_charles_spaniel/2FO",
    "hoodie/havanese/1SA_back",
-   "tank/bichon_frise/5WH",
-   "wtank/german_shorthaired_pointer/1NV_back",
-   "polo/maltese/3WH"
+   "polo/dachshund/2NV"
   ],
-  "bg_ids": [],
   "music": "mx85",
   "joke": "",
   "laugh": "",
-  "neon_color": ""
+  "neon_color": "",
+  "type": "d3",
+  "bg_ids": [
+   "pg_kloppenheim_02_puresky_5.jpg",
+   "pg_blue_grotto_0.jpg",
+   "pg_the_sky_is_on_fire_7.jpg",
+   "pg_quadrangle_sunny_11.jpg",
+   "pg_cape_hill_4.jpg",
+   "pg_potsdamer_platz_2.jpg",
+   "pg_docklands_01_2.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "model": "laugh2",
+  "name": "laugh02_pug_nye",
+  "breeds": [
+   "pug"
+  ],
+  "merch": [
+   "tee/pug/1CR_back",
+   "hoodie/pug/3BK_back",
+   "cap_dad/pug/2DR"
+  ],
+  "music": "mx404",
+  "joke": "What is a Pug's New Year's resolution? / Same nap, new year.",
+  "laugh": "428",
+  "neon_color": "",
+  "type": "laugh2",
+  "bg_ids": [
+   "pg_autumn_field_puresky_10.jpg"
+  ]
  }
 ]
