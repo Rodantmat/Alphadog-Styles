@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100623@6ae58cd3_Light Pink",
+   "raw": "100623",
+   "breed": "Chihuahua",
+   "colour": "Light Pink",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_05_6.jpg",
+   "bgname": "Ferndale Studio 05",
+   "fam": "hdri:studio:4",
+   "ratio": 10.4
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98426@6ae5797d_Charcoal",
+   "raw": "98426",
+   "breed": "Great Dane",
+   "colour": "Charcoal",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Footsteps001.jpg",
+   "bgname": "Footsteps 001",
+   "fam": "texture:x:0",
+   "ratio": 6.4
+  },
+  {
+   "i": 2,
+   "prod": "Foam Trucker Hat",
+   "cam": "110570@6ae7a160_none",
+   "raw": "110570",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "none",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_wasteland_clouds_puresky_3.jpg",
+   "bgname": "Wasteland Clouds (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.4
+  },
+  {
+   "i": 3,
+   "prod": "Tee B",
+   "cam": "102044@6ae6cad9_Ash",
+   "raw": "102044",
+   "breed": "Standard Poodle",
+   "colour": "Ash",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_RoofingTiles015A.jpg",
+   "bgname": "Roofing Tiles 015 A",
+   "fam": "texture:x:5",
+   "ratio": 5.2
+  },
+  {
+   "i": 4,
+   "prod": "Tee A",
+   "cam": "100617@6ae57c32_Sand",
+   "raw": "100617",
+   "breed": "Shiba Inu",
+   "colour": "Sand",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_wooden_studio_17_8.jpg",
+   "bgname": "Wooden Studio 17",
+   "fam": "hdri:studio:3",
+   "ratio": 12.0
+  },
+  {
+   "i": 5,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae79f69_Pink",
+   "raw": "135042",
+   "breed": "German Shepherd",
+   "colour": "Pink",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Net004A.jpg",
+   "bgname": "Net 004 A",
+   "fam": "texture:x:0",
+   "ratio": 10.4
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "100682@6ae56b42_White",
+   "raw": "100682",
+   "breed": "French Bulldog",
+   "colour": "White",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_cedar_bridge_6.jpg",
+   "bgname": "Cedar Bridge",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.1
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "97992@6ae58506_Military Green",
+   "raw": "97992",
+   "breed": "Australian Shepherd",
+   "colour": "Military Green",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_OfficeCeiling003.jpg",
+   "bgname": "Office Ceiling 003",
+   "fam": "texture:x:3",
+   "ratio": 5.8
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.20897959183673254,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 3
+}
