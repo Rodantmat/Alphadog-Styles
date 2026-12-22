@@ -1176,3 +1176,6 @@
 - Forced: none. Deleted: none. Retries: none.
 - Final status per app: Dec 21 A and B sent on all 4. Dec 26 B (c97) scheduled on all 4. Dec 26 A missing until rebuilt. Result: PARTIAL (one A slot held for rule V1).
 - Repo: variation.py fix, schedule.json, RULES_LEDGER, plan_20261221_c97 files, this log.
+- 2026-12-22T04:41Z CHECKER (slots Dec 21 A 09:00 PT and B 20:00 PT; run ~20:35 PT): buffer-run posts listed for account 1 (IG+TikTok) and account 2 (FB+Pinterest), both success. Checked: Dec 21 A (laugh01_lab_leash, Lab) sent on IG, TikTok, FB, Pinterest at 2026-12-21T17:00Z. Dec 21 B (American Pit Bull Terrier lead) sent on IG, TikTok, FB, Pinterest at 2026-12-22T04:00Z. No failed or error items. No overdue scheduled items. Next: Dec 22 A (Which one is yours, 17:00Z) and Dec 22 B (Pembroke Welsh Corgi, 2026-12-23T04:00Z) scheduled on all 4.
+- Forced: none. Deleted: none. Retries: none. ALERT: none.
+- Final status per app: Dec 21 A and B sent on all 4 apps. Result: OK.
