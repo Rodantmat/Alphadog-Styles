@@ -429,3 +429,4 @@
 2026-12-22T22:52Z generator run started
 2026-12-22T23:14Z generator PROGRESS: rebuilt Dec 26 A d4g_v3 and Dec 30 A d3h_v2 (V1 fixes), built Dec 31 A laugh02_pug_nye; Dec 31 B building (cold C2 sprite cache warming)
 2026-12-22T23:41Z generator FINISH: REBUILT Dec 26 A d4g_cane_corso_line_art_v3 (V1 Light Blue vs c98) and Dec 30 A d3h_scenery_mixed_v2 (V1 White vs c101); BUILT Dec 31 A laugh02_pug_nye (laugh2, joke #80, mx404) + B c103 (Chihuahua lead, mx698). Lead: A+B built through Dec 31 (9 days). Open flags: none (Dec 26 and Dec 30 A now need scheduling by the auto-scheduler). variation.py check OK, postb_variety c101 c102 c103 OK, pick_music check OK. Problems: no add_repo tool (used existing clone); cold C2 cache warm-up took ~75 min; lib_fix audit still running at report time (prefix-level sheet review of every built item done, no fringe).
+2026-12-22T23:47Z generator addendum: lib_fix audit finished: AUDIT items 5159 fail 0.
