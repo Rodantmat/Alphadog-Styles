@@ -1182,3 +1182,13 @@
 - 2026-12-22T17:45Z CHECKER (slots Dec 22 A 09:00 PT = 17:00Z, and Dec 21 B 20:00 PT = Dec 22 04:00Z; run ~39 min after): buffer-run posts listed for account 1 (IG+TikTok, run 51125690741) and account 2 (FB+Pinterest, run 51125686628), both success. Checked: Dec 22 A (d3g_scenery_mixed, "Which one is yours? Eight breeds, eight real places") sent on IG, TikTok, FB, Pinterest at 2026-12-22T17:00Z. Dec 21 B (American Pit Bull Terrier lead) sent on IG, TikTok, FB, Pinterest at 2026-12-22T04:00Z. No failed, error or overdue items. Future: 7 scheduled per channel, Dec 23 A/B through Dec 26 B (04:00Z). Dec 26 A (Sat 10:00 PT) not yet scheduled; left to the auto-scheduler.
 - Forced: none. Deleted: none. Retries: none. ALERT: none.
 - Final status per app: Dec 22 A and Dec 21 B sent on all 4 apps. Result: OK.
+
+## 2026-12-22T18:42Z Tue Dec 22 10:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: buffer-run posts runs 51138044376 (acct1 IG+TikTok, success) and 51138059024 (acct2 FB+Pinterest, success).
+- Each account (100-post window): 86 sent / 14 scheduled / 0 failed / 0 error / 0 overdue. All scheduled items are due Dec 23 04:00Z or later.
+- Dec 22 A 17:00Z (d3g_scenery_mixed, "Which one is yours?") sent on IG, TikTok, FB, Pinterest. Pinterest text matches plan_20261217_d3g_c94_fbpin.json.
+- Dec 22 B 04:00Z (Dec 21 20:00 PT, American Pit Bull Terrier) sent on all 4.
+- Dec 22 B 20:00 PT (Dec 23 04:00Z) not yet due, so not a miss.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Watch: Sat Dec 26 A (10:00 PT = 18:00Z) not yet in Buffer. Left to the auto-scheduler.
+- Final status per app: Dec 22 A and Dec 21 B sent on all 4 apps. Result: OK.
