@@ -1211,3 +1211,12 @@
 - Forced: none. Deleted: none. Retries: none. ALERT: none for tomorrow (Dec 23 A d6g and B c94/c95 already on Buffer).
 - Final status per app: Dec 21 B and Dec 22 A sent on all 4. Dec 27 B c98, Dec 27 A d1h, Dec 28 B c99 scheduled on all 4. Dec 26 A HELD (empty slot). Result: PARTIAL (one Saturday A slot held for V1).
 - Repo: plan files commit 1ea1423 on main; variation.py, schedule.json, RULES_LEDGER V1 row and this log in the following commit.
+
+## 2026-12-23T04:40Z Tue Dec 22 20:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: buffer-run posts runs 51248389369 (acct1 IG+TikTok, success) and 51248404581 (acct2 FB+Pinterest, success).
+- Each account (100-post window): 82 sent / 18 scheduled / 0 failed / 0 error / 0 overdue. Nothing scheduled is due before Dec 23 17:00Z.
+- Post B 20:00 PT Dec 22 (Dec 23 04:00Z, c94 Pembroke Welsh Corgi, Feel-good, cc29814) matches docs/schedule.json and is sent on IG, TikTok, FB, Pinterest.
+- Dec 22 A 17:00Z (d3g_scenery_mixed) and Dec 22 B 04:00Z (Pit Bull) remain sent on all 4 apps.
+- Forced: none. Deleted: none. Plans: none. Retries: none.
+- Watch: Doberman Dec 23 A (17:00Z) is scheduled on all 4 apps; the 09:34 PT checker covers it.
+- Final status per app: Dec 23 B (Pembroke Welsh Corgi) sent on IG, TikTok, FB, Pinterest. Result: OK.
