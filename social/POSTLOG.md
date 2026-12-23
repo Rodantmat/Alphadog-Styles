@@ -1220,3 +1220,12 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none.
 - Watch: Doberman Dec 23 A (17:00Z) is scheduled on all 4 apps; the 09:34 PT checker covers it.
 - Final status per app: Dec 23 B (Pembroke Welsh Corgi) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-23T17:39Z Wed Dec 23 09:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: buffer-run posts runs 51396145599 (acct1 IG+TikTok, success) and 51396159873 (acct2 FB+Pinterest, success).
+- Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue.
+- Post A 9:00 PT Dec 23 (17:00Z, d6g_neon_doberman, Electronic & House, music mx58, matches docs/schedule.json) is sent on IG, TikTok, FB, Pinterest.
+- Dec 23 B 20:00 PT Dec 22 (Dec 23 04:00Z, Pembroke Welsh Corgi) remains sent on all 4 apps.
+- Next scheduled, all on Buffer and not yet due: Dec 24 04:00Z B (Boston Terrier) and 17:00Z A (Husky); Dec 25 04:00Z and 17:00Z; then Dec 26-28.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 23 A (Doberman) sent on IG, TikTok, FB, Pinterest. Result: OK.
