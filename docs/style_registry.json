@@ -1218,5 +1218,22 @@
   "bg_ids": [
    "pg_autumn_field_puresky_10.jpg"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "model": "d6",
+  "type": "d6",
+  "name": "d6h_neon_schnauzer",
+  "breeds": [
+   "miniature_schnauzer"
+  ],
+  "merch": [
+   "wtank/miniature_schnauzer/4TB_back"
+  ],
+  "bg_ids": [],
+  "music": "mx629",
+  "joke": "",
+  "laugh": "",
+  "neon_color": "red art + mint text on real dark worn brick path"
  }
 ]

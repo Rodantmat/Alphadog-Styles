@@ -1082,6 +1082,24 @@
     "note": "Chihuahua lead, seed 10301, built 2026-12-22 with b_excl.py --no-a-breeds + b_window (c101,c102) + Pug excluded; postb_variety c101 c102 c103 ok; 6 fps sheet reviewed, design visible on every shot, no fringe; no colour shared with same-day A pug (Soft Cream/Black/Spruce) or c102. Minor: Light Pink tee + Pink dad hat in one reel",
     "buffer_status": "built 2026-12-22, needs scheduling"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fri",
+   "A": {
+    "video": "social/videos/d6h_neon_schnauzer.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Electronic & House",
+    "music": "mx629",
+    "caption": "social/videos/d6h_neon_schnauzer.caption.txt",
+    "note": "d6 neon (brief named d5: infeasible, footage; fallback d6 = LRU automatable): ONE new breed Miniature Schnauzer, racerback tank Tahiti Blue back design 4, red art + mint text on real dark brick path pt_worn_brick_path_4; looped 11.6 s; variation.py check OK; 6 fps sheet + final frame reviewed, design visible, no fringe",
+    "buffer_status": "built 2026-12-23, needs scheduling"
+   },
+   "B": {
+    "id": "c104",
+    "status": "building"
+   },
+   "status": "A d6h built; B c104 building"
   }
  ]
 }
