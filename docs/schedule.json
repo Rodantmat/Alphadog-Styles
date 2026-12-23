@@ -1097,9 +1097,15 @@
    },
    "B": {
     "id": "c104",
-    "status": "building"
+    "reel": "out/postc/c104/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Funk & Disco",
+    "music": "mx1185",
+    "caption": "out/postc/c104/caption.txt",
+    "note": "Doberman Pinscher lead, seed 10401, built 2026-12-23 with b_excl.py 2027-01-01 (+Tahiti Blue/Blue nocol, Miniature Schnauzer excluded, Racerback Tank excluded); postb_variety c102 c103 c104 ok; 6 fps sheet reviewed, design visible on every shot, no fringe. Minor: Light Blue tee vs same-day A Tahiti Blue tank (different families)",
+    "buffer_status": "built 2026-12-23, needs scheduling"
    },
-   "status": "A d6h built; B c104 building"
+   "status": "A d6h and B c104 built 2026-12-23, need scheduling"
   }
  ]
 }

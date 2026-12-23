@@ -188,3 +188,4 @@
 - 2026-12-31 laugh02_pug_nye: mx404.mp3 "Greed" - Arulo [Hip-hop & Trap, style laugh2]
 - 2026-12-31 c103: mx698.mp3 "Pop 06" - Grigoriy Nuzhny [Feel-good, style postB]
 - 2027-01-01 d6h_neon_schnauzer: mx629.mp3 "Skeeomaver Sound" - Eugenio Mininni [Electronic & House, style d6]
+- 2027-01-01 c104: mx1185.mp3 "Lies and More Lies" - Michael Ramir C. [Funk & Disco, style postB]

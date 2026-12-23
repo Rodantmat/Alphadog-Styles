@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102059@6aed2f07_Navy",
+   "raw": "102059",
+   "breed": "Doberman Pinscher",
+   "colour": "Navy",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_farm_sunset_8.jpg",
+   "bgname": "Farm Sunset",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.8
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "100615@6ae57480_Sport Grey",
+   "raw": "100615",
+   "breed": "Rottweiler",
+   "colour": "Sport Grey",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pa_Leather034D.jpg",
+   "bgname": "Leather 034 D",
+   "fam": "texture:x:0",
+   "ratio": 8.0
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "92583@6aed2f12_Red",
+   "raw": "92583",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Red",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_blue_lagoon_night_5.jpg",
+   "bgname": "Blue Lagoon Night",
+   "fam": "hdri:outdoor:4",
+   "ratio": 3.3
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98425@6ae573b0_Dark Heather",
+   "raw": "98425",
+   "breed": "Dachshund",
+   "colour": "Dark Heather",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Tiles025.jpg",
+   "bgname": "Tiles 025",
+   "fam": "texture:x:3",
+   "ratio": 7.2
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102054@6ae6ca6d_Soft Cream",
+   "raw": "102054",
+   "breed": "Golden Retriever",
+   "colour": "Soft Cream",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_winter_lake_01_10.jpg",
+   "bgname": "Winter Lake 01",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.0
+  },
+  {
+   "i": 5,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a081_Stone",
+   "raw": "135042",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Stone",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_CorrugatedSteel006A.jpg",
+   "bgname": "Corrugated Steel 006 A",
+   "fam": "texture:x:2",
+   "ratio": 7.2
+  },
+  {
+   "i": 6,
+   "prod": "Tee A",
+   "cam": "100620@6ae58be3_Forest Green",
+   "raw": "100620",
+   "breed": "Boxer",
+   "colour": "Forest Green",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_wooden_studio_18_11.jpg",
+   "bgname": "Wooden Studio 18",
+   "fam": "hdri:studio:3",
+   "ratio": 10.5
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "92720@6ae6ce2e_Light Blue",
+   "raw": "92720",
+   "breed": "Boston Terrier",
+   "colour": "Light Blue",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_RoofingTiles013C.jpg",
+   "bgname": "Roofing Tiles 013 C",
+   "fam": "texture:x:0",
+   "ratio": 6.4
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.4643990929705215,
+ "shot_len": 1.207437641723356,
+ "variant": "v5",
+ "hook_id": 0
+}
