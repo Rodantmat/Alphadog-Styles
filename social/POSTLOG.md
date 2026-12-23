@@ -1229,3 +1229,13 @@
 - Next scheduled, all on Buffer and not yet due: Dec 24 04:00Z B (Boston Terrier) and 17:00Z A (Husky); Dec 25 04:00Z and 17:00Z; then Dec 26-28.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 23 A (Doberman) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-23T18:42Z Wed Dec 23 10:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: buffer-run posts runs 51408509373 (acct1 IG+TikTok, success) and 51408514086 (acct2 FB+Pinterest, success).
+- Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue.
+- Post A 9:00 PT Dec 23 (17:00Z, d6g_neon_doberman) sent on IG, TikTok, FB, Pinterest. Post B 20:00 PT Dec 22 (Dec 23 04:00Z, Pembroke Welsh Corgi) sent on IG, TikTok, FB, Pinterest. Both were already confirmed by the 09:34 PT checker; re-verified here.
+- Nothing due in the window at 10:35 PT (no slot falls between 09:34 and 10:35 PT). Next slot: Post B 20:00 PT Dec 23 (Dec 24 04:00Z, Boston Terrier) queued on all 4 apps.
+- Queue: 8 scheduled per channel through Dec 25 17:00Z, then Dec 26-28 B items. Sat Dec 26 A (18:00Z, d4g_cane_corso_line_art_v3) is built but NOT yet queued on Buffer; not due, left to the auto-scheduler (12:12 PT).
+- Docs mismatch (not acted on): docs/schedule.json Post B ids for Dec 24-27 (c96, c97, c98, c99) are one day ahead of what is queued and logged here (Dec 24 Boston Terrier, Dec 25 French Bulldog, Dec 26 Shiba Inu, Dec 27 Border Collie). Buffer and this log agree; schedule.json needs its B dates checked by the owner or the scheduler.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 23 A (Doberman) and Dec 23 B (Corgi) sent on IG, TikTok, FB, Pinterest. Result: OK.
