@@ -1239,3 +1239,14 @@
 - Docs mismatch (not acted on): docs/schedule.json Post B ids for Dec 24-27 (c96, c97, c98, c99) are one day ahead of what is queued and logged here (Dec 24 Boston Terrier, Dec 25 French Bulldog, Dec 26 Shiba Inu, Dec 27 Border Collie). Buffer and this log agree; schedule.json needs its B dates checked by the owner or the scheduler.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 23 A (Doberman) and Dec 23 B (Corgi) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-23T20:45Z Wed Dec 23 12:45 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked before filling: listings runs 51428099450 (acct 1 IG+TikTok) and 51428103192 (acct 2 FB+Pinterest), both success. Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue. Each channel had 8 scheduled.
+- Past due: Dec 23 A (17:00Z, d6g_neon_doberman) and Dec 23 B (04:00Z, Pembroke Welsh Corgi) sent on all 4 apps. No misses, nothing recreated.
+- SCHEDULED (channels now 10/10, the cap): Sat Dec 26 18:00Z A d4g_cane_corso_line_art_v3 (mx644, Cane Corso hoodies Ash/Light Pink/Black) and Mon Dec 28 17:00Z A laugh01_pitbull_karaoke (mx46, laugh 425). variation.py check OK for both; music check OK (184 used of 1171). Plans social/plan_20261223_d4g_v3_laugh01_ig_tt.json (run 51429491590, 4 RESULT scheduled) and social/plan_20261223_d4g_v3_laugh01_fbpin.json (run 51429494654, 4 RESULT scheduled, Pinterest breed deep links with utm_campaign = video name).
+- Re-list runs 51430358561 and 51430363323 confirm 10 scheduled per channel (IG 10, TikTok 10, FB 10, Pinterest 10), up to Dec 28 17:00Z.
+- NOT SCHEDULED (channel cap, built and checked; the next fill run adds them once Dec 24 04:00Z posts go out): Dec 28 B c100 (due Dec 29 04:00Z, Shiba Inu lead); Dec 29 A d2h_shades_vs_ours + B c101 (Dec 30 04:00Z); Dec 30 A d3h_scenery_mixed_v2 + B c102 (Dec 31 04:00Z); Dec 31 A laugh02_pug_nye + B c103 (Jan 1 04:00Z).
+- Docs fixed: docs/schedule.json statuses were stale (Dec 25 B c97 was already on Buffer since Dec 21; Dec 26 A v3 and Dec 28 A now scheduled). The 10:35 PT note that Post B dates were one day ahead of Buffer was a misreading: Post B for date D posts at D+1 04:00Z, and Buffer matches schedule.json.
+- Old white-mockup Post B reels (b01-b14, m41-m53): none in the queue, none flagged.
+- Forced: none. Deleted: none. Retries: none. ALERT: none (A and B built through Dec 31; Dec 24 A and B already scheduled).
+- Final status per app: Dec 23 A and B sent on all 4 apps. Dec 26 A and Dec 28 A scheduled on all 4 apps. Result: OK (2 Post A added, 0 misses).

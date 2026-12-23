@@ -943,7 +943,7 @@
     "note": "Shiba Inu lead, seed 9702 (first build seed 9701 led Corgi, repeated Light Pink twice and had Doberman = Dec 23 A neon breed; discarded); built 2026-12-17 with b_excl.py 12-25 + Doberman/Corgi excluded; window c95,c96; postb_variety c95 c96 c97 ok; 10.1 s; 5 fps sheet reviewed, design visible in every shot",
     "buffer": "SCHEDULED 2026-12-21 on all 4 apps (Dec 26 04:00Z, Shiba Inu lead), plans social/plan_20261221_c97_ig_tt.json (run 50890065098) + social/plan_20261221_c97_fbpin.json (run 50890069186); re-list 50891170358/50891166577 confirms 9 per channel"
    },
-   "status": "A d7e SCHEDULED on all 4 apps (Dec 25 17:00Z) | B c97 built, needs scheduling (due Dec 26 04:00Z; channels FULL at 10)"
+   "status": "A d7e SCHEDULED on all 4 apps (Dec 25 17:00Z) | B c97 SCHEDULED on all 4 apps (Dec 26 04:00Z)"
   },
   {
    "date": "2026-12-26",
@@ -955,7 +955,7 @@
     "music": "mx644",
     "caption": "social/videos/d4g_cane_corso_line_art_v3.caption.txt",
     "note": "replaces d4g_cane_corso_line_art_v2 (HELD 2026-12-22: Light Blue hoodie vs c98 Light Blue tee, rule V1). v3: Cane Corso hoodies Ash back design 4, Light Pink back design 1, Black back design 3; no Light Blue/White/Sand/Sport Grey/Navy (d7e, c97, c98, d1h neighbours); mx644 kept (older versions never aired); new bgs pa_MetalWalkway005/PaintedBricks003/Pipe001, draw bg pa_Paper004; looped 12.2 s; 6 fps sheet reviewed, design visible on every hoodie, no fringe; variation.py check OK",
-    "buffer_status": "built 2026-12-22, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-23 on all 4 apps (Sat Dec 26 18:00Z), plans social/plan_20261223_d4g_v3_laugh01_ig_tt.json + social/plan_20261223_d4g_v3_laugh01_fbpin.json (runs 51429491590 / 51429494654, RESULT scheduled x4 each); variation.py check OK; replaces held v2"
    },
    "B": {
     "id": "c98",
@@ -966,7 +966,7 @@
     "note": "Border Collie lead, seed 9803 (9801/9802 discarded: Soft Pink/Pink/White/bg clashes with same-day A); excludes A colours+bg+Hoodie; postb_variety c96 c97 c98 ok; 10.1 s; 6 fps sheet reviewed, designs visible, no fringe. Minor: Soft Cream tee vs A Sand hoodie.",
     "buffer": "SCHEDULED 2026-12-22 on all 4 apps (Dec 27 04:00Z), plans social/plan_20261222_c98_d1h_c99_ig_tt.json (run 51159992180) and social/plan_20261222_c98_d1h_c99_fbpin.json (run 51160008276); re-list runs 51161193582 / 51161203286 confirm 10 per channel. Minor (not held): Heather Navy tee vs next-day Navy hoodie 2NV (d1h)."
    },
-   "status": "A d4g_cane_corso_line_art_v2 HELD 2026-12-22 (V1 Light Blue clash with c98; needs rebuild) | B c98 SCHEDULED 2026-12-22 on all 4 apps (Dec 27 04:00Z)"
+   "status": "A d4g_cane_corso_line_art_v3 SCHEDULED 2026-12-23 on all 4 apps (Sat Dec 26 18:00Z) | B c98 SCHEDULED 2026-12-22 on all 4 apps (Dec 27 04:00Z)"
   },
   {
    "date": "2026-12-27",
@@ -1001,7 +1001,7 @@
     "music": "mx46",
     "caption": "social/videos/laugh01_pitbull_karaoke.caption.txt",
     "note": "laugh4 new joke 'How does a Pit Bull do karaoke? / Loud and loving.' (JOKES.md #73), laugh track 425, bg pg_pond_bridge_night_3 (real dusk park), Pit Bull merch hoodie Sand big face / foam cap blue trim heart / tee Red back / wtank Light Orange back; looped 11.5 s; variation.py check OK; 6 fps sheet reviewed",
-    "buffer_status": "built 2026-12-20, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-23 on all 4 apps (Mon Dec 28 17:00Z), same plan files as Dec 26 A"
    },
    "B": {
     "id": "c100",
@@ -1012,7 +1012,7 @@
     "note": "Shiba Inu lead, seed 1004; b_excl --no-a-breeds + C2_NOBREED of A breeds (pit bull, lab, frenchie, pom, shih tzu, BC, beagle); postb_variety c97-c100 ok; 6 fps sheet reviewed, designs visible. V14: only 6 shots (pool tight), greys x3 (Ice Grey/Athletic Heather/Sport Grey), Forest+Forest Green, small chest emblems on Sport Grey tee",
     "buffer": "built 2026-12-20, needs scheduling"
    },
-   "status": "A laugh01_pitbull_karaoke + B c100 built 2026-12-20, need scheduling"
+   "status": "A laugh01_pitbull_karaoke SCHEDULED 2026-12-23 on all 4 apps (Mon Dec 28 17:00Z) | B c100 built, needs scheduling (due Dec 29 04:00Z; channels FULL at 10)"
   },
   {
    "date": "2026-12-29",
