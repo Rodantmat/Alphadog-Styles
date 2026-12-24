@@ -1,0 +1,12 @@
+{
+ "out": "/tmp/s/d7f_raw.mp4",
+ "music": "mx802.mp3",
+ "ss": 6,
+ "cta": "alphadogstyles.com  ·  link in bio",
+ "scenes": [
+  {"head": "CORGI", "item": "hoodie/pembroke_welsh_corgi/4SA_back", "bg": "pg_urban_street_04_11.jpg"},
+  {"head": "CORSO", "item": "tee/cane_corso/2PK", "bg": "pg_circus_maximus_2_6.jpg"},
+  {"head": "BICHON", "item": "polo/bichon_frise/2BK", "bg": "pg_winter_lake_01_5.jpg"},
+  {"head": ["WHICH BREED", "IS YOURS?"], "hs": 68, "item": "wtank/american_pit_bull_terrier/1LO_back", "bg": "pg_quattro_canti_5.jpg"}
+ ]
+}

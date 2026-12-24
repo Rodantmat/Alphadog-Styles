@@ -1106,6 +1106,20 @@
     "buffer_status": "built 2026-12-23, needs scheduling"
    },
    "status": "A d6h and B c104 built 2026-12-23, need scheduling"
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Sat",
+   "A": {
+    "video": "social/videos/d7f_which_one_corgi.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Pop & Party",
+    "music": "mx802",
+    "caption": "social/videos/d7f_which_one_corgi.caption.txt",
+    "note": "d7 which one is yours (brief named d5: hand-built/footage, fallback d7 = LRU automatable, not same as Jan 1 d6): Corgi hoodie Sand back, Cane Corso tee Soft Pink big face, Bichon polo Black small emblem, Pit Bull racerback tank Light Orange back; real photos urban street / pine park / winter lake / Palermo piazza; 10.0 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe; breeds kept off c104 breeds",
+    "buffer_status": "built 2026-12-24, needs scheduling"
+   },
+   "status": "A d7f built 2026-12-24, needs scheduling | B c105 building"
   }
  ]
 }
