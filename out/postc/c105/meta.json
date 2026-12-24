@@ -1,0 +1,120 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee B",
+   "cam": "102058@6ae6cbc1_Athletic Heather",
+   "raw": "102058",
+   "breed": "English Bulldog",
+   "colour": "Athletic Heather",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_studio_kontrast_01_6.jpg",
+   "bgname": "Studio Kontrast 01",
+   "fam": "hdri:studio:0",
+   "ratio": 5.1
+  },
+  {
+   "i": 1,
+   "prod": "Mesh Trucker Cap",
+   "cam": "109494@6ae79eca_White",
+   "raw": "109494",
+   "breed": "Labrador Retriever",
+   "colour": "White",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Metal031.jpg",
+   "bgname": "Metal 031",
+   "fam": "texture:x:3",
+   "ratio": 5.4
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102060@6ae6cb0a_Athletic Heather",
+   "raw": "102060",
+   "breed": "Beagle",
+   "colour": "Athletic Heather",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_05_4.jpg",
+   "bgname": "Ferndale Studio 05",
+   "fam": "hdri:studio:4",
+   "ratio": 7.8
+  },
+  {
+   "i": 3,
+   "prod": "Hoodie",
+   "cam": "98426@6ae57ac5_Maroon",
+   "raw": "98426",
+   "breed": "Siberian Husky",
+   "colour": "Maroon",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Metal057A.jpg",
+   "bgname": "Metal 057 A",
+   "fam": "texture:x:0",
+   "ratio": 7.8
+  },
+  {
+   "i": 4,
+   "prod": "Foam Trucker Hat",
+   "cam": "110280@6ae7a52e_none",
+   "raw": "110280",
+   "breed": "Border Collie",
+   "colour": "none",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_studio_kontrast_01_5.jpg",
+   "bgname": "Studio Kontrast 01",
+   "fam": "hdri:studio:5",
+   "ratio": 3.6
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "102057@6aed2f21_Dark Grey Heather",
+   "raw": "102057",
+   "breed": "Miniature Schnauzer",
+   "colour": "Dark Grey Heather",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_qwantani_puresky_5.jpg",
+   "bgname": "Qwantani (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 7.4
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.2786394557823172,
+ "shot_len": 1.0216780045351472,
+ "variant": "v5",
+ "hook_id": 1
+}
