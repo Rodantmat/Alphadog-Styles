@@ -1259,3 +1259,12 @@
 - Next scheduled, not yet due: Dec 24 17:00Z A Husky on all 4 apps; then Dec 25 04:00Z and 17:00Z, Dec 26 A (Cane Corso v3), Dec 27-28.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 23 A (Doberman) and Dec 23 B (Boston Terrier) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-24T17:41Z Thu Dec 24 09:34 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: buffer-run posts runs 51635907676 (acct1 IG+TikTok, success) and 51635910321 (acct2 FB+Pinterest, success).
+- Each account (100-post window): 84 sent / 8 scheduled / 0 failed / 0 error / 0 overdue. Per channel: 42 sent + 8 scheduled on IG and TikTok; 41-43 sent + 8 scheduled on FB and Pinterest (window counts from the listing).
+- Post A 9:00 PT Dec 24 (17:00Z, Husky, laugh02_husky_v2) sent on IG, TikTok, FB, Pinterest.
+- Post B 20:00 PT Dec 23 (Dec 24 04:00Z, Boston Terrier) sent on IG, TikTok, FB, Pinterest.
+- Nothing due and unsent in the window. Next: Dec 25 04:00Z French Bulldog B (queued on all 4), Dec 25 17:00Z Boston Terrier A (queued on all 4).
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 24 A (Husky) and Dec 24 B (Boston Terrier) sent on IG, TikTok, FB, Pinterest. Result: OK.
