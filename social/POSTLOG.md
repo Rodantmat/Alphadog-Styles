@@ -1250,3 +1250,12 @@
 - Old white-mockup Post B reels (b01-b14, m41-m53): none in the queue, none flagged.
 - Forced: none. Deleted: none. Retries: none. ALERT: none (A and B built through Dec 31; Dec 24 A and B already scheduled).
 - Final status per app: Dec 23 A and B sent on all 4 apps. Dec 26 A and Dec 28 A scheduled on all 4 apps. Result: OK (2 Post A added, 0 misses).
+
+## 2026-12-24T04:45Z Wed Dec 23 20:35 PT checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: buffer-run posts runs 51510395883 (acct1 IG+TikTok, success) and 51510405445 (acct2 FB+Pinterest, success).
+- Each account (100-post window): 82 sent / 18 scheduled / 0 failed / 0 error / 0 overdue. Per channel: 41 sent + 9 scheduled on IG and TikTok; 40 sent + 9 scheduled on FB and Pinterest in the window.
+- Post B 20:00 PT Dec 23 (Dec 24 04:00Z, Boston Terrier) sent on IG, TikTok, FB, Pinterest.
+- Post A 9:00 PT Dec 23 (Dec 23 17:00Z, Doberman) also confirmed sent on all 4 apps.
+- Next scheduled, not yet due: Dec 24 17:00Z A Husky on all 4 apps; then Dec 25 04:00Z and 17:00Z, Dec 26 A (Cane Corso v3), Dec 27-28.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 23 A (Doberman) and Dec 23 B (Boston Terrier) sent on IG, TikTok, FB, Pinterest. Result: OK.
