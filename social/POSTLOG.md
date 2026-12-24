@@ -1277,3 +1277,13 @@
 - Nothing due and unsent. Next: Dec 25 04:00Z French Bulldog B, Dec 25 17:00Z Boston Terrier A (queued on all 4).
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 24 A (Husky) and Dec 24 B (Boston Terrier) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-24T20:40Z Thu Dec 24 12:40 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked before filling: listing runs 51659858220 (acct 1 IG+TikTok) and 51659861499 (acct 2 FB+Pinterest), both success. Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue; 8 scheduled per channel (Dec 25 04:00Z to Dec 28 17:00Z).
+- Past due: Dec 24 B (04:00Z, Boston Terrier) and Dec 24 A (17:00Z, Husky laugh02_husky_v2) sent on all 4 apps. No misses, nothing recreated.
+- SCHEDULED (channels now 10/10, the cap): Dec 28 B c100 (Dec 29 04:00Z, Shiba Inu lead, mx927) and Dec 29 A d2h_shades_vs_ours (Dec 29 17:00Z, mx636). variation.py check OK (d2h), postb_variety c96..c101 OK, pick_music check OK. Plans social/plan_20261224_c100_d2h_ig_tt.json (run 51660587503) and social/plan_20261224_c100_d2h_fbpin.json (run 51660590794), 4 RESULT scheduled each. Re-list runs 51661288353 and 51661291109 confirm 10 scheduled per channel, all four apps.
+- NOT SCHEDULED (channel cap, built and checked): Dec 29 B c101 (Dec 30 04:00Z), Dec 30 A d3h_scenery_mixed_v2 + B c102 (Dec 31 04:00Z), Dec 31 A laugh02_pug_nye + B c103 (Jan 1 04:00Z), Jan 1 A d6h_neon_schnauzer + B c104 (Jan 2 04:00Z). Next fill run adds them once Dec 25 posts go out.
+- Minor, not held: c100 has three greys and Forest + Forest Green in one reel; small chest emblems on a Sport Grey tee (V14, within-reel only; adjacent-day checks pass).
+- Old white-mockup Post B reels (b01-b14, m41-m53): none queued, none flagged.
+- Forced: none. Deleted: none. Retries: none. Git: plan files pushed to main (c328a612).
+- Final status per app: Dec 24 A (Husky) and Dec 24 B (Boston Terrier) sent on IG, TikTok, FB, Pinterest. Dec 28 B c100 and Dec 29 A d2h scheduled on all 4. Result: OK (2 posts added, 0 misses). ALERT: none (Dec 25 A and B scheduled; built inventory runs to Jan 1).

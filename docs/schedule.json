@@ -1010,9 +1010,9 @@
     "theme": "Funk & Disco",
     "music": "mx927",
     "note": "Shiba Inu lead, seed 1004; b_excl --no-a-breeds + C2_NOBREED of A breeds (pit bull, lab, frenchie, pom, shih tzu, BC, beagle); postb_variety c97-c100 ok; 6 fps sheet reviewed, designs visible. V14: only 6 shots (pool tight), greys x3 (Ice Grey/Athletic Heather/Sport Grey), Forest+Forest Green, small chest emblems on Sport Grey tee",
-    "buffer": "built 2026-12-20, needs scheduling"
+    "buffer": "SCHEDULED 2026-12-24 on all 4 apps (Tue Dec 29 04:00Z), plans social/plan_20261224_c100_d2h_ig_tt.json (run 51660587503) + social/plan_20261224_c100_d2h_fbpin.json (run 51660590794), 4 RESULT scheduled; re-list confirms; pin.json title/description/url used for Pinterest"
    },
-   "status": "A laugh01_pitbull_karaoke SCHEDULED 2026-12-23 on all 4 apps (Mon Dec 28 17:00Z) | B c100 built, needs scheduling (due Dec 29 04:00Z; channels FULL at 10)"
+   "status": "A laugh01_pitbull_karaoke SCHEDULED 2026-12-23 on all 4 apps (Mon Dec 28 17:00Z) | B c100 SCHEDULED 2026-12-24 on all 4 apps (Dec 29 04:00Z)"
   },
   {
    "date": "2026-12-29",
@@ -1024,7 +1024,7 @@
     "music": "mx636",
     "caption": "social/videos/d2h_shades_vs_ours.caption.txt",
     "note": "d2 shades vs ours (brief named d5: infeasible, footage; fallback d2 = LRU automatable). Pomeranian/Shih Tzu/Border Collie/French Bulldog + end card Great Dane/Beagle/Lab; bg pa_CorrugatedSteel007A; looped 9.7 s; variation.py check OK; 6 fps sheet reviewed",
-    "buffer_status": "built 2026-12-20, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-24 on all 4 apps (Tue Dec 29 17:00Z), same plan files as c100; variation.py check OK; pick_music check OK (mx636); Pinterest breed deep link pomeranian"
    },
    "B": {
     "id": "c101",
@@ -1035,7 +1035,7 @@
     "note": "Boston Terrier lead, seed 1011; b_excl + A breeds excluded (incl. pit bull of Dec 28 A); postb_variety c99-c101 ok; 6 fps sheet reviewed. V14: small chest emblems on dark tees/hat/hoodie, Asphalt+Dark Grey Heather+Charcoal greys",
     "buffer": "built 2026-12-20, needs scheduling"
    },
-   "status": "A d2h_shades_vs_ours + B c101 built 2026-12-20, need scheduling"
+   "status": "A d2h_shades_vs_ours SCHEDULED 2026-12-24 on all 4 apps (Dec 29 17:00Z) | B c101 built 2026-12-20, needs scheduling"
   },
   {
    "date": "2026-12-30",
