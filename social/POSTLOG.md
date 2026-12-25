@@ -1315,3 +1315,13 @@
 - Nothing due and unsent. Next: Dec 26 04:00Z Shiba Inu B, Dec 26 18:00Z Cane Corso A (queued on all 4).
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 25 A and B sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-25T20:31Z Fri Dec 25 12:31 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked before filling: listing runs 51841889645 (acct 1 IG+TikTok) and 51841896780 (acct 2 FB+Pinterest), both success. Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue; 8 scheduled per channel (Dec 26 04:00Z to Dec 29 17:00Z).
+- Past due: Dec 25 A (17:00Z, Boston Terrier) and Dec 25 B (04:00Z, French Bulldog) sent on all 4 apps. No misses, nothing recreated.
+- SCHEDULED (channels now 10/10, the cap): Dec 29 B c101 (Dec 30 04:00Z, Boston Terrier lead, mx815) and Dec 30 A d3h_scenery_mixed_v2 (Dec 30 17:00Z, Chill & Lo-fi, mx85). Checks: variation.py check OK (d3h), postb_variety c96..c101 OK, pick_music check OK (188 used of 1171). Plans social/plan_20261225_d3h_c101_ig_tt.json (run 51842500120, 4 RESULT scheduled) and social/plan_20261225_d3h_c101_fbpin.json (run 51842508194, 4 RESULT scheduled; Pinterest d3h deep link english_bulldog, utm_campaign d3h_scenery_mixed_v2).
+- Re-list runs 51843071825 and 51843080072 confirm 10 scheduled per channel on all four apps (up to Dec 30 17:00Z).
+- NOT SCHEDULED (channel cap, built and checked): Dec 30 B c102 (Dec 31 04:00Z, Siberian Husky lead); Dec 31 A laugh02_pug_nye + B c103 (Jan 1 04:00Z); Jan 1 A d6h_neon_schnauzer + B c104 (Jan 2 04:00Z); Jan 2 A d7f_which_one_corgi + B c105. Next fill run adds them once Dec 26 posts go out.
+- Old white-mockup Post B reels (b01-b14, m41-m53): none queued, none flagged.
+- Forced: none. Deleted: none. Retries: none. ALERT: none (Dec 26 A and B built and scheduled).
+- Final status per app: Dec 25 A (Boston Terrier) and Dec 25 B (French Bulldog) sent on IG, TikTok, FB, Pinterest. Dec 29 B c101 and Dec 30 A d3h scheduled on all 4. Result: OK (2 posts added, 0 misses).

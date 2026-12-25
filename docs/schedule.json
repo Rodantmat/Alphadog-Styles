@@ -1033,7 +1033,7 @@
     "theme": "Feel-good",
     "music": "mx815",
     "note": "Boston Terrier lead, seed 1011; b_excl + A breeds excluded (incl. pit bull of Dec 28 A); postb_variety c99-c101 ok; 6 fps sheet reviewed. V14: small chest emblems on dark tees/hat/hoodie, Asphalt+Dark Grey Heather+Charcoal greys",
-    "buffer": "built 2026-12-20, needs scheduling"
+    "buffer": "SCHEDULED 2026-12-30 04:00Z on all 4 apps (plan social/plan_20261225_d3h_c101_ig_tt.json + _fbpin.json, Dec 25 fill); variation/postb_variety/pick_music checks OK"
    },
    "status": "A d2h_shades_vs_ours SCHEDULED 2026-12-24 on all 4 apps (Dec 29 17:00Z) | B c101 built 2026-12-20, needs scheduling"
   },
@@ -1047,7 +1047,7 @@
     "music": "mx85",
     "caption": "social/videos/d3h_scenery_mixed_v2.caption.txt",
     "note": "replaces d3h_scenery_mixed (FAILED V1: White dad hat of c101 vs White tank/polo). v2: 7 items, no White: bulldog tee Red back, poodle wtank Light Orange back, aussie tee Natural big face, yorkie wtank Tahiti back, cavalier tee Forest big head, havanese hoodie Sand back, dachshund polo Navy emblem; 7 real scenery photos (bgmatch scenery); mx85 kept (old version never aired); looped 9.8 s; 6 fps sheet reviewed; variation.py check OK",
-    "buffer_status": "built 2026-12-22, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-30 17:00Z on all 4 apps (same Dec 25 plan files); variation.py check OK; pick_music check OK (mx85); Pinterest breed deep link english_bulldog, utm_campaign d3h_scenery_mixed_v2"
    },
    "B": {
     "id": "c102",
