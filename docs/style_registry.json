@@ -1263,5 +1263,24 @@
   "joke": "",
   "laugh": "",
   "neon_color": ""
+ },
+ {
+  "date": "2027-01-03",
+  "model": "d4",
+  "type": "d4",
+  "name": "d4h_rottweiler_line_art",
+  "breeds": [
+   "rottweiler"
+  ],
+  "merch": [
+   "hoodie/rottweiler/3NV_back",
+   "hoodie/rottweiler/4LB_back",
+   "hoodie/rottweiler/1AS_back"
+  ],
+  "bg_ids": [],
+  "music": "mx441",
+  "joke": "",
+  "laugh": "",
+  "neon_color": ""
  }
 ]

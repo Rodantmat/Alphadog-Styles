@@ -1130,6 +1130,20 @@
     "note": "English Bulldog lead, seed 10501, built 2026-12-24 with b_excl.py 2027-01-02 (same-day A breeds Corgi/Cane Corso/Bichon/Pit Bull + A colours excluded) + b_window c103,c104; postb_variety c103 c104 c105 ok; 6 fps sheet reviewed, design visible on every shot, no fringe, no two-person shots. Minor: Miniature Schnauzer appears again (Jan 1 A d6h breed, two posts earlier)",
     "buffer_status": "built 2026-12-24, needs scheduling"
    }
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Sun",
+   "A": {
+    "video": "social/videos/d4h_rottweiler_line_art.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Chill & Lo-fi",
+    "music": "mx441",
+    "caption": "social/videos/d4h_rottweiler_line_art.caption.txt",
+    "note": "brief named d5 (hand-built, no stored cfg) -> fallback d4 line art (LRU automatable, not d7 of Jan 2, Jan 4 is laugh4): Rottweiler hoodies Navy d3 back / Light Blue d4 back / Ash d1 back, real texture bgs; 11.5 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe",
+    "buffer_status": "built 2026-12-25, needs scheduling"
+   },
+   "status": "A d4h built 2026-12-25, needs scheduling; B c106 building"
   }
  ]
 }
