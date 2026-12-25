@@ -1143,7 +1143,17 @@
     "note": "brief named d5 (hand-built, no stored cfg) -> fallback d4 line art (LRU automatable, not d7 of Jan 2, Jan 4 is laugh4): Rottweiler hoodies Navy d3 back / Light Blue d4 back / Ash d1 back, real texture bgs; 11.5 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe",
     "buffer_status": "built 2026-12-25, needs scheduling"
    },
-   "status": "A d4h built 2026-12-25, needs scheduling; B c106 building"
+   "status": "A d4h and B c106 built 2026-12-25, need scheduling",
+   "B": {
+    "id": "c106",
+    "reel": "out/postc/c106/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx634",
+    "caption": "out/postc/c106/caption.txt",
+    "note": "Standard Poodle lead; first build rejected by postb_variety (shared colours with c105) and rebuilt with C2_NOCOL; vs same-day A d4h: no Rottweiler, no hoodies, no Navy/Light Blue/Ash; 6 fps sheet reviewed, designs visible, no fringe",
+    "buffer_status": "built 2026-12-25, needs scheduling"
+   }
   }
  ]
 }

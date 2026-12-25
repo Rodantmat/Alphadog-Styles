@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100618@6ae58342_Charcoal",
+   "raw": "100618",
+   "breed": "Standard Poodle",
+   "colour": "Charcoal",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_moonrise_puresky_4.jpg",
+   "bgname": "Qwantani Moonrise (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.3
+  },
+  {
+   "i": 1,
+   "prod": "Tee B",
+   "cam": "92547@6ae6cbd1_Natural",
+   "raw": "92547",
+   "breed": "Cane Corso",
+   "colour": "Natural",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Ground094C.jpg",
+   "bgname": "Ground 094 C",
+   "fam": "texture:x:0",
+   "ratio": 5.4
+  },
+  {
+   "i": 2,
+   "prod": "Tee A",
+   "cam": "100617@6ae5899a_Sport Grey",
+   "raw": "100617",
+   "breed": "French Bulldog",
+   "colour": "Sport Grey",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_studio_small_06_7.jpg",
+   "bgname": "Studio Small 06",
+   "fam": "hdri:indoor:3",
+   "ratio": 6.2
+  },
+  {
+   "i": 3,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a519_Khaki",
+   "raw": "135042",
+   "breed": "American Pit Bull Terrier",
+   "colour": "Khaki",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_RoofingTiles009.jpg",
+   "bgname": "Roofing Tiles 009",
+   "fam": "texture:x:2",
+   "ratio": 6.4
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102062@6ae6ca9f_Soft Pink",
+   "raw": "102062",
+   "breed": "German Shepherd",
+   "colour": "Soft Pink",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_signal_hill_sunrise_3.jpg",
+   "bgname": "Signal Hill Sunrise",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.5
+  },
+  {
+   "i": 5,
+   "prod": "Tee A",
+   "cam": "97992@6ae57bfd_Military Green",
+   "raw": "97992",
+   "breed": "Shiba Inu",
+   "colour": "Military Green",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Porcelain002.jpg",
+   "bgname": "Porcelain 002",
+   "fam": "texture:x:0",
+   "ratio": 6.2
+  },
+  {
+   "i": 6,
+   "prod": "Tee B",
+   "cam": "92579@6aed2f1a_Forest",
+   "raw": "92579",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "Forest",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_mealie_road_9.jpg",
+   "bgname": "Mealie Road",
+   "fam": "hdri:outdoor:0",
+   "ratio": 5.7
+  },
+  {
+   "i": 7,
+   "prod": "Tee A",
+   "cam": "97993@6ae5766d_Heather Navy",
+   "raw": "97993",
+   "breed": "Australian Shepherd",
+   "colour": "Heather Navy",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pt_white_maple_veneer_4.jpg",
+   "bgname": "White Maple Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 6.1
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.23219954648526386,
+ "shot_len": 1.0216780045351472,
+ "variant": "v5",
+ "hook_id": 2
+}
