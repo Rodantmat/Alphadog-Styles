@@ -1035,7 +1035,7 @@
     "note": "Boston Terrier lead, seed 1011; b_excl + A breeds excluded (incl. pit bull of Dec 28 A); postb_variety c99-c101 ok; 6 fps sheet reviewed. V14: small chest emblems on dark tees/hat/hoodie, Asphalt+Dark Grey Heather+Charcoal greys",
     "buffer": "SCHEDULED 2026-12-30 04:00Z on all 4 apps (plan social/plan_20261225_d3h_c101_ig_tt.json + _fbpin.json, Dec 25 fill); variation/postb_variety/pick_music checks OK"
    },
-   "status": "A d2h_shades_vs_ours SCHEDULED 2026-12-24 on all 4 apps (Dec 29 17:00Z) | B c101 built 2026-12-20, needs scheduling"
+   "status": "A d2h_shades_vs_ours SCHEDULED 2026-12-24 on all 4 apps (Tue Dec 29 17:00Z) | B c101 SCHEDULED 2026-12-25 on all 4 apps (Dec 30 04:00Z)"
   },
   {
    "date": "2026-12-30",
@@ -1047,7 +1047,7 @@
     "music": "mx85",
     "caption": "social/videos/d3h_scenery_mixed_v2.caption.txt",
     "note": "replaces d3h_scenery_mixed (FAILED V1: White dad hat of c101 vs White tank/polo). v2: 7 items, no White: bulldog tee Red back, poodle wtank Light Orange back, aussie tee Natural big face, yorkie wtank Tahiti back, cavalier tee Forest big head, havanese hoodie Sand back, dachshund polo Navy emblem; 7 real scenery photos (bgmatch scenery); mx85 kept (old version never aired); looped 9.8 s; 6 fps sheet reviewed; variation.py check OK",
-    "buffer_status": "SCHEDULED 2026-12-30 17:00Z on all 4 apps (same Dec 25 plan files); variation.py check OK; pick_music check OK (mx85); Pinterest breed deep link english_bulldog, utm_campaign d3h_scenery_mixed_v2"
+    "buffer_status": "SCHEDULED 2026-12-25 on all 4 apps (Wed Dec 30 17:00Z), plans social/plan_20261225_d3h_c101_ig_tt.json + _fbpin.json (runs 51842500120 / 51842508194); variation.py check OK; pick_music check OK (mx85)"
    },
    "B": {
     "id": "c102",
@@ -1056,9 +1056,9 @@
     "theme": "Electronic & House",
     "music": "mx674",
     "note": "Siberian Husky lead, seed 10201; b_excl.py 12-30 (same-day A d3h colours/breeds excluded) + b_window c100,c101; postb_variety c100 c101 c102 ok; 10.1 s; 6 fps sheet reviewed, designs visible, no fringe. Minor: 3 hoodies (Dark Chocolate, Maroon, Sport Grey); back-view pool empty -> front-view persons (V14)",
-    "buffer": "built 2026-12-21, needs scheduling"
+    "buffer": "SCHEDULED 2026-12-26 on all 4 apps (Thu Dec 31 04:00Z), plans social/plan_20261226_c102_pugnye_ig_tt.json + social/plan_20261226_c102_pugnye_fbpin.json (runs 52003219463 / 52003221519, RESULT scheduled x2 each); postb_variety c97..c106 ok; pick_music check ok (mx674)"
    },
-   "status": "A d3h built, needs scheduling | B c102 built, needs scheduling"
+   "status": "A d3h SCHEDULED 2026-12-25 on all 4 apps (Wed Dec 30 17:00Z) | B c102 SCHEDULED 2026-12-26 on all 4 apps (Dec 31 04:00Z)"
   },
   {
    "date": "2026-12-31",
@@ -1070,7 +1070,7 @@
     "music": "mx404",
     "caption": "social/videos/laugh02_pug_nye.caption.txt",
     "note": "laugh2 new joke 'What is a Pug's New Year's resolution? / Same nap, new year.' (JOKES.md #80), laugh track 428, bg pg_autumn_field_puresky_10, Pug merch tee Soft Cream back / hoodie Black back / dad cap Spruce; looped 11.0 s; variation.py check OK; 6 fps sheet reviewed",
-    "buffer_status": "built 2026-12-22, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-26 on all 4 apps (Thu Dec 31 17:00Z), plans social/plan_20261226_c102_pugnye_ig_tt.json + social/plan_20261226_c102_pugnye_fbpin.json; variation.py check OK; pick_music check OK (mx404)"
    },
    "B": {
     "id": "c103",
@@ -1080,8 +1080,9 @@
     "music": "mx698",
     "caption": "out/postc/c103/caption.txt",
     "note": "Chihuahua lead, seed 10301, built 2026-12-22 with b_excl.py --no-a-breeds + b_window (c101,c102) + Pug excluded; postb_variety c101 c102 c103 ok; 6 fps sheet reviewed, design visible on every shot, no fringe; no colour shared with same-day A pug (Soft Cream/Black/Spruce) or c102. Minor: Light Pink tee + Pink dad hat in one reel",
-    "buffer_status": "built 2026-12-22, needs scheduling"
-   }
+    "buffer_status": "built 2026-12-22, needs scheduling (channel cap 10 reached)"
+   },
+   "status": "A laugh02_pug_nye SCHEDULED 2026-12-26 on all 4 apps (Thu Dec 31 17:00Z) | B c103 built 2026-12-22, needs scheduling (channel cap 10 reached)"
   },
   {
    "date": "2027-01-01",

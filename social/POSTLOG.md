@@ -1342,3 +1342,14 @@
 - Next: Sun Dec 27 04:00Z Border Collie B, Dec 27 18:00Z German Shepherd A (scheduled on all 4).
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 26 A (Cane Corso) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-26T20:35Z Sat Dec 26 12:34 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked before filling: listing runs 52002462445 (acct 1 IG+TikTok) and 52002464913 (acct 2 FB+Pinterest), both success. Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue; 8 scheduled per channel (Dec 27 04:00Z to Dec 30 17:00Z). Past due Dec 26 B c97 (04:00Z) and Dec 26 A Cane Corso (18:00Z) sent on all 4 apps. No misses, nothing recreated.
+- SCHEDULED (channels now 10/10, the cap): Dec 31 B c102 (Dec 31 04:00Z, Siberian Husky lead, mx674) and Dec 31 A laugh02_pug_nye (Thu Dec 31 17:00Z, joke #80 New Year's resolution, mx404). Plans social/plan_20261226_c102_pugnye_ig_tt.json (run 52003219463) and social/plan_20261226_c102_pugnye_fbpin.json (run 52003221519), 4 RESULT scheduled each. Re-list runs 52003675789 and 52003677744 confirm 10 scheduled per channel on all four apps (Dec 27 04:00Z to Dec 31 17:00Z).
+- Checks: variation.py check OK (laugh02_pug_nye); postb_variety c97..c106 OK; pick_music check OK (190 used of 1171; mx674 and mx404 unused before). No colour, product, design or breed shared with the neighbouring Post B reels or same-day/previous Post A.
+- NOT SCHEDULED (channel cap, built and checked): Jan 1 B c103 (Dec 31 PT, Chihuahua lead, 04:00Z Jan 1), Jan 1 A d6h_neon_schnauzer (17:00Z), Jan 2 B c104 (Doberman lead), Jan 2 A d7f_which_one_corgi (18:00Z Sat), Jan 3 B c105, Jan 3 A d4h_rottweiler_line_art (18:00Z Sun), Jan 4 B c106. Next fill run adds them once the Dec 27 04:00Z c98 post goes out.
+- FIXED stale records in docs/schedule.json: Dec 29 B c101 and Dec 30 A d3h were already live on Buffer since Dec 25 but still read "needs scheduling"; corrected to SCHEDULED. Dec 31 rows updated.
+- Minor, not held: c102 has three hoodies (Dark Chocolate, Maroon, Sport Grey) and small chest emblems (V14, within-reel only).
+- Old white-mockup Post B reels (b01-b14, m41-m53): none queued, none flagged. Forced: none. Deleted: none. Retries: none. Repo: local main reset from a detached HEAD to origin/main before the commit.
+- ALERT: none (Dec 27 A d1h and B c99 built and scheduled; built lead runs through Jan 4).
+- Final status per app: all past-due posts sent on IG, TikTok, FB, Pinterest. Result: OK (2 posts added, 0 misses).
