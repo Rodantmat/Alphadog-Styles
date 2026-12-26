@@ -1333,3 +1333,4 @@
 - Scheduled per channel: 9 (cap 10). Next: Dec 26 18:00Z Cane Corso A (queued on all 4), then Dec 27 04:00Z Border Collie B.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 26 B Shiba Inu sent on IG, TikTok, FB, Pinterest. Dec 25 A Boston sent on all 4. Result: OK.
+- 2026-12-26T17:40Z checker (Sat Dec 26 9:34 PT fire): Buffer runs 51983566859 (acct2 FB+Pinterest, success) and 51983558580 (acct1 IG+TikTok, success). Per account: 82 sent / 18 scheduled / 0 failed / 0 error / 0 overdue (9 scheduled per channel, Cap 10). Checked slots: Fri Dec 25 A d7e Boston Terrier (17:00Z) sent on IG, TikTok, FB, Pinterest; Fri Dec 25 B c97 Shiba Inu (Dec 26 04:00Z) sent on all 4. Sat Dec 26 A d4g Cane Corso (18:00Z) is not due yet (queued on all 4, not checked as missed). Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Final status per app: all sent for passed slots. Result: OK.
