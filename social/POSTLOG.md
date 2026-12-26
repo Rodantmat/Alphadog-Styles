@@ -1325,3 +1325,11 @@
 - Old white-mockup Post B reels (b01-b14, m41-m53): none queued, none flagged.
 - Forced: none. Deleted: none. Retries: none. ALERT: none (Dec 26 A and B built and scheduled).
 - Final status per app: Dec 25 A (Boston Terrier) and Dec 25 B (French Bulldog) sent on IG, TikTok, FB, Pinterest. Dec 29 B c101 and Dec 30 A d3h scheduled on all 4. Result: OK (2 posts added, 0 misses).
+
+## 2026-12-26T04:39Z Sat Dec 26 04:34 UTC / Fri Dec 25 20:34 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post B slot)
+- Checked: listing runs 51897586916 (acct 2 FB+Pinterest) and 51897588746 (acct 1 IG+TikTok), both success. No past-due item in scheduled, failed or error state; no POSTERROR lines.
+- Post B Dec 26 04:00Z (Shiba Inu c97): sent on IG, TikTok, FB, Pinterest.
+- Post A Dec 25 17:00Z (Boston Terrier d7e_which_one_boston): sent on IG, TikTok, FB, Pinterest.
+- Scheduled per channel: 9 (cap 10). Next: Dec 26 18:00Z Cane Corso A (queued on all 4), then Dec 27 04:00Z Border Collie B.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 26 B Shiba Inu sent on IG, TikTok, FB, Pinterest. Dec 25 A Boston sent on all 4. Result: OK.
