@@ -1282,5 +1282,25 @@
   "joke": "",
   "laugh": "",
   "neon_color": ""
+ },
+ {
+  "date": "2027-01-04",
+  "model": "laugh4",
+  "type": "laugh4",
+  "name": "laugh01_boxer_wiggle",
+  "breeds": [
+   "boxer"
+  ],
+  "merch": [
+   "tee/boxer/1MR_back",
+   "tee/boxer/2NV",
+   "cap_dad/boxer/2DR",
+   "polo/boxer/2HE"
+  ],
+  "bg_ids": [],
+  "music": "mx412",
+  "joke": "Why does a Boxer wiggle so much? / Too happy to stand still.",
+  "laugh": "421",
+  "neon_color": ""
  }
 ]
