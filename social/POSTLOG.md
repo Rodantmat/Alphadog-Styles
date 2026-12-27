@@ -1353,3 +1353,11 @@
 - Old white-mockup Post B reels (b01-b14, m41-m53): none queued, none flagged. Forced: none. Deleted: none. Retries: none. Repo: local main reset from a detached HEAD to origin/main before the commit.
 - ALERT: none (Dec 27 A d1h and B c99 built and scheduled; built lead runs through Jan 4).
 - Final status per app: all past-due posts sent on IG, TikTok, FB, Pinterest. Result: OK (2 posts added, 0 misses).
+
+## 2026-12-27T04:43Z Sat Dec 26 20:35 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post B slot)
+- Checked: listing runs 52057606794 (acct 1 IG+TikTok) and 52057613768 (acct 2 FB+Pinterest), both success. Each account (100-post window): 82 sent / 18 scheduled / 0 failed / 0 error / 0 overdue; no POST error lines.
+- Post B Sun Dec 27 04:00Z (Border Collie): sent on IG, TikTok, FB, Pinterest.
+- Post A Sat Dec 26 18:00Z (Cane Corso d4g, "Cane Corso lovers, this one is yours"): sent on IG, TikTok, FB, Pinterest (re-confirmed).
+- Scheduled per channel: 9 (cap 10); next due Sun Dec 27 18:00Z German Shepherd A (queued on all 4), then Dec 28 04:00Z.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 26 A (Cane Corso) and Dec 27 B (Border Collie) sent on IG, TikTok, FB, Pinterest. Result: OK.
