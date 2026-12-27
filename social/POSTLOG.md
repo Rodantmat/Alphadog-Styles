@@ -1362,3 +1362,11 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 26 A (Cane Corso) and Dec 27 B (Border Collie) sent on IG, TikTok, FB, Pinterest. Result: OK.
 2026-12-27T17:40Z POST checker Sun Dec 27 09:35 PT: OK, no missed posts (Dec 27 04:00Z Border Collie B and Dec 26 18:00Z Cane Corso A sent on all 4; 9 scheduled per channel, earliest Dec 27 18:00Z German Shepherd A not yet due). Forced: none. Deleted: none. ALERT: none.
+
+## 2026-12-27T18:39Z Sun Dec 27 10:34 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post A slot)
+- Checked: listing runs 52153433764 (acct 1 IG+TikTok) and 52153435789 (acct 2 FB+Pinterest), both success. Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue (8 scheduled per channel, cap 10).
+- Post A Sun Dec 27 18:00Z (10:00 PT, German Shepherd d1h_gsd_belly_rub, "you know this one: tough guy..."): sent on IG, TikTok, FB, Pinterest. Matches docs/schedule.json.
+- Post B Dec 27 04:00Z (Border Collie c98): sent on all 4 (re-confirmed).
+- Next: Mon Dec 28 04:00Z German Shorthaired Pointer B (queued on all 4), then Dec 28 17:00Z Pit Bull A.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 27 A (German Shepherd) and Dec 27 B (Border Collie) sent on IG, TikTok, FB, Pinterest. Result: OK.
