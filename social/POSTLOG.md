@@ -1361,3 +1361,4 @@
 - Scheduled per channel: 9 (cap 10); next due Sun Dec 27 18:00Z German Shepherd A (queued on all 4), then Dec 28 04:00Z.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 26 A (Cane Corso) and Dec 27 B (Border Collie) sent on IG, TikTok, FB, Pinterest. Result: OK.
+2026-12-27T17:40Z POST checker Sun Dec 27 09:35 PT: OK, no missed posts (Dec 27 04:00Z Border Collie B and Dec 26 18:00Z Cane Corso A sent on all 4; 9 scheduled per channel, earliest Dec 27 18:00Z German Shepherd A not yet due). Forced: none. Deleted: none. ALERT: none.
