@@ -1370,3 +1370,14 @@
 - Next: Mon Dec 28 04:00Z German Shorthaired Pointer B (queued on all 4), then Dec 28 17:00Z Pit Bull A.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 27 A (German Shepherd) and Dec 27 B (Border Collie) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-27T20:30Z Sun Dec 27 12:30 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked before filling: listing runs 52165299614 (acct 1 IG+TikTok) and 52165305877 (acct 2 FB+Pinterest), both success. Each account (100-post window): 42 sent / 8 scheduled / 0 failed / 0 error / 0 overdue. Past due Dec 27 A German Shepherd (18:00Z) and Dec 27 B Border Collie (04:00Z) sent on all 4 apps. No misses, nothing recreated.
+- SCHEDULED (channels now 10/10, the cap): Jan 1 B c103 (Jan 1 04:00Z, Chihuahua lead, mx698) and Jan 1 A d6h_neon_schnauzer (Jan 1 17:00Z, Miniature Schnauzer, mx629). Plans social/plan_20261227_c103_d6h_ig_tt.json (run 52165980840, 4 RESULT scheduled) and social/plan_20261227_c103_d6h_fbpin.json (run 52165990127, 4 RESULT scheduled). Pinterest: c103 uses pin.json title/description/url; d6h deep link miniature_schnauzer, utm_campaign d6h_neon_schnauzer. Pinterest title for d6h corrected to match the racerback tank in the video.
+- Checks: variation.py check OK (d6h, registry entry); postb_variety c99..c104 ok; pick_music check OK (192 used of 1171). Adjacent days: no repeated music, product, colour or design.
+- Re-list runs 52166449829 and 52166458108 confirm 10 scheduled per channel on all four apps (Dec 28 04:00Z to Jan 1 17:00Z), 0 errors.
+- NOT SCHEDULED (channel cap, built and checked): Jan 2 B c104 (Doberman lead), Jan 2 A d7f_which_one_corgi (18:00Z), Jan 3 B c105 (English Bulldog), Jan 3 A d4h_rottweiler_line_art (18:00Z), Jan 4 B c106 (Standard Poodle), Jan 4 A laugh01_boxer_wiggle (17:00Z), Jan 5 B c107 (Doberman). Next fill run adds them as Dec 28 and Dec 29 posts go out.
+- Old white-mockup Post B reels (b01-b14, m41-m53): none queued, none flagged.
+- Forced: none. Deleted: none. Retries: none. ALERT: none (Dec 28 A and B already scheduled; built lead runs to Jan 5).
+- Repo: local detached HEAD reset to main (50e5d5b) before the commit; push to origin main ok.
+- Final status per app: Dec 27 A (German Shepherd) and Dec 27 B (Border Collie) sent on IG, TikTok, FB, Pinterest. Jan 1 B c103 and Jan 1 A d6h scheduled on all 4. Result: OK (2 posts added, 0 misses).

@@ -1080,9 +1080,9 @@
     "music": "mx698",
     "caption": "out/postc/c103/caption.txt",
     "note": "Chihuahua lead, seed 10301, built 2026-12-22 with b_excl.py --no-a-breeds + b_window (c101,c102) + Pug excluded; postb_variety c101 c102 c103 ok; 6 fps sheet reviewed, design visible on every shot, no fringe; no colour shared with same-day A pug (Soft Cream/Black/Spruce) or c102. Minor: Light Pink tee + Pink dad hat in one reel",
-    "buffer_status": "built 2026-12-22, needs scheduling (channel cap 10 reached)"
+    "buffer": "SCHEDULED 2026-12-27 on all 4 apps (Fri Jan 1 04:00Z = Dec 31 20:00 PT), plans social/plan_20261227_c103_d6h_ig_tt.json + social/plan_20261227_c103_d6h_fbpin.json (runs 52165980840 / 52165990127); postb_variety c99..c104 ok"
    },
-   "status": "A laugh02_pug_nye SCHEDULED 2026-12-26 on all 4 apps (Thu Dec 31 17:00Z) | B c103 built 2026-12-22, needs scheduling (channel cap 10 reached)"
+   "status": "A laugh02_pug_nye SCHEDULED 2026-12-26 on all 4 apps (Thu Dec 31 17:00Z) | B c103 SCHEDULED 2026-12-27 on all 4 apps (Fri Jan 1 04:00Z)"
   },
   {
    "date": "2027-01-01",
@@ -1094,7 +1094,7 @@
     "music": "mx629",
     "caption": "social/videos/d6h_neon_schnauzer.caption.txt",
     "note": "d6 neon (brief named d5: infeasible, footage; fallback d6 = LRU automatable): ONE new breed Miniature Schnauzer, racerback tank Tahiti Blue back design 4, red art + mint text on real dark brick path pt_worn_brick_path_4; looped 11.6 s; variation.py check OK; 6 fps sheet + final frame reviewed, design visible, no fringe",
-    "buffer_status": "built 2026-12-23, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-27 on all 4 apps (Fri Jan 1 17:00Z), same plan files as c103; variation.py check OK (registry entry); pick_music check OK (mx629)"
    },
    "B": {
     "id": "c104",
@@ -1106,7 +1106,7 @@
     "note": "Doberman Pinscher lead, seed 10401, built 2026-12-23 with b_excl.py 2027-01-01 (+Tahiti Blue/Blue nocol, Miniature Schnauzer excluded, Racerback Tank excluded); postb_variety c102 c103 c104 ok; 6 fps sheet reviewed, design visible on every shot, no fringe. Minor: Light Blue tee vs same-day A Tahiti Blue tank (different families)",
     "buffer_status": "built 2026-12-23, needs scheduling"
    },
-   "status": "A d6h and B c104 built 2026-12-23, need scheduling"
+   "status": "A d6h_neon_schnauzer SCHEDULED 2026-12-27 on all 4 apps (Fri Jan 1 17:00Z) | B c104 built 2026-12-23, needs scheduling (channel cap 10 reached)"
   },
   {
    "date": "2027-01-02",
