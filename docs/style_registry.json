@@ -1302,5 +1302,24 @@
   "joke": "Why does a Boxer wiggle so much? / Too happy to stand still.",
   "laugh": "421",
   "neon_color": ""
+ },
+ {
+  "date": "2027-01-05",
+  "model": "d1",
+  "type": "d1",
+  "name": "d1i_labrador_zoomies",
+  "breeds": [
+   "labrador_retriever"
+  ],
+  "merch": [
+   "hoodie/labrador_retriever/2GR",
+   "wtank/labrador_retriever/2TB",
+   "cap_foam/labrador_retriever/2FP"
+  ],
+  "bg_ids": [],
+  "music": "mx821",
+  "joke": "labrador at the park / only one speed / full sprint / brakes are for other dogs",
+  "laugh": "",
+  "neon_color": ""
  }
 ]
