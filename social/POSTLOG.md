@@ -1397,3 +1397,12 @@
 - Scheduled per channel: 8; next due Dec 29 04:00Z Shiba Inu B (queued on all 4).
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 28 A (Pit Bull) and Dec 28 B (German Shorthaired Pointer) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-28T18:42Z Mon Dec 28 10:34 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post A/B verification)
+- Checked: listing runs 52359748539 (acct 1 IG+TikTok) and 52359760997 (acct 2 FB+Pinterest), both success. Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue.
+- Post A Mon Dec 28 17:00Z (9:00 PT, Pit Bull): sent on IG, TikTok, FB, Pinterest.
+- Post B Mon Dec 28 04:00Z (German Shorthaired Pointer): sent on IG, TikTok, FB, Pinterest.
+- Scheduled per channel: 8; next due Dec 29 04:00Z Shiba Inu B (queued on all 4).
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 28 A and B sent on IG, TikTok, FB, Pinterest. Result: OK.
+- Setup note: no add_repo tool in this session; used existing clone on main (gh REST only).
