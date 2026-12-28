@@ -1216,8 +1216,17 @@
     "note": "d2 shades vs ours (brief named d5: infeasible, footage; fallback d2 = LRU automatable). Doberman/Chihuahua/Shiba Inu/Corgi + end card GSP/Cavalier/Aussie; tee Maroon, wtank Mint back, hoodie Black, dad cap Khaki; bg pa_Wood099; looped 9.7 s; variation.py check OK; 3 fps sheet reviewed, designs visible",
     "buffer_status": "built 2026-12-28, needs scheduling"
    },
-   "B": {},
-   "status": "A built, B building"
+   "B": {
+    "id": "c109",
+    "reel": "out/postc/c109/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "mx155",
+    "caption": "out/postc/c109/caption.txt",
+    "note": "American Pit Bull Terrier lead, seed 10901; b_excl.py 2027-01-06 + b_window c107,c108; NOBREED = A breeds; postb_variety c107 c108 c109 ok; 3 fps sheet reviewed, designs visible, no fringe; minor V14: Sport Grey Labrador hoodie echoes Jan 5 A d1i (2 days earlier)",
+    "buffer_status": "built 2026-12-28, needs scheduling"
+   },
+   "status": "A d2i and B c109 built 2026-12-28, need scheduling"
   }
  ]
 }
