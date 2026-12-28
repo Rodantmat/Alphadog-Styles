@@ -1406,3 +1406,14 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 28 A and B sent on IG, TikTok, FB, Pinterest. Result: OK.
 - Setup note: no add_repo tool in this session; used existing clone on main (gh REST only).
+
+## 2026-12-28T20:33Z Mon Dec 28 12:12 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked before filling: listing runs 52376809479 (acct 1 IG+TikTok) and 52376812618 (acct 2 FB+Pinterest), both success. Each channel: 8 scheduled, 0 failed, 0 error, 0 overdue. Dec 28 A Pit Bull (17:00Z) and Dec 28 B German Shorthaired Pointer (04:00Z) sent on all 4.
+- SCHEDULED (channels now 10/10, the cap): Jan 2 04:00Z Doberman B c104 (Fri Jan 1 20:00 PT; mx1185 Funk & Disco; pin.json title/description/url) and Jan 2 18:00Z Sat Corgi A d7f_which_one_corgi (10:00 PT; mx802 Pop & Party; Pinterest deep link pembroke_welsh_corgi, utm d7f_which_one_corgi). Plans social/plan_20261228_c104_d7f_ig_tt.json (runs 52378038446, 4 RESULT scheduled) and social/plan_20261228_c104_d7f_fbpin.json (run 52378041702, 4 RESULT scheduled).
+- Re-list runs 52378946872 (acct 1) and 52378950920 (acct 2): 10 scheduled per channel on all 4 apps, Dec 29 04:00Z to Jan 2 18:00Z, 0 errors.
+- Checks before scheduling: variation.py check OK (d7f registry entry); postb_variety c102 c103 c104 ok; pick_music check ok (194 used of 1171). No repeated music, product, colour or design vs neighbours (d6h Jan 1 A: Tahiti Blue wtank; c103 Chihuahua; d7f: Sand hoodie, Soft Pink tee, Black polo, Light Orange wtank).
+- NOT SCHEDULED (channel cap, built and checked): Jan 3 04:00Z B c105 (English Bulldog, mx61), Jan 3 18:00Z A d4h_rottweiler_line_art, Jan 4 04:00Z B c106 (Standard Poodle), Jan 4 17:00Z A laugh01_boxer_wiggle, Jan 5 04:00Z B c107 (Doberman), Jan 5 17:00Z A d1i_labrador_zoomies, Jan 6 04:00Z B c108 (Beagle). Next fill adds them as Dec 29 and Dec 30 posts go out.
+- Flags: none. No old white-mockup Post B reels (b01-b14, m41-m53) queued or built. Minor V14 notes carried from generator, not rule breaks: c107 has 4 hoodies; c108 has 4 tees.
+- Forced: none. Deleted: none. Retries: none. ALERT: none (tomorrow Dec 29 A d2h and B c100 already scheduled; built lead runs to Jan 6 04:00Z).
+- Setup note: no add_repo tool in this session; used existing clone on origin main (gh REST only). Push printed the repo-moved redirect; commit confirmed on main via gh API.
+- Final status per app: Dec 28 A (Pit Bull) and Dec 28 B (German Shorthaired Pointer) sent on IG, TikTok, FB, Pinterest. Result: OK.

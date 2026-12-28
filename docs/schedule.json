@@ -1104,9 +1104,9 @@
     "music": "mx1185",
     "caption": "out/postc/c104/caption.txt",
     "note": "Doberman Pinscher lead, seed 10401, built 2026-12-23 with b_excl.py 2027-01-01 (+Tahiti Blue/Blue nocol, Miniature Schnauzer excluded, Racerback Tank excluded); postb_variety c102 c103 c104 ok; 6 fps sheet reviewed, design visible on every shot, no fringe. Minor: Light Blue tee vs same-day A Tahiti Blue tank (different families)",
-    "buffer_status": "built 2026-12-23, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-28 on all 4 apps (Sat Jan 2 04:00Z = Fri Jan 1 20:00 PT), plans social/plan_20261228_c104_d7f_ig_tt.json + social/plan_20261228_c104_d7f_fbpin.json (runs 52378038446 / 52378041702, 4 RESULT scheduled); postb_variety c102-c104 ok; music mx1185 pick_music check ok"
    },
-   "status": "A d6h_neon_schnauzer SCHEDULED 2026-12-27 on all 4 apps (Fri Jan 1 17:00Z) | B c104 built 2026-12-23, needs scheduling (channel cap 10 reached)"
+   "status": "A d6h_neon_schnauzer SCHEDULED 2026-12-27 on all 4 apps (Fri Jan 1 17:00Z); B c104 SCHEDULED 2026-12-28 on all 4 apps (Jan 2 04:00Z)"
   },
   {
    "date": "2027-01-02",
@@ -1118,9 +1118,9 @@
     "music": "mx802",
     "caption": "social/videos/d7f_which_one_corgi.caption.txt",
     "note": "d7 which one is yours (brief named d5: hand-built/footage, fallback d7 = LRU automatable, not same as Jan 1 d6): Corgi hoodie Sand back, Cane Corso tee Soft Pink big face, Bichon polo Black small emblem, Pit Bull racerback tank Light Orange back; real photos urban street / pine park / winter lake / Palermo piazza; 10.0 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe; breeds kept off c104 breeds",
-    "buffer_status": "built 2026-12-24, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-28 on all 4 apps (Sat Jan 2 18:00Z), same plan files as c104 (social/plan_20261228_c104_d7f_ig_tt.json + _fbpin.json); variation.py check OK (registry entry); pick_music check OK (mx802)"
    },
-   "status": "A d7f and B c105 built 2026-12-24, need scheduling",
+   "status": "A d7f_which_one_corgi SCHEDULED 2026-12-28 on all 4 apps (Sat Jan 2 18:00Z); B c105 built 2026-12-24, needs scheduling",
    "B": {
     "id": "c105",
     "reel": "out/postc/c105/reel.mp4",
