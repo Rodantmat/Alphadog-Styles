@@ -1381,3 +1381,11 @@
 - Forced: none. Deleted: none. Retries: none. ALERT: none (Dec 28 A and B already scheduled; built lead runs to Jan 5).
 - Repo: local detached HEAD reset to main (50e5d5b) before the commit; push to origin main ok.
 - Final status per app: Dec 27 A (German Shepherd) and Dec 27 B (Border Collie) sent on IG, TikTok, FB, Pinterest. Jan 1 B c103 and Jan 1 A d6h scheduled on all 4. Result: OK (2 posts added, 0 misses).
+
+## 2026-12-28T04:40Z Sun Dec 27 20:35 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post B slot)
+- Checked: listing runs 52225316704 (acct 2 FB+Pinterest) and 52225324850 (acct 1 IG+TikTok), both success. Each account (100-post window): 82 sent / 18 scheduled / 0 failed / 0 error / 0 overdue (9 scheduled per channel, cap 10).
+- Post B Dec 28 04:00Z (20:00 PT Sun, German Shorthaired Pointer): sent on IG, TikTok, FB, Pinterest. Matches docs/schedule.json.
+- Post A Dec 27 18:00Z (German Shepherd): sent on all 4 (re-confirmed).
+- Next: Mon Dec 28 17:00Z Pit Bull A (laugh01_pitbull_karaoke, queued on all 4), then Dec 29 04:00Z.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 28 B (German Shorthaired Pointer) sent on IG, TikTok, FB, Pinterest. Result: OK.
