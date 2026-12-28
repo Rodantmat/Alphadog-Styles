@@ -1389,3 +1389,11 @@
 - Next: Mon Dec 28 17:00Z Pit Bull A (laugh01_pitbull_karaoke, queued on all 4), then Dec 29 04:00Z.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 28 B (German Shorthaired Pointer) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-28T17:45Z Mon Dec 28 09:38 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post A slot)
+- Checked: listing runs 52349611037 (acct 1 IG+TikTok) and 52349607740 (acct 2 FB+Pinterest), both success. Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue; no POST error lines.
+- Post A Mon Dec 28 17:00Z (9:00 PT, Pit Bull laugh01_pitbull_karaoke): sent on IG, TikTok, FB, Pinterest.
+- Post B Mon Dec 28 04:00Z (German Shorthaired Pointer): sent on IG, TikTok, FB, Pinterest (re-confirmed).
+- Scheduled per channel: 8; next due Dec 29 04:00Z Shiba Inu B (queued on all 4).
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 28 A (Pit Bull) and Dec 28 B (German Shorthaired Pointer) sent on IG, TikTok, FB, Pinterest. Result: OK.
