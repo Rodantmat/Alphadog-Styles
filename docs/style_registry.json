@@ -1321,5 +1321,31 @@
   "joke": "labrador at the park / only one speed / full sprint / brakes are for other dogs",
   "laugh": "",
   "neon_color": ""
+ },
+ {
+  "date": "2027-01-06",
+  "model": "d2",
+  "type": "d2",
+  "name": "d2i_shades_vs_ours",
+  "breeds": [
+   "doberman_pinscher",
+   "chihuahua",
+   "shiba_inu",
+   "pembroke_welsh_corgi"
+  ],
+  "merch": [
+   "tee/doberman_pinscher/2MR",
+   "wtank/chihuahua/3MI_back",
+   "hoodie/shiba_inu/2BK",
+   "cap_dad/pembroke_welsh_corgi/2DK",
+   "wtank/german_shorthaired_pointer/2LO",
+   "hoodie/cavalier_king_charles_spaniel/2PK",
+   "polo/australian_shepherd/2WH"
+  ],
+  "bg_ids": [],
+  "music": "mx488",
+  "joke": "",
+  "laugh": "",
+  "neon_color": ""
  }
 ]

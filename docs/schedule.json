@@ -1203,6 +1203,21 @@
     "note": "Beagle lead, seed 10803; b_window c106,c107; NOBREED Labrador/Doberman/Boxer; NOCOL = c107 + A colours (Sport Grey, Tahiti Blue, pinks); first two builds replaced (shared Ash/Dark Heather/White with c107; pink dad hat vs A pink foam cap); postb_variety c106 c107 c108 ok; 3 fps sheet reviewed, designs visible, no fringe; minor V14: 4 tees",
     "buffer_status": "built 2026-12-27, needs scheduling"
    }
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "A": {
+    "video": "social/videos/d2i_shades_vs_ours.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Hip-hop & Trap",
+    "music": "mx488",
+    "caption": "social/videos/d2i_shades_vs_ours.caption.txt",
+    "note": "d2 shades vs ours (brief named d5: infeasible, footage; fallback d2 = LRU automatable). Doberman/Chihuahua/Shiba Inu/Corgi + end card GSP/Cavalier/Aussie; tee Maroon, wtank Mint back, hoodie Black, dad cap Khaki; bg pa_Wood099; looped 9.7 s; variation.py check OK; 3 fps sheet reviewed, designs visible",
+    "buffer_status": "built 2026-12-28, needs scheduling"
+   },
+   "B": {},
+   "status": "A built, B building"
   }
  ]
 }
