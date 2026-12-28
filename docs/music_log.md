@@ -196,3 +196,4 @@
 - 2027-01-04 laugh01_boxer_wiggle: mx412.mp3 "OVO" - Arulo [Hip-hop & Trap, style laugh4]
 - 2027-01-04 c107: mx869.mp3 "For Those Who Don't Sleep" - Michael Ramir C. [Feel-good, style postB]
 - 2027-01-05 d1i_labrador_zoomies: mx821.mp3 "At the Playhouse" - Michael Ramir C. [Pop & Party, style d1]
+- 2027-01-05 c108: mx1190.mp3 "Dude" - Michael Ramir C. [Funk & Disco, style postB]
