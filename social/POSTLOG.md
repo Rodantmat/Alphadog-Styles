@@ -1425,3 +1425,12 @@
 - Scheduled per channel: 9, earliest Dec 29 17:00Z (Post A, not yet due). Nothing overdue, nothing failed.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 29 B (Shiba Inu) sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-29T17:43Z Tue Dec 29 09:34 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post A slot)
+- Checked: listing runs 52576442379 (acct 1 IG+TikTok) and 52576446040 (acct 2 FB+Pinterest), both success, no POST error lines.
+- Post A Dec 29 17:00Z (Pomeranian, Shih Tzu, Border Collie, French Bulldog): sent on IG, TikTok, FB, Pinterest.
+- Post B Dec 29 04:00Z (Shiba Inu): sent on all 4 (re-confirmed). Dec 28 A Pit Bull and Dec 28 B German Shorthaired Pointer sent on all 4.
+- Scheduled per channel: 8, earliest Dec 30 04:00Z (Post B), not yet due. Nothing overdue, nothing failed.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 29 A sent on IG, TikTok, FB, Pinterest. Result: OK.
+- Setup note: no add_repo tool in this session; used existing clone on origin main (gh REST only). Repo redirect notice on push (repo moved to Rodantmat/Alphadog-Styles); commit landed on main.
