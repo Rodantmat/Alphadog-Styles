@@ -1434,3 +1434,12 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 29 A sent on IG, TikTok, FB, Pinterest. Result: OK.
 - Setup note: no add_repo tool in this session; used existing clone on origin main (gh REST only). Repo redirect notice on push (repo moved to Rodantmat/Alphadog-Styles); commit landed on main.
+
+## 2026-12-29T18:42Z Tue Dec 29 10:34 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post A re-check)
+- Checked: listing runs 52587375875 (acct 1 IG+TikTok) and 52587372558 (acct 2 FB+Pinterest), both success, no POST error lines.
+- Post A Dec 29 17:00Z (Pomeranian, Shih Tzu, Border Collie, French Bulldog): sent on IG, TikTok, FB, Pinterest (re-confirmed; first verified 17:43Z).
+- Post B Dec 29 04:00Z (Shiba Inu): sent on all 4.
+- Each account: 84 sent, 16 scheduled (8 per channel, Dec 30 onward), 0 failed, 0 error, 0 overdue.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 29 A and B sent on IG, TikTok, FB, Pinterest. Result: OK.
+- Setup note: no add_repo tool in this session; used existing clone (origin main, 3885407c after start line). social/schedule.json does not exist; scheduled-item check used the Buffer listing alone.
