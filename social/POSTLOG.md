@@ -1443,3 +1443,13 @@
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 29 A and B sent on IG, TikTok, FB, Pinterest. Result: OK.
 - Setup note: no add_repo tool in this session; used existing clone (origin main, 3885407c after start line). social/schedule.json does not exist; scheduled-item check used the Buffer listing alone.
+
+## 2026-12-29T20:50Z Tue Dec 29 12:12 PT buffer fill (scheduled task trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked before filling: listing runs 52604693913 (acct 1 IG+TikTok) and 52604697969 (acct 2 FB+Pinterest), both success. Each account (100-post window): 84 sent / 16 scheduled / 0 failed / 0 error / 0 overdue; 8 scheduled per channel. Dec 29 A d2h shades vs ours (17:00Z) and Dec 29 B c101 (Dec 30 04:00Z? no: sent Dec 29 04:00Z) sent on all 4 apps.
+- SCHEDULED (channels now 10/10, the cap): Jan 3 04:00Z B c105 English Bulldog lead (Sun Jan 3 04:00Z = Sat Jan 2 20:00 PT, mx61 Feel-good) and Jan 3 18:00Z A d4h_rottweiler_line_art (Sun 10:00 PT, mx441 Chill & Lo-fi). Plans social/plan_20261229_c105_d4h_ig_tt.json (run 52605645676, 4 RESULT scheduled) and social/plan_20261229_c105_d4h_fbpin.json (run 52605650006, 4 RESULT scheduled). Pinterest: c105 uses pin.json title/description/url; d4h uses a keyword title and breed deep link rottweiler, utm d4h_rottweiler_line_art.
+- Re-list runs 52606713704 (acct 1) and 52606718133 (acct 2): 10 scheduled per channel on all four apps (Dec 30 04:00Z to Jan 3 18:00Z), 0 errors.
+- Checks: variation.py check OK (d4h registry entry); postb_variety c103..c106 OK; music mx61 and mx441 each used once; no colour overlap with neighbours (d7f Jan 2: Sand, Soft Pink, Black, Light Orange; c105: Athletic Heather, White, Maroon, Dark Grey Heather; d4h: Navy, Light Blue, Ash).
+- NOT SCHEDULED (channel cap, built and checked): Jan 3 B c106 (Standard Poodle, Jan 4 04:00Z), Jan 4 A laugh01_boxer_wiggle (17:00Z) + B c107 (Doberman), Jan 5 A d1i_labrador_zoomies + B c108, Jan 6 A d2i_shades_vs_ours + B c109. Next fill run adds c106 and laugh01_boxer_wiggle as Dec 30 and Dec 31 posts go out.
+- Flags: none. No old white-mockup Post B reels (b01-b14, m41-m53) queued or built. ALERT: none (Dec 30 A d3h and B c102 are scheduled; built lead runs to Jan 6).
+- Forced: none. Deleted: none. Retries: none. Result: OK (2 posts added, 0 misses).
+- Setup note: no add_repo tool in this session; used existing clone, reset local detached HEAD to origin/main (d64a346) before the work. Push printed the repo-moved redirect; commit landed on origin main (b279ab93), confirmed with git ls-remote.

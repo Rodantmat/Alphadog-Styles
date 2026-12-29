@@ -1120,7 +1120,7 @@
     "note": "d7 which one is yours (brief named d5: hand-built/footage, fallback d7 = LRU automatable, not same as Jan 1 d6): Corgi hoodie Sand back, Cane Corso tee Soft Pink big face, Bichon polo Black small emblem, Pit Bull racerback tank Light Orange back; real photos urban street / pine park / winter lake / Palermo piazza; 10.0 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe; breeds kept off c104 breeds",
     "buffer_status": "SCHEDULED 2026-12-28 on all 4 apps (Sat Jan 2 18:00Z), same plan files as c104 (social/plan_20261228_c104_d7f_ig_tt.json + _fbpin.json); variation.py check OK (registry entry); pick_music check OK (mx802)"
    },
-   "status": "A d7f_which_one_corgi SCHEDULED 2026-12-28 on all 4 apps (Sat Jan 2 18:00Z); B c105 built 2026-12-24, needs scheduling",
+   "status": "A d7f_which_one_corgi SCHEDULED 2026-12-28 on all 4 apps (Sat Jan 2 18:00Z); B c105 SCHEDULED 2026-12-29 on all 4 apps (Sun Jan 3 04:00Z)",
    "B": {
     "id": "c105",
     "reel": "out/postc/c105/reel.mp4",
@@ -1129,7 +1129,7 @@
     "music": "mx61",
     "caption": "out/postc/c105/caption.txt",
     "note": "English Bulldog lead, seed 10501, built 2026-12-24 with b_excl.py 2027-01-02 (same-day A breeds Corgi/Cane Corso/Bichon/Pit Bull + A colours excluded) + b_window c103,c104; postb_variety c103 c104 c105 ok; 6 fps sheet reviewed, design visible on every shot, no fringe, no two-person shots. Minor: Miniature Schnauzer appears again (Jan 1 A d6h breed, two posts earlier)",
-    "buffer_status": "built 2026-12-24, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-29 on all 4 apps (Sun Jan 3 04:00Z); plans social/plan_20261229_c105_d4h_ig_tt.json + _fbpin.json"
    }
   },
   {
@@ -1142,9 +1142,9 @@
     "music": "mx441",
     "caption": "social/videos/d4h_rottweiler_line_art.caption.txt",
     "note": "brief named d5 (hand-built, no stored cfg) -> fallback d4 line art (LRU automatable, not d7 of Jan 2, Jan 4 is laugh4): Rottweiler hoodies Navy d3 back / Light Blue d4 back / Ash d1 back, real texture bgs; 11.5 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe",
-    "buffer_status": "built 2026-12-25, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-29 on all 4 apps (Sun Jan 3 18:00Z); plan social/plan_20261229_c105_d4h_ig_tt.json + _fbpin.json; variation.py check OK"
    },
-   "status": "A d4h and B c106 built 2026-12-25, need scheduling",
+   "status": "A d4h SCHEDULED 2026-12-29 on all 4 apps (Sun Jan 3 18:00Z); B c106 built 2026-12-25, needs scheduling (channel cap 10/10)",
    "B": {
     "id": "c106",
     "reel": "out/postc/c106/reel.mp4",
