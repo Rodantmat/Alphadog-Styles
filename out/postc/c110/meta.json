@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100616@6ae576f6_Black",
+   "raw": "100616",
+   "breed": "Doberman Pinscher",
+   "colour": "Black",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_autumn_field_puresky_6.jpg",
+   "bgname": "Autumn Field (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 7.6
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98432@6ae583c3_Dark Heather",
+   "raw": "98432",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Dark Heather",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Candy003.jpg",
+   "bgname": "Candy 003",
+   "fam": "texture:x:0",
+   "ratio": 6.2
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "92581@6ae6cf8d_White",
+   "raw": "92581",
+   "breed": "Shiba Inu",
+   "colour": "White",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_photo_studio_loft_hall_9.jpg",
+   "bgname": "Photo Studio Loft Hall",
+   "fam": "hdri:indoor:1",
+   "ratio": 7.4
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "100615@6ae58003_Maroon",
+   "raw": "100615",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Maroon",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "folded",
+   "bg": "pt_white_maple_veneer_3.jpg",
+   "bgname": "White Maple Veneer",
+   "fam": "texture:wood:0",
+   "ratio": 7.4
+  },
+  {
+   "i": 4,
+   "prod": "Polo",
+   "cam": "102926@6ae7a3c4_Athletic Heather",
+   "raw": "102926",
+   "breed": "Boston Terrier",
+   "colour": "Athletic Heather",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_colorful_studio_6.jpg",
+   "bgname": "Colorful Studio",
+   "fam": "hdri:indoor:4",
+   "ratio": 5.9
+  },
+  {
+   "i": 5,
+   "prod": "Tee B",
+   "cam": "92547@6aed2f1d_Asphalt",
+   "raw": "92547",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Asphalt",
+   "design": "",
+   "style": "Other",
+   "kind": "flat",
+   "bg": "pa_OfficeCeiling005.jpg",
+   "bgname": "Office Ceiling 005",
+   "fam": "texture:x:3",
+   "ratio": 6.4
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "111848@6ae579c5_Forest Green",
+   "raw": "111848",
+   "breed": "Great Dane",
+   "colour": "Forest Green",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_autumn_field_puresky_7.jpg",
+   "bgname": "Autumn Field (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.4
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102044@6ae6ce66_Athletic Heather",
+   "raw": "102044",
+   "breed": "Chihuahua",
+   "colour": "Athletic Heather",
+   "design": "Classic",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_Fingerprints008.jpg",
+   "bgname": "Fingerprints 008",
+   "fam": "texture:x:0",
+   "ratio": 8.6
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.18575963718820865,
+ "shot_len": 0.7430385487528345,
+ "variant": "v5",
+ "hook_id": 1
+}

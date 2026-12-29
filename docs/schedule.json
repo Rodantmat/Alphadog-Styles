@@ -1239,7 +1239,18 @@
     "caption": "social/videos/laugh02_dachshund_long.caption.txt",
     "note": "laugh2 Thu, joke #82 Dachshund, laugh 426, real nature photo bg pg_lakeside_dawn_2; tee Soft Pink back (first Light Blue failed V1 vs c109), hoodie Sand, dad cap Navy; variation.py check OK; 6 fps sheet + final frame reviewed, designs visible",
     "buffer_status": "built 2026-12-29, needs scheduling"
-   }
+   },
+   "B": {
+    "id": "c110",
+    "reel": "out/postc/c110/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Feel-good",
+    "music": "mx165",
+    "caption": "out/postc/c110/caption.txt",
+    "note": "Doberman Pinscher lead, seed 11001; b_excl.py 2027-01-07 + b_window c108,c109; NOBREED Dachshund; postb_variety c108 c109 c110 ok; 3 fps sheet reviewed, designs visible, no fringe; minor: Doberman lead also led c107 (Jan 4, outside 2+2 window)",
+    "buffer_status": "built 2026-12-29, needs scheduling"
+   },
+   "status": "A laugh02_dachshund_long and B c110 built 2026-12-29, need scheduling"
   }
  ]
 }
