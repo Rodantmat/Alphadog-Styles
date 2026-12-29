@@ -1227,6 +1227,19 @@
     "buffer_status": "built 2026-12-28, needs scheduling"
    },
    "status": "A d2i and B c109 built 2026-12-28, need scheduling"
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "A": {
+    "video": "social/videos/laugh02_dachshund_long.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Pop & Party",
+    "music": "mx1132",
+    "caption": "social/videos/laugh02_dachshund_long.caption.txt",
+    "note": "laugh2 Thu, joke #82 Dachshund, laugh 426, real nature photo bg pg_lakeside_dawn_2; tee Soft Pink back (first Light Blue failed V1 vs c109), hoodie Sand, dad cap Navy; variation.py check OK; 6 fps sheet + final frame reviewed, designs visible",
+    "buffer_status": "built 2026-12-29, needs scheduling"
+   }
   }
  ]
 }

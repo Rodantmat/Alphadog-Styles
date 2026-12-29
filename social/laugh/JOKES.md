@@ -89,3 +89,4 @@ Bank extension (2026-12-05, owner: expand every library) - same rules, one per l
 79. What does a Rottweiler dream of? | Belly rubs. | rottweiler
 80. What is a Pug's New Year's resolution? | Same nap, new year. | pug
 81. Why does a Boxer wiggle so much? | Too happy to stand still. | boxer
+82. Why is the Dachshund such a loyal friend? | Always long on love. | dachshund
