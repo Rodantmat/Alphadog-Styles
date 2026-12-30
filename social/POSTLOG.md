@@ -1480,3 +1480,9 @@
 - Scheduled: none (cap). Next unscheduled item in order: Jan 4 A laugh01_boxer_wiggle (17:00Z), then B c107, A d1i, B c108 and onward. Built and checked; added as slots free.
 - Flags: d3h rebuild mismatch (above). No old white-mockup reels queued. ALERT: none.
 - Forced: none. Deleted: none. Retries: none. Result: OK, no change to Buffer.
+
+## 2026-12-30T17:45Z Wed Dec 30 09:34 PT post checker (routine trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: listings 52803987388 + 52804000234 (posts) and 52804791634 + 52804800398 (recent), all success. Each account: 82 sent, 18 scheduled, 0 failed, 0 error, 0 overdue.
+- Dec 30 A (17:00Z) "Seven dogs, seven real places" sent on IG, TikTok, FB, Pinterest. Dec 30 B Boston Terrier (04:00Z) sent on all 4.
+- Next scheduled: Dec 31 04:00Z on all 4 (9 per channel).
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
