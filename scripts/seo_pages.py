@@ -96,10 +96,11 @@ def pins_feed():
     from email.utils import format_datetime
     START=datetime.date(2026,12,29); PER_DAY=8; order=[]
     for d in "123456":
-        for pk in ORDER:
-            for b in BR:
-                f=COV.get((pk,b),{}).get(d)
-                if f: order.append((b,pk,d,f))
+        bl=list(BR)
+        for i in range(len(bl)):
+            for j,pk in enumerate(ORDER):   # every run of 6 pins = 6 products x 6 different breeds
+                bb=bl[(i+j*5)%len(bl)]; f=COV.get((pk,bb),{}).get(d)
+                if f: order.append((bb,pk,d,f))
     seen=set(); order=[x for x in order if not (x[3] in seen or seen.add(x[3]))]
     n=min(len(order),PER_DAY*max(1,(datetime.datetime.now(datetime.timezone.utc).date()-START).days+1)); items=[]
     for i in range(n-1,max(-1,n-80),-1):
