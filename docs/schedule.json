@@ -1251,6 +1251,19 @@
     "buffer_status": "built 2026-12-29, needs scheduling"
    },
    "status": "A laugh02_dachshund_long and B c110 built 2026-12-29, need scheduling"
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fri",
+   "A": {
+    "video": "social/videos/d3i_scenery_mixed.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Chill & Lo-fi",
+    "music": "mx485",
+    "caption": "social/videos/d3i_scenery_mixed.caption.txt",
+    "note": "d3 scenery (brief named d5: hand-built/footage infeasible -> d3 = LRU automatable, not Jan 7 laugh2): beagle tee Soft Cream back, bulldog hoodie Light Blue big head, golden wtank Mint emblem, aussie tee Red back, border collie hoodie Sport Grey big head, poodle wtank Tahiti Blue emblem, yorkie dad hat Pink emblem; 7 real scenery photos (bgmatch scenery); colours avoid c110 + Jan 7 A; 9.1 s; 6 fps sheet reviewed; variation.py check OK"
+   },
+   "status": "A built 2026-12-30, needs scheduling"
   }
  ]
 }
