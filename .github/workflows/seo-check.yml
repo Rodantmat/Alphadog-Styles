@@ -1,0 +1,13 @@
+name: seo-check
+on: { workflow_dispatch: {} }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          U=https://alphadogstyles.com
+          for p in /dogs/ /dogs/rottweiler /dogs/rottweiler-hoodie /dogs/french-bulldog-shirt /sitemap.xml /pins.xml /robots.txt /mk/hoodie/rottweiler/1SA.jpg /; do
+            echo "$p $(curl -sL -o /tmp/o -w '%{http_code} %{content_type} %{size_download} %{url_effective}' $U$p)"; done
+          curl -sL $U/dogs/rottweiler-hoodie | grep -o '<title>[^<]*' ; curl -sL $U/dogs/rottweiler-hoodie | grep -c 'ld+json'
+          curl -sL $U/sitemap.xml | grep -c '<loc>'; curl -sL $U/pins.xml | grep -c '<item>'; curl -sL $U/robots.txt
+          curl -sL $U/pins.xml | grep -o 'enclosure url="[^"]*' | head -3 | while read a; do u=${a#enclosure url=\"}; echo "$u $(curl -s -o /dev/null -w '%{http_code}' $u)"; done
