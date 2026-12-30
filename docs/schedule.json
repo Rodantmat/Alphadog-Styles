@@ -1263,7 +1263,15 @@
     "caption": "social/videos/d3i_scenery_mixed.caption.txt",
     "note": "d3 scenery (brief named d5: hand-built/footage infeasible -> d3 = LRU automatable, not Jan 7 laugh2): beagle tee Soft Cream back, bulldog hoodie Light Blue big head, golden wtank Mint emblem, aussie tee Red back, border collie hoodie Sport Grey big head, poodle wtank Tahiti Blue emblem, yorkie dad hat Pink emblem; 7 real scenery photos (bgmatch scenery); colours avoid c110 + Jan 7 A; 9.1 s; 6 fps sheet reviewed; variation.py check OK"
    },
-   "status": "A built 2026-12-30, needs scheduling"
+   "status": "A d3i + B c111 built 2026-12-30, need scheduling",
+   "B": {
+    "id": "c111",
+    "reel": "out/postc/c111/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Funk & Disco",
+    "music": "mx1119",
+    "note": "Rottweiler lead (Husky, Mini Schnauzer, Corgi), seed 10802 (seed 10801 led with Dachshund = Jan 7 A breed, rebuilt); b_excl.py 2027-01-08 + b_window c109,c110 + Mint/Tahiti Blue/Dachshund excluded; postb_variety c109 c110 c111 ok; 10.1 s; 3 fps sheet reviewed, designs visible, no fringe. Minor V14: Rottweiler opener hoodie has a small chest emblem; foam cap small."
+   }
   }
  ]
 }

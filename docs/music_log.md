@@ -202,3 +202,4 @@
 - 2027-01-07 laugh02_dachshund_long: mx1132.mp3 "Carnival Corporate" - Michael Ramir C. [Pop & Party, style laugh2]
 - 2027-01-07 c110: mx165.mp3 "Pianinni" - Alejandro Magaña (A. M.) [Feel-good, style postB]
 - 2027-01-08 d3i_scenery_mixed: mx485.mp3 "Green Chair RnB" - Diego Nava [Chill & Lo-fi, style d3]
+- 2027-01-08 c111: mx1119.mp3 "Shoot the Devil Tonight" - Michael Ramir C. [Funk & Disco, style postB]

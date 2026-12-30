@@ -1,0 +1,82 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Hoodie",
+   "cam": "111847@6ae57474_Heather Navy",
+   "raw": "111847",
+   "breed": "Rottweiler",
+   "colour": "Heather Navy",
+   "design": "Heart",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_ferndale_studio_11_0.jpg",
+   "bgname": "Ferndale Studio 11",
+   "fam": "hdri:studio:0",
+   "ratio": 3.0
+  },
+  {
+   "i": 1,
+   "prod": "Tee A",
+   "cam": "100620@6ae57ac2_Sand",
+   "raw": "100620",
+   "breed": "Siberian Husky",
+   "colour": "Sand",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_signal_hill_sunrise_2.jpg",
+   "bgname": "Signal Hill Sunrise",
+   "fam": "hdri:outdoor:3",
+   "ratio": 3.1
+  },
+  {
+   "i": 2,
+   "prod": "Tee B",
+   "cam": "102057@6aed2f21_Dark Grey Heather",
+   "raw": "102057",
+   "breed": "Miniature Schnauzer",
+   "colour": "Dark Grey Heather",
+   "design": "",
+   "style": "Other",
+   "kind": "person",
+   "bg": "pg_aarfontein_dawn_2_8.jpg",
+   "bgname": "Aarfontein Dawn 2",
+   "fam": "hdri:outdoor:4",
+   "ratio": 4.8
+  },
+  {
+   "i": 3,
+   "prod": "Foam Trucker Hat",
+   "cam": "110280@6ae7a259_none",
+   "raw": "110280",
+   "breed": "Pembroke Welsh Corgi",
+   "colour": "none",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_satara_night_no_lamps_8.jpg",
+   "bgname": "Satara Night (No Lamps)",
+   "fam": "hdri:outdoor:0",
+   "ratio": 5.2
+  }
+ ],
+ "trans": [
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ],
+  [
+   "fadeblack",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.18575963718821348,
+ "shot_len": 1.0216780045351472,
+ "variant": "v5",
+ "hook_id": 2
+}
