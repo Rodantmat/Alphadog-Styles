@@ -1453,3 +1453,12 @@
 - Flags: none. No old white-mockup Post B reels (b01-b14, m41-m53) queued or built. ALERT: none (Dec 30 A d3h and B c102 are scheduled; built lead runs to Jan 6).
 - Forced: none. Deleted: none. Retries: none. Result: OK (2 posts added, 0 misses).
 - Setup note: no add_repo tool in this session; used existing clone, reset local detached HEAD to origin/main (d64a346) before the work. Push printed the repo-moved redirect; commit landed on origin main (b279ab93), confirmed with git ls-remote.
+
+## 2026-12-30T04:39Z Tue Dec 29 20:34 PT post checker (scheduled task trig_016ysqez1G5AocRMNmP2aEsz, Post B re-check)
+- Checked: listing runs 52680165668 (acct 1 IG+TikTok) and 52680163572 (acct 2 FB+Pinterest), both success, no POST error lines.
+- Post B Dec 30 04:00Z (Boston Terrier): sent on IG, TikTok, FB, Pinterest.
+- Post A Dec 29 17:00Z (Pomeranian, Shih Tzu, Border Collie, French Bulldog): sent on all 4 (re-confirmed).
+- Post B Dec 29 04:00Z (Shiba Inu): sent on all 4 (re-confirmed).
+- Each account (100-post window): 82 sent, 18 scheduled (9 per channel, Dec 30 17:00Z onward), 0 failed, 0 error, 0 overdue.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
+- Final status per app: Dec 30 B sent on IG, TikTok, FB, Pinterest. Result: OK.
