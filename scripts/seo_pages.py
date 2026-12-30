@@ -88,4 +88,27 @@ def main():
     day=datetime.date.today().isoformat()
     sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+f"<url><loc>{U}/</loc><lastmod>{day}</lastmod></url>\n"+"".join(f"<url><loc>{u}</loc><lastmod>{day}</lastmod></url>\n" for u in urls)+"</urlset>\n"
     open(f"{S}/sitemap.xml","w").write(sm); print("SEO pages",len(urls),"sitemap urls",len(urls)+1)
+    pins_feed()
+DESIGN={"1":"line art","2":"geometric sunglasses","3":"line art heart","4":"geometric","5":"line art sunglasses","6":"geometric heart"}
+def pins_feed():
+    """RSS for Pinterest auto-publish (Settings > Bulk create Pins > Auto-publish from RSS). Drips PER_DAY new image pins a day,
+    each a different breed/product/design photo linking to its landing page, so the account gets fresh keyworded pins daily."""
+    from email.utils import format_datetime
+    START=datetime.date(2026,12,30); PER_DAY=8; order=[]
+    for d in "123456":
+        for pk in ORDER:
+            for b in BR:
+                f=COV.get((pk,b),{}).get(d)
+                if f: order.append((b,pk,d,f))
+    seen=set(); order=[x for x in order if not (x[3] in seen or seen.add(x[3]))]
+    n=min(len(order),PER_DAY*((datetime.date.today()-START).days+1)); items=[]
+    for i in range(n-1,max(-1,n-80),-1):
+        b,pk,d,f=order[i]; name=BR[b]["name"]; sl,noun,long,pid,deep,spec=P[pk]; k=KW[b]; nick=(k[1] if len(k)>1 else k[0]).title()
+        day=START+datetime.timedelta(days=i//PER_DAY); dt=datetime.datetime(day.year,day.month,day.day,15,(i%PER_DAY)*5,tzinfo=datetime.timezone.utc)
+        t=f"{name} {noun}, {DESIGN.get(d,'line art').title()} Dog Mom and Dog Dad Gift"[:100]
+        desc=f"{name} {noun.lower()} with {DESIGN.get(d,'line art')} artwork, a gift idea for {nick} moms, {nick} dads and every {name} lover. Made to order in the USA, from ${price(pk):.2f}. #{name.lower().replace(' ','')} #doglovergift #dogmom #dogdad"
+        link=f"{U}/dogs/{slug(b)}-{sl}?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=rss"
+        items.append(f"<item><title>{E(t)}</title><link>{link}</link><guid isPermaLink=\"false\">pin-{pk}-{b}-{d}</guid><pubDate>{format_datetime(dt)}</pubDate><description>{E(desc)}</description><enclosure url=\"{U}/mk/{f}\" type=\"image/jpeg\" length=\"0\"/></item>")
+    rss=f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>AlphaDog Styles - Dog Breed Apparel</title><link>{U}/dogs/</link><description>Dog breed line art tees, hoodies, polos, tanks and hats.</description>\n'+"\n".join(items)+"\n</channel></rss>\n"
+    open(f"{S}/pins.xml","w").write(rss); print("pins feed items",len(items),"released",n,"of",len(order))
 if __name__=="__main__": main()
