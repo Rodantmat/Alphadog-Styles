@@ -1462,3 +1462,12 @@
 - Each account (100-post window): 82 sent, 18 scheduled (9 per channel, Dec 30 17:00Z onward), 0 failed, 0 error, 0 overdue.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none.
 - Final status per app: Dec 30 B sent on IG, TikTok, FB, Pinterest. Result: OK.
+
+## 2026-12-30T04:55Z Tue Dec 29 20:55 PT buffer fill (scheduled task, fill run)
+- Checked: listings buffer-run 52681608249 (acct 1 IG+TikTok) and 52681610335 (acct 2 FB+Pinterest), both success, 0 POSTERROR. Each channel: 40 sent, 10 scheduled (Dec 30 17:00Z to Jan 4 04:00Z), 0 failed, 0 overdue. Dec 30 04:00Z Post B c101 (Boston Terrier) sent on all 4 apps. Listed with args=recent (newest 100 by due date); plain posts is an unsorted window.
+- SCHEDULED (1 per channel, cap now 10/10): Jan 4 04:00Z Post B c106 (Standard Poodle lead) on IG, TikTok, FB, Pinterest. Plans social/plan_20261230_c106_ig_tt.json (run 52680860710) and social/plan_20261230_c106_fbpin.json (run 52680862821), all 4 RESULT scheduled. Pinterest title, description and url from out/postc/c106/pin.json. Re-list: one entry per channel, no duplicates.
+- Checks: postb_variety.py c102..c106 OK; music mx634 unused before and logged in docs/music_log.md; c106 reel and caption committed on main.
+- NOT SCHEDULED (channel cap): Jan 4 A laugh01_boxer_wiggle (17:00Z), Jan 5 B c107 and A d1i_labrador_zoomies, Jan 5 B c108 (Jan 6 A d2i and B c109 later). All built and checked; next fill adds them as Dec 31 and Jan 1 posts go out.
+- Flags: none. No old white-mockup Post B reels (b01-b14, m41-m53) queued or built. ALERT: none (built lead runs through Jan 7 A and B).
+- Forced: none. Deleted: none. Retries: none. Result: OK (1 post added per channel, 0 misses).
+- Setup note: no add_repo tool; used existing clone, reset detached HEAD to origin/main (1ceb2b3). Push printed the repo-moved redirect; plan commit landed on origin main after rebase onto b6af589c.

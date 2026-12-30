@@ -1144,7 +1144,7 @@
     "note": "brief named d5 (hand-built, no stored cfg) -> fallback d4 line art (LRU automatable, not d7 of Jan 2, Jan 4 is laugh4): Rottweiler hoodies Navy d3 back / Light Blue d4 back / Ash d1 back, real texture bgs; 11.5 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe",
     "buffer_status": "SCHEDULED 2026-12-29 on all 4 apps (Sun Jan 3 18:00Z); plan social/plan_20261229_c105_d4h_ig_tt.json + _fbpin.json; variation.py check OK"
    },
-   "status": "A d4h SCHEDULED 2026-12-29 on all 4 apps (Sun Jan 3 18:00Z); B c106 built 2026-12-25, needs scheduling (channel cap 10/10)",
+   "status": "A d4h SCHEDULED 2026-12-29 on all 4 apps (Sun Jan 3 18:00Z); B c106 SCHEDULED 2026-12-30 on all 4 apps (Mon Jan 4 04:00Z)",
    "B": {
     "id": "c106",
     "reel": "out/postc/c106/reel.mp4",
@@ -1153,7 +1153,7 @@
     "music": "mx634",
     "caption": "out/postc/c106/caption.txt",
     "note": "Standard Poodle lead; first build rejected by postb_variety (shared colours with c105) and rebuilt with C2_NOCOL; vs same-day A d4h: no Rottweiler, no hoodies, no Navy/Light Blue/Ash; 6 fps sheet reviewed, designs visible, no fringe",
-    "buffer_status": "built 2026-12-25, needs scheduling"
+    "buffer_status": "SCHEDULED 2026-12-30 on all 4 apps (Mon Jan 4 04:00Z); plans social/plan_20261230_c106_ig_tt.json + _fbpin.json"
    }
   },
   {
