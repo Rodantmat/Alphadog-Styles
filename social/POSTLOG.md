@@ -1471,3 +1471,12 @@
 - Flags: none. No old white-mockup Post B reels (b01-b14, m41-m53) queued or built. ALERT: none (built lead runs through Jan 7 A and B).
 - Forced: none. Deleted: none. Retries: none. Result: OK (1 post added per channel, 0 misses).
 - Setup note: no add_repo tool; used existing clone, reset detached HEAD to origin/main (1ceb2b3). Push printed the repo-moved redirect; plan commit landed on origin main after rebase onto b6af589c.
+
+## 2026-12-30T04:52Z Tue Dec 29 20:52 PT buffer fill (routine trig_01LcKHogXtrybwxQ7U2eBU5P, manual fire payload)
+- Checked: listings 52682193534 (acct 1 IG+TikTok) and 52682195539 (acct 2 FB+Pinterest), both success, 0 POSTERROR. Each channel: 40 sent, 10 scheduled (Dec 30 17:00Z to Jan 4 04:00Z). 0 failed, 0 overdue. Channels full at 10/10.
+- Payload asked to schedule Dec 26 A d4g_cane_corso, Dec 28-29 c100, pitbull, d2h, c101. Not done: all of those are already sent on all 4 apps (Dec 26 18:00Z, Dec 28, Dec 29). Re-posting would duplicate live posts.
+- Payload says the generator rebuilt Dec 30 A d3h_scenery_mixed_v2 (V1 fixes). Repo does NOT show it: social/videos/d3h_scenery_mixed_v2.mp4 last changed in commit ad7fc962 (Dec 25). Buffer holds the scheduled Dec 30 17:00Z post pointing at that same main path. Unless the file is updated before then, the old d3h goes out. Owner to confirm; not changed by this run.
+- Payload says Dec 31 A laugh02_pug_nye + B c103 were built. Both are already scheduled (Dec 31 17:00Z, Dec 31 04:00Z), so no change.
+- Scheduled: none (cap). Next unscheduled item in order: Jan 4 A laugh01_boxer_wiggle (17:00Z), then B c107, A d1i, B c108 and onward. Built and checked; added as slots free.
+- Flags: d3h rebuild mismatch (above). No old white-mockup reels queued. ALERT: none.
+- Forced: none. Deleted: none. Retries: none. Result: OK, no change to Buffer.
