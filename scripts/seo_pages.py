@@ -94,14 +94,14 @@ def pins_feed():
     """RSS for Pinterest auto-publish (Settings > Bulk create Pins > Auto-publish from RSS). Drips PER_DAY new image pins a day,
     each a different breed/product/design photo linking to its landing page, so the account gets fresh keyworded pins daily."""
     from email.utils import format_datetime
-    START=datetime.date(2026,12,30); PER_DAY=8; order=[]
+    START=datetime.date(2026,12,29); PER_DAY=8; order=[]
     for d in "123456":
         for pk in ORDER:
             for b in BR:
                 f=COV.get((pk,b),{}).get(d)
                 if f: order.append((b,pk,d,f))
     seen=set(); order=[x for x in order if not (x[3] in seen or seen.add(x[3]))]
-    n=min(len(order),PER_DAY*((datetime.date.today()-START).days+1)); items=[]
+    n=min(len(order),PER_DAY*max(1,(datetime.datetime.now(datetime.timezone.utc).date()-START).days+1)); items=[]
     for i in range(n-1,max(-1,n-80),-1):
         b,pk,d,f=order[i]; name=BR[b]["name"]; sl,noun,long,pid,deep,spec=P[pk]; k=KW[b]; nick=(k[1] if len(k)>1 else k[0]).title()
         day=START+datetime.timedelta(days=i//PER_DAY); dt=datetime.datetime(day.year,day.month,day.day,15,(i%PER_DAY)*5,tzinfo=datetime.timezone.utc)
