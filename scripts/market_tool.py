@@ -8,6 +8,8 @@ elif cmd=="etsy-probe":
     import etsy_probe
 elif cmd=="etsy-sync":
     import etsy_sync; etsy_sync.main(arg)
+elif cmd=="etsy-seo":
+    import etsy_seo; etsy_seo.apply(arg or "dry")
 elif cmd=="etsy-orders":
     import market_orders; print(market_orders.etsy_poll())
 elif cmd=="test-order":

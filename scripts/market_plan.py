@@ -183,6 +183,9 @@ def build():
                 L={"id":f"{plat}-{pk}-{i+1:02d}","plat":plat,"prod":pk,"breeds":br,"family":fam,
                    "designs":[d[0] for d in P["designs"][:D]],"colors":[c[0] for c in P["colors"][:C]],"sizes":P["sizes"],
                    "title":title(plat,pk,br,fam),"tags":tags(pk,br,fam)}
+                if plat=="etsy":   # Etsy search wording lives in etsy_seo.py (long-tail titles, 13 full tags)
+                    import etsy_seo
+                    L["title"]=etsy_seo.title(pk,br,BR,SHORT,L["title"]); L["tags"]=etsy_seo.tags(pk,br)
                 L["n"]=len(br)*D*C*len(P["sizes"])
                 out["listings"].append(L)
     out["codes"]={"breed":CODE}
