@@ -1498,3 +1498,9 @@
 - FLAG: none else. No old white-mockup Post B reels (b01-b14, m41-m53) queued or built. ALERT: none (built lead runs to Jan 8 B, schedule.json ends Jan 7 A).
 - Forced: none. Deleted: none. Retries: none. Result: OK (1 post added per channel, 0 misses).
 - 2026-12-31T04:41Z - checker Dec 30 20:34 PT run: OK. Post B 04:00Z Dec 31 (Siberian Husky, c102) sent on all 4 apps; 41 sent / 9 scheduled / 0 failed / 0 overdue per account. Forced: none. Result: OK.
+
+## 2026-12-31T17:42Z Thu Dec 31 09:34 PT post checker (routine trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: listings 53009681879 (acct 1 IG+TikTok) and 53009684856 (acct 2 FB+Pinterest), both success, 0 POSTERROR.
+- Dec 31 A (17:00Z) "Pug owners, New Year's resolution check" sent on IG, TikTok, FB, Pinterest. Dec 31 B Siberian Husky (04:00Z) sent on all 4.
+- Each account: 84 sent, 16 scheduled, 0 failed, 0 error, 0 overdue. Next scheduled: Jan 1 04:00Z on all 4 (8 per channel).
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
