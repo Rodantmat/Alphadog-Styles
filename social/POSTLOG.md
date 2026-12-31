@@ -1504,3 +1504,9 @@
 - Dec 31 A (17:00Z) "Pug owners, New Year's resolution check" sent on IG, TikTok, FB, Pinterest. Dec 31 B Siberian Husky (04:00Z) sent on all 4.
 - Each account: 84 sent, 16 scheduled, 0 failed, 0 error, 0 overdue. Next scheduled: Jan 1 04:00Z on all 4 (8 per channel).
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
+
+## 2026-12-31T18:43Z Thu Dec 31 10:34 PT post checker (routine trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: listings 53018209917 (acct 1 IG+TikTok) and 53018207508 (acct 2 FB+Pinterest), both success, 0 POSTERROR.
+- Dec 31 A (17:00Z) "Pug owners, New Year's resolution check" sent on IG, TikTok, FB, Pinterest. Dec 31 B Siberian Husky (04:00Z) sent on all 4.
+- Each account: 84 sent, 16 scheduled, 0 failed, 0 error, 0 overdue. Next scheduled: Jan 1 04:00Z (Post B tonight, not yet due).
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
