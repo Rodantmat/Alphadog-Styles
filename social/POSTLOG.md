@@ -1497,3 +1497,4 @@
 - FLAG (sales push not applied to already-scheduled posts): the 9 scheduled items per channel (Dec 31 to Jan 4 04:00Z, incl. B c106) were planned before the 2026-12-30 sales push. Their Facebook text still says "alphadogstyles.com (link in bio)" and their Pinterest url is the old #/design or home-page link. Not changed: they are not posted, but replacing them means delete+recreate of live schedule entries. Owner decision needed. New plan files already use the breed page links.
 - FLAG: none else. No old white-mockup Post B reels (b01-b14, m41-m53) queued or built. ALERT: none (built lead runs to Jan 8 B, schedule.json ends Jan 7 A).
 - Forced: none. Deleted: none. Retries: none. Result: OK (1 post added per channel, 0 misses).
+- 2026-12-31T04:41Z - checker Dec 30 20:34 PT run: OK. Post B 04:00Z Dec 31 (Siberian Husky, c102) sent on all 4 apps; 41 sent / 9 scheduled / 0 failed / 0 overdue per account. Forced: none. Result: OK.
