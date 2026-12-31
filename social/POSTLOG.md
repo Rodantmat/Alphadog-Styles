@@ -1510,3 +1510,14 @@
 - Dec 31 A (17:00Z) "Pug owners, New Year's resolution check" sent on IG, TikTok, FB, Pinterest. Dec 31 B Siberian Husky (04:00Z) sent on all 4.
 - Each account: 84 sent, 16 scheduled, 0 failed, 0 error, 0 overdue. Next scheduled: Jan 1 04:00Z (Post B tonight, not yet due).
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
+
+## 2026-12-31T20:25Z Thu Dec 31 12:25 PT buffer fill (routine trig_01LcKHogXtrybwxQ7U2eBU5P)
+- Checked: listings run 53031503019 (acct 1 IG+TikTok) and 53031505856 (acct 2 FB+Pinterest), both success, 0 failed, 0 error. Each channel: 84 sent, 8 scheduled (Jan 1 04:00Z to Jan 4 17:00Z), 0 overdue. Past-due posts all sent on all 4 apps. No misses, no recreation.
+- SCHEDULED: Jan 5 17:00Z (09:00 PT) Post A d1i_labrador_zoomies on IG, TikTok, FB, Pinterest. Plans social/plan_20270105_d1i_ig_tt.json (run 53032130129, RESULT scheduled x2) and social/plan_20270105_d1i_fbpin.json (run 53032132800, RESULT scheduled x2). Sales links: caption first line "Labrador line art hoodie, tank and foam trucker cap for Lab dads and moms."; FB line = https://alphadogstyles.com/dogs/labrador-retriever; Pinterest url = https://alphadogstyles.com/dogs/labrador-retriever?utm_source=pinterest&utm_medium=social&utm_campaign=d1i_labrador_zoomies. Pin title and boardServiceId set.
+- Checks before scheduling: variation.py check OK; music mx821 used only by d1i; no adjacent music repeat (c107 mx869).
+- Each channel now 9 scheduled (cap 10): 1 free slot left.
+- HELD (rule break, not scheduled): Jan 5 04:00Z Post B c107. Its foam trucker hat is the same product as the same-day A d1i foam cap (V1). Its caption does not open with breed+product, and its Pinterest url is the home-page #/design link. Needs a generator rebuild, not a skip. Next run: rebuild c107 or substitute the next built item in date order only after the owner decides.
+- Not scheduled: Jan 5 A d1i was added; Jan 6 04:00Z B c108 and onward wait for c107 decision to keep date order. Built and listed: c108, d2i, c109, d3i etc.
+- FLAG (old sales push): the 8 earlier scheduled posts per channel (Jan 1 to Jan 4) still have "alphadogstyles.com (link in bio)" on FB and old #/design Pinterest links. Not changed (live schedule, owner decision).
+- FLAG: no old white-mockup Post B reels queued. ALERT: none (built lead runs to Jan 8).
+- Forced: none. Deleted: none. Retries: none. Result: OK with 1 held item (c107).
