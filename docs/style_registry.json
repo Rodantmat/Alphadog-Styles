@@ -1403,5 +1403,28 @@
   "joke": "",
   "laugh": "",
   "neon_color": ""
+ },
+ {
+  "date": "2027-01-09",
+  "model": "d7",
+  "type": "d7",
+  "name": "d7g_which_one_shepherd",
+  "breeds": [
+   "german_shepherd",
+   "boston_terrier",
+   "cavalier_king_charles_spaniel",
+   "siberian_husky"
+  ],
+  "merch": [
+   "hoodie/german_shepherd/1AS_back",
+   "tee/boston_terrier/1MR",
+   "wtank/cavalier_king_charles_spaniel/5LO",
+   "cap_dad/siberian_husky/2DK"
+  ],
+  "bg_ids": [],
+  "music": "mx830",
+  "joke": "",
+  "laugh": "",
+  "neon_color": ""
  }
 ]

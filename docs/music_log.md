@@ -203,3 +203,4 @@
 - 2027-01-07 c110: mx165.mp3 "Pianinni" - Alejandro Magaña (A. M.) [Feel-good, style postB]
 - 2027-01-08 d3i_scenery_mixed: mx485.mp3 "Green Chair RnB" - Diego Nava [Chill & Lo-fi, style d3]
 - 2027-01-08 c111: mx1119.mp3 "Shoot the Devil Tonight" - Michael Ramir C. [Funk & Disco, style postB]
+- 2027-01-09 d7g_which_one_shepherd: mx830.mp3 "Goin' Back to Alabama" - Michael Ramir C. [Feel-good, style d7]

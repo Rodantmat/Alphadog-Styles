@@ -1,0 +1,12 @@
+{
+ "out": "/tmp/s/d7g_raw.mp4",
+ "music": "mx830.mp3",
+ "ss": 6,
+ "cta": "alphadogstyles.com  ·  link in bio",
+ "scenes": [
+  {"head": "SHEPHERD", "item": "hoodie/german_shepherd/1AS_back", "bg": "pg_pink_sunrise_3.jpg"},
+  {"head": "BOSTON", "item": "tee/boston_terrier/1MR", "bg": "pg_kloppenheim_06_puresky_5.jpg"},
+  {"head": "CAVALIER", "item": "wtank/cavalier_king_charles_spaniel/5LO", "bg": "pg_quadrangle_sunny_8.jpg"},
+  {"head": ["WHICH BREED", "IS YOURS?"], "hs": 68, "item": "cap_dad/siberian_husky/2DK", "bg": "pg_pond_bridge_night_5.jpg"}
+ ]
+}
