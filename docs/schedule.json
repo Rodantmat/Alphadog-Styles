@@ -1285,7 +1285,17 @@
     "note": "d7 which one is yours (brief named d5: hand-built/footage, infeasible; fallback d7 = automatable via vidW2; d6 builder has no documented mux recipe). GSD hoodie Ash back, Boston Terrier tee Maroon small emblem, Cavalier wtank Light Orange big head, Husky dad hat Khaki; 4 real scenery bgs; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe",
     "buffer_status": "built 2026-12-31, needs scheduling"
    },
-   "status": "A built 2026-12-31, needs scheduling; B pending"
+   "status": "A d7g + B c113 built 2026-12-31, need scheduling",
+   "B": {
+    "id": "c113",
+    "reel": "out/postc/c113/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Electronic & House",
+    "music": "cc51974",
+    "caption": "out/postc/c113/caption.txt",
+    "note": "Australian Shepherd lead, seed 11301; b_excl.py 2027-01-09 + b_window c110,c111; postb_variety c109 c110 c111 c113 ok; vs same-day A d7g: no Ash/Maroon/Light Orange/Khaki, no GSD/Boston/Cavalier/Husky; 6 fps sheet reviewed, designs visible, no fringe; sales caption + /dogs/ Pinterest url",
+    "buffer_status": "built 2026-12-31, needs scheduling"
+   }
   }
  ]
 }
