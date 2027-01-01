@@ -1168,16 +1168,16 @@
     "note": "laugh4 Mon, joke #81 Boxer, laugh 421, real beach-promenade photo bg pg_blue_lagoon_11; tees Maroon back + Navy big head, Dad Hat Spruce, Polo Athletic Heather; variation.py check OK; 6 fps sheet reviewed (first draft had tank strap over heading, rebuilt with tee)",
     "buffer_status": "SCHEDULED 2026-12-30 on all 4 apps (Mon Jan 4 17:00Z = 09:00 PT); plans social/plan_20270104_laugh01_boxer_ig_tt.json + _fbpin.json (runs 52832384695 / 52832388061, 4 RESULT scheduled); variation.py check OK; pick_music check OK (mx412); sales links: /dogs/boxer page + utm"
    },
-   "status": "A laugh01_boxer_wiggle SCHEDULED on all 4 apps (Jan 4 17:00Z); B c107 built 2026-12-26, needs scheduling (channel cap 10/10 until Dec 31 posts go out)",
+   "status": "A laugh01_boxer_wiggle SCHEDULED; B c112 built 2026-12-31 (replaces c107), needs scheduling",
    "B": {
-    "id": "c107",
-    "reel": "out/postc/c107/reel.mp4",
+    "id": "c112",
+    "reel": "out/postc/c112/reel.mp4",
     "slot": "20:00 PT",
     "theme": "Feel-good",
-    "music": "mx869",
-    "caption": "out/postc/c107/caption.txt",
-    "note": "Doberman Pinscher lead; postb_variety c105 c106 c107 ok; C2_NOBREED Boxer + A colours (Maroon, Light Orange, Athletic Heather) + c106 colours excluded after first build failed (Military Green shared with c106); 6 fps sheet reviewed, designs visible, no fringe; minor V14: 4 hoodies",
-    "buffer_status": "built 2026-12-26, needs scheduling"
+    "music": "mx69",
+    "caption": "out/postc/c112/caption.txt",
+    "note": "replaces c107 (foam trucker hat clashed with same-day A d1i foam cap, V1; caption lacked breed+product hook, Pinterest url was hash link). Cavalier King Charles Spaniel lead, seed 10701; b_excl.py 2027-01-04 + NOBREED Doberman; postb_variety c105 c106 c112 c108 c109 ok; no foam caps, no Sport Grey/Tahiti Blue/Pink/Maroon/Navy; 6 fps sheet reviewed, designs visible, no fringe; sales caption + /dogs/ Pinterest url",
+    "buffer_status": "built 2026-12-31, needs scheduling"
    }
   },
   {
@@ -1192,7 +1192,7 @@
     "note": "d1 gag Labrador 'brakes are for other dogs' (brief d5 hand-built/footage -> d1 LRU fallback); hoodie Sport Grey big head, Tahiti Blue wtank, Pink Trim foam cap; real scenery bg pg_quadrangle_sunny_7; variation.py check OK; 3 fps sheet reviewed",
     "buffer_status": "scheduled 2026-12-31 on all 4 apps"
    },
-   "status": "A d1i_labrador_zoomies SCHEDULED on all 4 apps (Jan 5 17:00Z, 2026-12-31 fill run; plans social/plan_20270105_d1i_ig_tt.json + _fbpin.json). B c107 (Jan 5 04:00Z) NOT scheduled: foam trucker hat clashes with same-day A d1i foam cap (V1); needs rebuild with the breed/product caption line and /dogs/doberman-pinscher link",
+   "status": "A d1i_labrador_zoomies SCHEDULED on all 4 apps (Jan 5 17:00Z, 2026-12-31 fill run; plans social/plan_20270105_d1i_ig_tt.json + _fbpin.json). B c107 replaced by c112 (2026-12-31)",
    "B": {
     "id": "c108",
     "reel": "out/postc/c108/reel.mp4",
@@ -1201,7 +1201,7 @@
     "music": "mx1190",
     "caption": "out/postc/c108/caption.txt",
     "note": "Beagle lead, seed 10803; b_window c106,c107; NOBREED Labrador/Doberman/Boxer; NOCOL = c107 + A colours (Sport Grey, Tahiti Blue, pinks); first two builds replaced (shared Ash/Dark Heather/White with c107; pink dad hat vs A pink foam cap); postb_variety c106 c107 c108 ok; 3 fps sheet reviewed, designs visible, no fringe; minor V14: 4 tees",
-    "buffer_status": "HELD: V1 foam-cap clash with same-day A d1i; generator rebuild needed"
+    "buffer_status": "built, needs scheduling (earlier hold was a mislabel of c107; c108 has no foam cap, checked vs d1i)"
    }
   },
   {
