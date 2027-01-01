@@ -1521,3 +1521,9 @@
 - FLAG (old sales push): the 8 earlier scheduled posts per channel (Jan 1 to Jan 4) still have "alphadogstyles.com (link in bio)" on FB and old #/design Pinterest links. Not changed (live schedule, owner decision).
 - FLAG: no old white-mockup Post B reels queued. ALERT: none (built lead runs to Jan 8).
 - Forced: none. Deleted: none. Retries: none. Result: OK with 1 held item (c107).
+
+## 2027-01-01T04:50Z Thu Dec 31 20:34 PT buffer check (trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: listings run 53089288202 (acct 2 FB+Pinterest) and 53089286200 (acct 1 IG+TikTok), both success, 0 failed, 0 error.
+- Jan 1 04:00Z (Post B 20:00 PT) Chihuahua B sent on IG, TikTok, FB, Pinterest. Dec 31 A and B also sent on all 4.
+- Each account: 84 sent, 16 scheduled (8 per channel, Jan 1 17:00Z to Jan 5 17:00Z), 0 overdue. Next slot: Jan 1 A 17:00Z, not yet due.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
