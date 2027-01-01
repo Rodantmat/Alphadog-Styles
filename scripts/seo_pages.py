@@ -90,6 +90,29 @@ def main():
     open(f"{S}/sitemap.xml","w").write(sm); print("SEO pages",len(urls),"sitemap urls",len(urls)+1)
     pins_feed()
 DESIGN={"1":"line art","2":"geometric sunglasses","3":"line art heart","4":"geometric","5":"line art sunglasses","6":"geometric heart"}
+def pin_graphic(f,name,noun,pr):
+    """1000x1500 (2:3) Pinterest image: product photo on top, breed + product headline and price below. Returns path under store/ or None."""
+    try:
+        from PIL import Image,ImageDraw,ImageFont
+        src=f"{S}/mk/{f}"
+        if not os.path.exists(src): return None
+        out=f"pins/{f.rsplit('.',1)[0].replace('/','-')}.jpg"; os.makedirs(f"{S}/pins",exist_ok=True)
+        fp=next((x for x in ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf","/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"] if os.path.exists(x)),None)
+        if not fp: return None
+        W,H=1000,1500; im=Image.new("RGB",(W,H),(255,253,249)); ph=Image.open(src).convert("RGB").resize((1000,1000),Image.LANCZOS); im.paste(ph,(0,0))
+        d=ImageDraw.Draw(im); d.rectangle([0,1000,W,H],fill=(28,28,28))
+        def fit(t,size,maxw):
+            while size>30:
+                ft=ImageFont.truetype(fp,size)
+                if d.textlength(t,font=ft)<=maxw: return ft
+                size-=4
+            return ImageFont.truetype(fp,30)
+        y=1050
+        for t,sz,col in [(name.upper(),92,(255,255,255)),(noun.upper(),92,(255,107,53)),("Gift for dog moms and dads",46,(230,230,230)),(f"From ${pr:.2f} - alphadogstyles.com",40,(200,200,200))]:
+            ft=fit(t,sz,W-100); w=d.textlength(t,font=ft); d.text(((W-w)/2,y),t,font=ft,fill=col); y+=ft.size+26
+        im.save(f"{S}/{out}","JPEG",quality=86,optimize=True); return out
+    except Exception as e:
+        print("pin graphic skipped",f,e); return None
 def pins_feed():
     """RSS for Pinterest auto-publish (Settings > Bulk create Pins > Auto-publish from RSS). Drips PER_DAY new image pins a day,
     each a different breed/product/design photo linking to its landing page, so the account gets fresh keyworded pins daily."""
@@ -109,7 +132,8 @@ def pins_feed():
         t=f"{name} {noun}, {DESIGN.get(d,'line art').title()} Dog Mom and Dog Dad Gift"[:100]
         desc=f"{name} {noun.lower()} with {DESIGN.get(d,'line art')} artwork, a gift idea for {nick} moms, {nick} dads and every {name} lover. Made to order in the USA, from ${price(pk):.2f}. #{name.lower().replace(' ','')} #doglovergift #dogmom #dogdad"
         link=f"{U}/dogs/{slug(b)}-{sl}?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=rss"
-        items.append(f"<item><title>{E(t)}</title><link>{link}</link><guid isPermaLink=\"false\">pin-{pk}-{b}-{d}</guid><pubDate>{format_datetime(dt)}</pubDate><description>{E(desc)}</description><enclosure url=\"{U}/mk/{f}\" type=\"image/jpeg\" length=\"0\"/></item>")
+        g=pin_graphic(f,name,noun,price(pk)); img=f"{U}/{g}" if g else f"{U}/mk/{f}"
+        items.append(f"<item><title>{E(t)}</title><link>{link}</link><guid isPermaLink=\"false\">pin-{pk}-{b}-{d}</guid><pubDate>{format_datetime(dt)}</pubDate><description>{E(desc)}</description><enclosure url=\"{img}\" type=\"image/jpeg\" length=\"0\"/></item>")
     rss=f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>AlphaDog Styles - Dog Breed Apparel</title><link>{U}/dogs/</link><description>Dog breed line art tees, hoodies, polos, tanks and hats.</description>\n'+"\n".join(items)+"\n</channel></rss>\n"
     open(f"{S}/pins.xml","w").write(rss); print("pins feed items",len(items),"released",n,"of",len(order))
 if __name__=="__main__": main()
