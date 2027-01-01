@@ -1527,3 +1527,9 @@
 - Jan 1 04:00Z (Post B 20:00 PT) Chihuahua B sent on IG, TikTok, FB, Pinterest. Dec 31 A and B also sent on all 4.
 - Each account: 84 sent, 16 scheduled (8 per channel, Jan 1 17:00Z to Jan 5 17:00Z), 0 overdue. Next slot: Jan 1 A 17:00Z, not yet due.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
+
+## 2027-01-01T17:42Z Fri Jan 1 09:34 PT post checker (routine trig_016ysqez1G5AocRMNmP2aEsz)
+- Checked: listings 53174295584 (acct 1 IG+TikTok) and 53174307617 (acct 2 FB+Pinterest), both success, 0 POSTERROR, 0 error.
+- Jan 1 A (17:00Z) Miniature Schnauzer (d6h_neon_schnauzer, schedule.json) sent on IG, TikTok, FB, Pinterest. Jan 1 B (04:00Z) Chihuahua (c103) sent on all 4.
+- Each account: 86 sent, 14 scheduled, 0 failed, 0 error, 0 overdue. 7 scheduled per channel; earliest Jan 2 04:00Z (B c104), not yet due.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
