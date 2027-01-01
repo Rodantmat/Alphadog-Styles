@@ -1539,3 +1539,15 @@
 - Jan 1 A (17:00Z) Miniature Schnauzer sent on IG, TikTok, FB, Pinterest. Jan 1 B (04:00Z) Chihuahua sent on all 4.
 - Each channel: 43 sent, 7 scheduled, 0 failed, 0 error, 0 overdue. Earliest scheduled: Jan 2 04:00Z (B), not yet due.
 - Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
+
+## 2027-01-01T20:25Z Fri Jan 1 12:12 PT Buffer fill (scheduled task, 1 Jan 12:12 PT run)
+- Checked: listings run 53193337122 (acct 2 FB+Pinterest) and 53193339099 (acct 1 IG+TikTok) before the fill, both success. Every past-due post is `sent` on all 4 apps (Dec 30 to Jan 1). 0 failed, 0 error, 0 overdue. No misses, no recreation.
+- Before fill: 7 scheduled per channel (Jan 2 04:00Z to Jan 5 17:00Z).
+- SCHEDULED (3 per channel, cap now 10 per channel): Jan 5 04:00Z (20:00 PT Jan 4) Post B c112 Cavalier King Charles Spaniel; Jan 6 04:00Z Post B c108 Beagle; Jan 6 17:00Z (09:00 PT) Post A d2i_shades_vs_ours (Doberman, Chihuahua, Shiba Inu, Corgi; multi-breed link). Plans social/plan_20270106_fill_ig_tt.json (run 53194126138, 6 RESULT scheduled) and social/plan_20270106_fill_fbpin.json (run 53194128212, 6 RESULT scheduled). Re-list runs 53194707127 (acct 1) and 53194709050 (acct 2): 10 scheduled per app, confirmed.
+- Sales links: captions start with breed + product; FB line = https://alphadogstyles.com/dogs/cavalier-king-charles-spaniel, /dogs/beagle, and https://alphadogstyles.com/dogs/ (multi-breed); Pinterest url = breed page + ?utm_source=pinterest&utm_medium=social&utm_campaign=<id>; d2i first line prepended (it did not start with breed + product).
+- Checks before scheduling: variation.py check OK for d2i and d1i; pick_music check OK (c112 mx69, c108 mx1190, d2i mx488; no repeat). Neighbour check: c112 vs A laugh01_boxer (Jan 4), A d1i (Jan 5, no foam cap, no Sport Grey/Tahiti Blue/pink), c108 vs d1i/d2i (no exact colour or product repeat).
+- FLAG (owner decision still open, not changed): the 10 live posts per channel from Jan 2 to Jan 4 17:00Z (and the Jan 4 B before the sales push) keep "alphadogstyles.com (link in bio)" on FB and the old hash or home-page Pinterest links. They are scheduled, so not edited.
+- FLAG: c109 (Jan 7 04:00Z, Labrador Sport Grey hoodie) repeats the Sport Grey Labrador hoodie of Jan 5 A d1i. Not scheduled this run (cap). Needs a neighbour check or rebuild before its slot.
+- Not scheduled (channel cap full): Jan 7 04:00Z B c109, Jan 7 17:00Z A laugh02_dachshund_long + Jan 8 04:00Z B c110, Jan 8 17:00Z A d3i + Jan 9 04:00Z B c111, Jan 9 A d7g + B c113. All built and listed in docs/schedule.json.
+- Forced: none. Deleted: none. Retries: none. Old white-mockup reels (b01-b14, m41-m53): none queued. ALERT: none (built items run to Jan 9).
+- Result: OK. Channel cap reached, next fill after the Jan 2 to Jan 4 posts go out.
