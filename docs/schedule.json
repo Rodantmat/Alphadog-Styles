@@ -1296,6 +1296,20 @@
     "note": "Australian Shepherd lead, seed 11301; b_excl.py 2027-01-09 + b_window c110,c111; postb_variety c109 c110 c111 c113 ok; vs same-day A d7g: no Ash/Maroon/Light Orange/Khaki, no GSD/Boston/Cavalier/Husky; 6 fps sheet reviewed, designs visible, no fringe; sales caption + /dogs/ Pinterest url",
     "buffer_status": "built 2026-12-31, needs scheduling"
    }
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "Sun",
+   "A": {
+    "video": "social/videos/d4i_french_bulldog_line_art.mp4",
+    "slot": "09:00 PT weekdays / 10:00 PT weekends",
+    "theme": "Chill & Lo-fi",
+    "music": "mx752",
+    "caption": "social/videos/d4i_french_bulldog_line_art.caption.txt",
+    "note": "d4 line art (brief named d5: hand-built/footage, infeasible -> d4 = LRU automatable). French Bulldog hoodies Navy / Light Pink / Sand back prints (Ash, Black, Light Blue, Sport Grey excluded by V1 vs Jan 9 A/B); textures pa_Bricks093/pa_MetalWalkway004/pa_Leather016, paper pa_Paper002; 11.5 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe",
+    "buffer_status": "built 2027-01-01, needs scheduling"
+   },
+   "status": "A d4i built 2027-01-01, needs scheduling"
   }
  ]
 }
