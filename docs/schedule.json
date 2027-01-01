@@ -1309,7 +1309,17 @@
     "note": "d4 line art (brief named d5: hand-built/footage, infeasible -> d4 = LRU automatable). French Bulldog hoodies Navy / Light Pink / Sand back prints (Ash, Black, Light Blue, Sport Grey excluded by V1 vs Jan 9 A/B); textures pa_Bricks093/pa_MetalWalkway004/pa_Leather016, paper pa_Paper002; 11.5 s; variation.py check OK; 6 fps sheet reviewed, designs visible, no fringe",
     "buffer_status": "built 2027-01-01, needs scheduling"
    },
-   "status": "A d4i built 2027-01-01, needs scheduling"
+   "status": "A d4i + B c114 built 2027-01-01, need scheduling",
+   "B": {
+    "id": "c114",
+    "reel": "out/postc/c114/reel.mp4",
+    "slot": "20:00 PT",
+    "theme": "Latin & Reggae",
+    "music": "cc22762",
+    "caption": "out/postc/c114/caption.txt",
+    "note": "Standard Poodle lead, seed 11401; b_excl.py 2027-01-10 + b_window c111,c113; NOBREED French Bulldog (A d4i), NOCOL = A hoodie colours + c113; postb_variety c111 c113 c114 ok; 6 fps sheet reviewed, designs visible on every shot, no fringe, no two-person shots; breed-first caption + /dogs/standard-poodle Pinterest url",
+    "buffer_status": "built 2027-01-01, needs scheduling"
+   }
   }
  ]
 }

@@ -1,0 +1,158 @@
+{
+ "meta": [
+  {
+   "i": 0,
+   "prod": "Tee A",
+   "cam": "100618@6ae58342_Charcoal",
+   "raw": "100618",
+   "breed": "Standard Poodle",
+   "colour": "Charcoal",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_wooden_studio_17_10.jpg",
+   "bgname": "Wooden Studio 17",
+   "fam": "hdri:studio:3",
+   "ratio": 5.3
+  },
+  {
+   "i": 1,
+   "prod": "Hoodie",
+   "cam": "98425@6ae57a24_Sport Grey",
+   "raw": "98425",
+   "breed": "Chihuahua",
+   "colour": "Sport Grey",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "flat",
+   "bg": "pa_Wood018.jpg",
+   "bgname": "Wood 018",
+   "fam": "texture:x:0",
+   "ratio": 7.3
+  },
+  {
+   "i": 2,
+   "prod": "Foam Trucker Hat",
+   "cam": "110570@6ae7a524_none",
+   "raw": "110570",
+   "breed": "American Pit Bull Terrier",
+   "colour": "none",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_qwantani_afternoon_puresky_3.jpg",
+   "bgname": "Qwantani Afternoon (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 6.4
+  },
+  {
+   "i": 3,
+   "prod": "Tee A",
+   "cam": "100615@6ae59000_Dark Chocolate",
+   "raw": "100615",
+   "breed": "Doberman Pinscher",
+   "colour": "Dark Chocolate",
+   "design": "Classic",
+   "style": "Line Art",
+   "kind": "folded",
+   "bg": "pa_Tiles005.jpg",
+   "bgname": "Tiles 005",
+   "fam": "texture:x:3",
+   "ratio": 8.8
+  },
+  {
+   "i": 4,
+   "prod": "Tee B",
+   "cam": "102058@6ae6cab0_Ash",
+   "raw": "102058",
+   "breed": "Dachshund",
+   "colour": "Ash",
+   "design": "Cool",
+   "style": "Line Art",
+   "kind": "person",
+   "bg": "pg_the_sky_is_on_fire_6.jpg",
+   "bgname": "The Sky Is On Fire",
+   "fam": "hdri:outdoor:5",
+   "ratio": 3.5
+  },
+  {
+   "i": 5,
+   "prod": "Dad Hat",
+   "cam": "135042@6ae7a169_Stone",
+   "raw": "135042",
+   "breed": "Cavalier King Charles Spaniel",
+   "colour": "Stone",
+   "design": "Heart",
+   "style": "Geometric",
+   "kind": "flat",
+   "bg": "pa_WoodFloor011.jpg",
+   "bgname": "Wood Floor 011",
+   "fam": "texture:x:0",
+   "ratio": 7.1
+  },
+  {
+   "i": 6,
+   "prod": "Hoodie",
+   "cam": "100682@6ae574e1_Maroon",
+   "raw": "100682",
+   "breed": "German Shorthaired Pointer",
+   "colour": "Maroon",
+   "design": "Cool",
+   "style": "Geometric",
+   "kind": "person",
+   "bg": "pg_kloofendal_48d_partly_cloudy_puresky_1.jpg",
+   "bgname": "Kloofendal 48d Partly Cloudy (Pure Sky)",
+   "fam": "hdri:outdoor:3",
+   "ratio": 4.1
+  },
+  {
+   "i": 7,
+   "prod": "Tee B",
+   "cam": "102044@6aed2f12_Forest",
+   "raw": "102044",
+   "breed": "Bernese Mountain Dog",
+   "colour": "Forest",
+   "design": "",
+   "style": "Other",
+   "kind": "flat",
+   "bg": "pa_Tiles003.jpg",
+   "bgname": "Tiles 003",
+   "fam": "texture:x:3",
+   "ratio": 8.4
+  }
+ ],
+ "trans": [
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ],
+  [
+   "smoothleft",
+   0.8
+  ],
+  [
+   "push",
+   0.8
+  ]
+ ],
+ "beat_phase": 0.29024943310657525,
+ "shot_len": 0.9752380952380952,
+ "variant": "v5",
+ "hook_id": 1
+}
