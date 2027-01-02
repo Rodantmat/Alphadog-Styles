@@ -1551,3 +1551,9 @@
 - Not scheduled (channel cap full): Jan 7 04:00Z B c109, Jan 7 17:00Z A laugh02_dachshund_long + Jan 8 04:00Z B c110, Jan 8 17:00Z A d3i + Jan 9 04:00Z B c111, Jan 9 A d7g + B c113. All built and listed in docs/schedule.json.
 - Forced: none. Deleted: none. Retries: none. Old white-mockup reels (b01-b14, m41-m53): none queued. ALERT: none (built items run to Jan 9).
 - Result: OK. Channel cap reached, next fill after the Jan 2 to Jan 4 posts go out.
+
+## 2027-01-02T04:41Z Fri Jan 1 20:34 PT post checker (scheduled task, Post B slot 20:00 PT = Jan 2 04:00Z)
+- Checked: listings run 53249064978 (acct 1 IG+TikTok) and 53249071767 (acct 2 FB+Pinterest), both success.
+- Post B Doberman Pinscher (Jan 2 04:00Z) is `sent` on Instagram, TikTok, Facebook and Pinterest.
+- Each channel: 41 sent, 9 scheduled (earliest Jan 2 18:00Z, Post A, not yet due), 0 failed, 0 error, 0 overdue.
+- Forced: none. Deleted: none. Plans: none. Retries: none. ALERT: none. Result: OK.
